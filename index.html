@@ -79,8 +79,8 @@ footer{background:var(--ink);color:#9fb0cc;padding:34px 0;font-size:14px}footer 
 <svg width="0" height="0" style="position:absolute"><symbol id="logo" viewBox="0 0 64 64"><path d="M46 12A24 24 0 1 0 46 52" fill="none" stroke="#18a0e8" stroke-width="7"/><path d="M42 18A17 17 0 1 0 42 46" fill="none" stroke="#1e7fd6" stroke-width="6"/><path d="M47 6l9 6-9 6z" fill="#f9a0a8"/><rect x="48" y="44" width="8" height="12" rx="3" fill="#ec4899"/></symbol></svg>
 
 <nav><div class="wrap"><a class="brand" href="#home"><svg width="34" height="34"><use href="#logo"/></svg>Campuz360</a>
-<div class="links"><a href="#home">Home</a><a href="#dash">Dashboard</a><a href="#modules">Modules</a><a href="#stories">User stories</a><a href="#stack">Stack</a><a href="#roadmap">Roadmap</a></div>
-<a class="btn" href="#stories">Explore the plan</a></div></nav>
+<div class="links"><a href="#home">Home</a><a href="#dash">Dashboard</a><a href="#modules">Modules</a><a href="backlog.html" target="_blank" rel="noopener noreferrer">User stories</a><a href="#stack">Stack</a><a href="#roadmap">Roadmap</a></div>
+<a class="btn" href="backlog.html" target="_blank" rel="noopener noreferrer">Explore the backlog</a></div></nav>
 
 <header class="hero" id="home"><div class="wrap"><div>
 <span class="badge" style="background:#ffffff1c;color:#fff">A MentorBridge initiative</span>
@@ -93,11 +93,8 @@ footer{background:var(--ink);color:#9fb0cc;padding:34px 0;font-size:14px}footer 
 <div class="stat"><b>7</b><small>Microfrontends</small></div><div class="stat"><b>21</b><small>Student developers (3 per MFE)</small></div>
 <div class="stat"><b>78</b><small>User stories with acceptance criteria</small></div><div class="stat"><b>$0</b><small>Hosting start-up cost (Vercel Hobby)</small></div></div></div>
 
-<section id="modules"><div class="wrap"><div class="sh"><h2>The platform at a glance</h2><p>Each module owns its routes, data and security rules. Select a module to jump to its features and stories.</p></div>
+<section id="modules"><div class="wrap"><div class="sh"><h2>The platform at a glance</h2><p>Each module owns its routes, data and security rules. Explore the seven independently deployable campus modules.</p></div>
 <div class="grid g3" id="mgrid"></div></div></section>
-
-<section id="stories" style="background:#fff"><div class="wrap"><div class="sh"><h2>Features and user stories</h2><p>Pick a module, review its feature set, then expand each story for its acceptance criteria.</p></div>
-<div class="tabs" id="tabs" role="tablist"></div><div id="panel"></div></div></section>
 
 <section id="stack"><div class="wrap"><div class="sh"><h2>About this specification</h2><p id="intro"></p></div>
 <div class="grid g2"><div class="card"><h3>Tech stack</h3><p id="tech" style="color:#33435f"></p><div class="tech" id="techb"></div></div>
@@ -116,7 +113,7 @@ const ul=a=>'<ul>'+a.map(x=>`<li>${esc(x)}</li>`).join('')+'</ul>';
 const cnt=m=>m.f.reduce((a,f)=>a+f.s.length,0);
 const tg=f=>{const h=f.n+' '+f.d.slice(0,30);return /\boptional\b/i.test(h)||/optional for initial MVP/.test(f.d)?(/Stretch/.test(h)?['Stretch','str']:['Optional','opt']):null};
 const cn=f=>f.n.replace(/\s*\((Optional\/Stretch|Optional)\)/,'');
-$('orbit').innerHTML=M.map(m=>`<a href="#stories" data-m="${m.id}"><i>${m.e}</i>${m.n}</a>`).join('');
+$('orbit').innerHTML=M.map(m=>`<a href="backlog.html" target="_blank" rel="noopener noreferrer"><i>${m.e}</i>${m.n}</a>`).join('');
 $('mgrid').innerHTML=M.map(m=>`<div class="card mcard" style="--m:${m.c}" tabindex="0" data-m="${m.id}"><div class="ico">${m.e}</div><h3>${m.n}</h3><span class="badge">${esc(m.t.replace(/^[^(]*\(?/,'').replace(/\)$/,'')||m.t)}</span><p>${esc(m.d)}</p><span class="badge mvp">${m.f.length} features</span><span class="badge">${cnt(m)} stories</span></div>`).join('');
 $('intro').textContent=D.intro;$('tech').textContent=D.tech;$('princ').textContent=D.princ;$('notes').textContent=D.notes;$('srcs').textContent=D.srcs;
 $('techb').innerHTML=['Next.js','React','TypeScript','Tailwind CSS','Radix/UI','Supabase (PostgreSQL + Auth)','Vercel','Cloudflare','packages/ monorepo'].map(x=>`<span class="badge">${x}</span>`).join('');
@@ -131,7 +128,7 @@ $('panel').innerHTML=`<div class="mhead" style="--m:${m.c}"><div class="ico">${m
 ${m.kr.length?`<div class="kr"><h5>Key responsibilities</h5>${ul(m.kr)}</div>`:''}
 <div class="stabs" role="tablist">${m.f.map((f,i)=>`<button class="stab${i==fi?' on':''}" role="tab" data-m="${m.id}" data-fi="${i}">${esc(cn(f))}</button>`).join('')}</div>
 ${[m.f[fi]].map(f=>{const i=fi,t=tg(f);return `<article class="fcard" id="f-${m.id}-${i}" style="--m:${m.c}"><div class="fh"><h3>${esc(cn(f))}</h3>${t?`<span class="badge ${t[1]}">${t[0]}</span>`:''}<span class="badge">${f.s.length} stories</span></div><p class="fd">${esc(f.d)}</p>${f.ac?`<div class="ac"><h5>Acceptance criteria</h5>${ul(sents(f.ac))}</div>`:''}${f.s.length?`<h4 class="sub">User stories</h4>${f.s.map((s,k)=>story(s,!i&&!k)).join('')}`:''}</article>`}).join('')}`}
-document.addEventListener('click',e=>{const c=e.target.closest('[data-fi]');if(c){show(c.dataset.m,+c.dataset.fi);return}const t=e.target.closest('[data-m]');if(!t)return;show(t.dataset.m);if(!t.classList.contains('tab'))$('stories').scrollIntoView()});
+document.addEventListener('click',e=>{const c=e.target.closest('[data-fi]');if(c){show(c.dataset.m,+c.dataset.fi);return}const t=e.target.closest('[data-m]');if(!t)return;show(t.dataset.m);if(!t.classList.contains('tab'))window.open('backlog.html','_blank','noopener')});
 document.addEventListener('keydown',e=>{if(e.key=='Enter'&&e.target.classList.contains('mcard'))e.target.click()});
 show('shell');
 </script></body></html>
