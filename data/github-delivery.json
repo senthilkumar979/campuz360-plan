@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "repository": "senthilkumar979/campuz360",
-  "generatedAt": "2026-12-30T02:48:07.129Z",
-  "lastSuccessfulSyncAt": "2026-12-30T02:48:07.129Z",
+  "generatedAt": "2026-12-30T02:49:11.343Z",
+  "lastSuccessfulSyncAt": "2026-12-30T02:49:11.343Z",
   "pullRequests": [
     {
       "number": 43,
@@ -19,7 +19,16 @@
       "mergedAt": null,
       "storyIds": [
         "FLW-05"
-      ]
+      ],
+      "authorProfile": {
+        "login": "Developer-ArunPandi",
+        "name": "ARUN PANDI B",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/221702001?v=4",
+        "profileUrl": "https://github.com/Developer-ArunPandi",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 21,
@@ -40,7 +49,16 @@
         "SHL-07",
         "SHL-09",
         "SPH-01"
-      ]
+      ],
+      "authorProfile": {
+        "login": "prrasanna",
+        "name": "Bala Prasanna M",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200575539?v=4",
+        "profileUrl": "https://github.com/prrasanna",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 40,
@@ -57,7 +75,16 @@
       "mergedAt": null,
       "storyIds": [
         "PLS-01"
-      ]
+      ],
+      "authorProfile": {
+        "login": "umarfarukmohamed",
+        "name": "Umar Faruk M",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/309624943?v=4",
+        "profileUrl": "https://github.com/umarfarukmohamed",
+        "prAuthorCount": 1,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 42,
@@ -72,7 +99,16 @@
       "createdAt": "2026-12-30T01:39:04Z",
       "updatedAt": "2026-12-30T01:50:57Z",
       "mergedAt": "2026-12-30T01:50:57Z",
-      "storyIds": []
+      "storyIds": [],
+      "authorProfile": {
+        "login": "senthilkumar979",
+        "name": "Senthil Kumar Thangavel",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/37953260?v=4",
+        "profileUrl": "https://github.com/senthilkumar979",
+        "prAuthorCount": 1,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 24,
@@ -89,7 +125,16 @@
       "mergedAt": null,
       "storyIds": [
         "SPH-03"
-      ]
+      ],
+      "authorProfile": {
+        "login": "ARUNKUMAR09999",
+        "name": "T ARUNKUMAR",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/201310882?v=4",
+        "profileUrl": "https://github.com/ARUNKUMAR09999",
+        "prAuthorCount": 3,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 41,
@@ -107,7 +152,16 @@
       "storyIds": [
         "CON-03",
         "CON-06"
-      ]
+      ],
+      "authorProfile": {
+        "login": "kiruthika-20055",
+        "name": "Kiruthika S",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200575550?v=4",
+        "profileUrl": "https://github.com/kiruthika-20055",
+        "prAuthorCount": 3,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 39,
@@ -124,7 +178,16 @@
       "mergedAt": "2026-12-30T01:27:09Z",
       "storyIds": [
         "RES-03"
-      ]
+      ],
+      "authorProfile": {
+        "login": "BalaramanL2006",
+        "name": "Balaraman L",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/183892727?v=4",
+        "profileUrl": "https://github.com/BalaramanL2006",
+        "prAuthorCount": 2,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 32,
@@ -141,7 +204,16 @@
       "mergedAt": "2026-12-30T01:25:01Z",
       "storyIds": [
         "PLS-05"
-      ]
+      ],
+      "authorProfile": {
+        "login": "PRAKRITI12918",
+        "name": "Prakriti Dhanasekar",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/205805076?v=4",
+        "profileUrl": "https://github.com/PRAKRITI12918",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 38,
@@ -158,7 +230,16 @@
       "mergedAt": "2026-12-30T01:23:57Z",
       "storyIds": [
         "FLW-03"
-      ]
+      ],
+      "authorProfile": {
+        "login": "YuvarajaSelvaraj158",
+        "name": "Yuvaraja Selvaraj",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/201304189?v=4",
+        "profileUrl": "https://github.com/YuvarajaSelvaraj158",
+        "prAuthorCount": 3,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 37,
@@ -175,7 +256,16 @@
       "mergedAt": "2026-12-30T01:21:21Z",
       "storyIds": [
         "CON-02"
-      ]
+      ],
+      "authorProfile": {
+        "login": "Dhara-06",
+        "name": "Dharani Kesavan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/199271487?v=4",
+        "profileUrl": "https://github.com/Dhara-06",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 36,
@@ -192,7 +282,16 @@
       "mergedAt": "2026-12-30T01:19:51Z",
       "storyIds": [
         "RES-01"
-      ]
+      ],
+      "authorProfile": {
+        "login": "KamaliGK123",
+        "name": "Kamali Ganesan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200575884?v=4",
+        "profileUrl": "https://github.com/KamaliGK123",
+        "prAuthorCount": 3,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 35,
@@ -210,7 +309,16 @@
       "storyIds": [
         "SHL-07",
         "SHL-10"
-      ]
+      ],
+      "authorProfile": {
+        "login": "prrasanna",
+        "name": "Bala Prasanna M",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200575539?v=4",
+        "profileUrl": "https://github.com/prrasanna",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 34,
@@ -228,7 +336,16 @@
       "storyIds": [
         "SHL-12",
         "SHL-13"
-      ]
+      ],
+      "authorProfile": {
+        "login": "madhuraja05",
+        "name": "R K Madhu Mitha ",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200576246?v=4",
+        "profileUrl": "https://github.com/madhuraja05",
+        "prAuthorCount": 2,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 33,
@@ -243,7 +360,16 @@
       "createdAt": "2026-12-29T11:38:54Z",
       "updatedAt": "2026-12-30T01:17:21Z",
       "mergedAt": "2026-12-30T01:17:21Z",
-      "storyIds": []
+      "storyIds": [],
+      "authorProfile": {
+        "login": "PRAKRITI12918",
+        "name": "Prakriti Dhanasekar",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/205805076?v=4",
+        "profileUrl": "https://github.com/PRAKRITI12918",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 31,
@@ -260,7 +386,16 @@
       "mergedAt": "2026-12-30T01:16:05Z",
       "storyIds": [
         "SHL-12"
-      ]
+      ],
+      "authorProfile": {
+        "login": "anu05anusuya-jpg",
+        "name": "Anusuya I",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/264139043?v=4",
+        "profileUrl": "https://github.com/anu05anusuya-jpg",
+        "prAuthorCount": 2,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 30,
@@ -277,7 +412,16 @@
       "mergedAt": "2026-12-30T01:14:45Z",
       "storyIds": [
         "FLW-02"
-      ]
+      ],
+      "authorProfile": {
+        "login": "Developer-ArunPandi",
+        "name": "ARUN PANDI B",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/221702001?v=4",
+        "profileUrl": "https://github.com/Developer-ArunPandi",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 26,
@@ -294,7 +438,16 @@
       "mergedAt": "2026-12-29T08:26:50Z",
       "storyIds": [
         "CON-01"
-      ]
+      ],
+      "authorProfile": {
+        "login": "Dhara-06",
+        "name": "Dharani Kesavan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/199271487?v=4",
+        "profileUrl": "https://github.com/Dhara-06",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 29,
@@ -312,7 +465,16 @@
       "storyIds": [
         "NEX-03",
         "NEX-05"
-      ]
+      ],
+      "authorProfile": {
+        "login": "PRAKRITI12918",
+        "name": "Prakriti Dhanasekar",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/205805076?v=4",
+        "profileUrl": "https://github.com/PRAKRITI12918",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 28,
@@ -329,7 +491,16 @@
       "mergedAt": "2026-12-29T06:50:27Z",
       "storyIds": [
         "CON-06"
-      ]
+      ],
+      "authorProfile": {
+        "login": "kiruthika-20055",
+        "name": "Kiruthika S",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200575550?v=4",
+        "profileUrl": "https://github.com/kiruthika-20055",
+        "prAuthorCount": 3,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 25,
@@ -346,7 +517,16 @@
       "mergedAt": "2026-12-29T06:49:21Z",
       "storyIds": [
         "SPH-01"
-      ]
+      ],
+      "authorProfile": {
+        "login": "SanthoshKumar021",
+        "name": "SANTHOSH KUMAR M",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/201310446?v=4",
+        "profileUrl": "https://github.com/SanthoshKumar021",
+        "prAuthorCount": 2,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 23,
@@ -363,7 +543,16 @@
       "mergedAt": "2026-12-29T06:46:17Z",
       "storyIds": [
         "SHL-06"
-      ]
+      ],
+      "authorProfile": {
+        "login": "anu05anusuya-jpg",
+        "name": "Anusuya I",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/264139043?v=4",
+        "profileUrl": "https://github.com/anu05anusuya-jpg",
+        "prAuthorCount": 2,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 20,
@@ -380,7 +569,16 @@
       "mergedAt": "2026-12-29T06:39:29Z",
       "storyIds": [
         "SHL-07"
-      ]
+      ],
+      "authorProfile": {
+        "login": "KamaliGK123",
+        "name": "Kamali Ganesan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200575884?v=4",
+        "profileUrl": "https://github.com/KamaliGK123",
+        "prAuthorCount": 3,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 22,
@@ -397,7 +595,16 @@
       "mergedAt": "2026-12-29T06:38:38Z",
       "storyIds": [
         "FLW-01"
-      ]
+      ],
+      "authorProfile": {
+        "login": "Developer-ArunPandi",
+        "name": "ARUN PANDI B",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/221702001?v=4",
+        "profileUrl": "https://github.com/Developer-ArunPandi",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 27,
@@ -412,7 +619,16 @@
       "createdAt": "2026-12-29T04:38:48Z",
       "updatedAt": "2026-12-29T06:32:24Z",
       "mergedAt": null,
-      "storyIds": []
+      "storyIds": [],
+      "authorProfile": {
+        "login": "ARUNKUMAR09999",
+        "name": "T ARUNKUMAR",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/201310882?v=4",
+        "profileUrl": "https://github.com/ARUNKUMAR09999",
+        "prAuthorCount": 3,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 19,
@@ -429,7 +645,16 @@
       "mergedAt": "2026-12-28T11:44:52Z",
       "storyIds": [
         "FLW-04"
-      ]
+      ],
+      "authorProfile": {
+        "login": "YuvarajaSelvaraj158",
+        "name": "Yuvaraja Selvaraj",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/201304189?v=4",
+        "profileUrl": "https://github.com/YuvarajaSelvaraj158",
+        "prAuthorCount": 3,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 17,
@@ -446,7 +671,16 @@
       "mergedAt": "2026-12-28T11:39:14Z",
       "storyIds": [
         "SHL-03"
-      ]
+      ],
+      "authorProfile": {
+        "login": "kiruthika-20055",
+        "name": "Kiruthika S",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200575550?v=4",
+        "profileUrl": "https://github.com/kiruthika-20055",
+        "prAuthorCount": 3,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 18,
@@ -463,7 +697,16 @@
       "mergedAt": "2026-12-28T11:38:25Z",
       "storyIds": [
         "SHL-01"
-      ]
+      ],
+      "authorProfile": {
+        "login": "VigneshThangarasu-dev",
+        "name": "Vignesh T",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/166244710?v=4",
+        "profileUrl": "https://github.com/VigneshThangarasu-dev",
+        "prAuthorCount": 2,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 16,
@@ -481,7 +724,16 @@
       "storyIds": [
         "NEX-03",
         "NEX-06"
-      ]
+      ],
+      "authorProfile": {
+        "login": "janani1566",
+        "name": "Janani M",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200576588?v=4",
+        "profileUrl": "https://github.com/janani1566",
+        "prAuthorCount": 1,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 15,
@@ -498,7 +750,16 @@
       "mergedAt": "2026-12-28T11:35:43Z",
       "storyIds": [
         "SHL-08"
-      ]
+      ],
+      "authorProfile": {
+        "login": "prrasanna",
+        "name": "Bala Prasanna M",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200575539?v=4",
+        "profileUrl": "https://github.com/prrasanna",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 7,
@@ -515,7 +776,16 @@
       "mergedAt": "2026-12-26T10:21:47Z",
       "storyIds": [
         "NEX-04"
-      ]
+      ],
+      "authorProfile": {
+        "login": "PRAKRITI12918",
+        "name": "Prakriti Dhanasekar",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/205805076?v=4",
+        "profileUrl": "https://github.com/PRAKRITI12918",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 10,
@@ -533,7 +803,16 @@
       "storyIds": [
         "NEX-05",
         "NEX-08"
-      ]
+      ],
+      "authorProfile": {
+        "login": "madhuraja05",
+        "name": "R K Madhu Mitha ",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200576246?v=4",
+        "profileUrl": "https://github.com/madhuraja05",
+        "prAuthorCount": 2,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 14,
@@ -550,7 +829,16 @@
       "mergedAt": "2026-12-27T16:28:07Z",
       "storyIds": [
         "NEX-12"
-      ]
+      ],
+      "authorProfile": {
+        "login": "BalaramanL2006",
+        "name": "Balaraman L",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/183892727?v=4",
+        "profileUrl": "https://github.com/BalaramanL2006",
+        "prAuthorCount": 2,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 12,
@@ -568,7 +856,16 @@
       "storyIds": [
         "NEX-04",
         "NEX-06"
-      ]
+      ],
+      "authorProfile": {
+        "login": "Backiyalakshmi03",
+        "name": null,
+        "avatarUrl": "https://avatars.githubusercontent.com/u/202966537?v=4",
+        "profileUrl": "https://github.com/Backiyalakshmi03",
+        "prAuthorCount": 1,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 13,
@@ -585,7 +882,16 @@
       "mergedAt": "2026-12-27T15:56:19Z",
       "storyIds": [
         "SHL-05"
-      ]
+      ],
+      "authorProfile": {
+        "login": "Dhara-06",
+        "name": "Dharani Kesavan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/199271487?v=4",
+        "profileUrl": "https://github.com/Dhara-06",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 11,
@@ -602,7 +908,16 @@
       "mergedAt": "2026-12-26T16:36:02Z",
       "storyIds": [
         "NEX-02"
-      ]
+      ],
+      "authorProfile": {
+        "login": "KamaliGK123",
+        "name": "Kamali Ganesan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200575884?v=4",
+        "profileUrl": "https://github.com/KamaliGK123",
+        "prAuthorCount": 3,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 9,
@@ -619,7 +934,16 @@
       "mergedAt": "2026-12-26T16:00:13Z",
       "storyIds": [
         "NEX-10"
-      ]
+      ],
+      "authorProfile": {
+        "login": "ARUNKUMAR09999",
+        "name": "T ARUNKUMAR",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/201310882?v=4",
+        "profileUrl": "https://github.com/ARUNKUMAR09999",
+        "prAuthorCount": 3,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 4,
@@ -636,7 +960,16 @@
       "mergedAt": "2026-12-26T15:59:06Z",
       "storyIds": [
         "SHL-04"
-      ]
+      ],
+      "authorProfile": {
+        "login": "YuvarajaSelvaraj158",
+        "name": "Yuvaraja Selvaraj",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/201304189?v=4",
+        "profileUrl": "https://github.com/YuvarajaSelvaraj158",
+        "prAuthorCount": 3,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 8,
@@ -653,7 +986,16 @@
       "mergedAt": "2026-12-26T10:21:18Z",
       "storyIds": [
         "NEX-01"
-      ]
+      ],
+      "authorProfile": {
+        "login": "prrasanna",
+        "name": "Bala Prasanna M",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200575539?v=4",
+        "profileUrl": "https://github.com/prrasanna",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 2,
@@ -670,7 +1012,16 @@
       "mergedAt": "2026-12-26T10:25:06Z",
       "storyIds": [
         "SHL-02"
-      ]
+      ],
+      "authorProfile": {
+        "login": "Developer-ArunPandi",
+        "name": "ARUN PANDI B",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/221702001?v=4",
+        "profileUrl": "https://github.com/Developer-ArunPandi",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 3,
@@ -687,7 +1038,16 @@
       "mergedAt": "2026-12-26T10:24:26Z",
       "storyIds": [
         "NEX-07"
-      ]
+      ],
+      "authorProfile": {
+        "login": "SanthoshKumar021",
+        "name": "SANTHOSH KUMAR M",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/201310446?v=4",
+        "profileUrl": "https://github.com/SanthoshKumar021",
+        "prAuthorCount": 2,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 5,
@@ -704,7 +1064,16 @@
       "mergedAt": "2026-12-26T10:23:42Z",
       "storyIds": [
         "NEX-11"
-      ]
+      ],
+      "authorProfile": {
+        "login": "VigneshThangarasu-dev",
+        "name": "Vignesh T",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/166244710?v=4",
+        "profileUrl": "https://github.com/VigneshThangarasu-dev",
+        "prAuthorCount": 2,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 6,
@@ -721,7 +1090,16 @@
       "mergedAt": "2026-12-26T10:22:37Z",
       "storyIds": [
         "NEX-09"
-      ]
+      ],
+      "authorProfile": {
+        "login": "Dhara-06",
+        "name": "Dharani Kesavan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/199271487?v=4",
+        "profileUrl": "https://github.com/Dhara-06",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     },
     {
       "number": 1,
@@ -736,114 +1114,177 @@
       "createdAt": "2026-12-24T07:25:35Z",
       "updatedAt": "2026-12-24T08:00:53Z",
       "mergedAt": "2026-12-24T08:00:52Z",
-      "storyIds": []
+      "storyIds": [],
+      "authorProfile": {
+        "login": "Umarfarook1912",
+        "name": "Umar farook J",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/144304964?v=4",
+        "profileUrl": "https://github.com/Umarfarook1912",
+        "prAuthorCount": 1,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
     }
   ],
   "contributors": [
     {
       "login": "anu05anusuya-jpg",
+      "name": "Anusuya I",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/264139043?v=4",
+      "profileUrl": "https://github.com/anu05anusuya-jpg",
       "prAuthorCount": 2,
       "commitCount": 0,
       "reviewCount": 0
     },
     {
       "login": "ARUNKUMAR09999",
+      "name": "T ARUNKUMAR",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/201310882?v=4",
+      "profileUrl": "https://github.com/ARUNKUMAR09999",
       "prAuthorCount": 3,
       "commitCount": 0,
       "reviewCount": 0
     },
     {
       "login": "Backiyalakshmi03",
+      "name": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/202966537?v=4",
+      "profileUrl": "https://github.com/Backiyalakshmi03",
       "prAuthorCount": 1,
       "commitCount": 0,
       "reviewCount": 0
     },
     {
       "login": "BalaramanL2006",
+      "name": "Balaraman L",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/183892727?v=4",
+      "profileUrl": "https://github.com/BalaramanL2006",
       "prAuthorCount": 2,
       "commitCount": 0,
       "reviewCount": 0
     },
     {
       "login": "Developer-ArunPandi",
+      "name": "ARUN PANDI B",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/221702001?v=4",
+      "profileUrl": "https://github.com/Developer-ArunPandi",
       "prAuthorCount": 4,
       "commitCount": 0,
       "reviewCount": 0
     },
     {
       "login": "Dhara-06",
+      "name": "Dharani Kesavan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/199271487?v=4",
+      "profileUrl": "https://github.com/Dhara-06",
       "prAuthorCount": 4,
       "commitCount": 0,
       "reviewCount": 0
     },
     {
       "login": "janani1566",
+      "name": "Janani M",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/200576588?v=4",
+      "profileUrl": "https://github.com/janani1566",
       "prAuthorCount": 1,
       "commitCount": 0,
       "reviewCount": 0
     },
     {
       "login": "KamaliGK123",
+      "name": "Kamali Ganesan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/200575884?v=4",
+      "profileUrl": "https://github.com/KamaliGK123",
       "prAuthorCount": 3,
       "commitCount": 0,
       "reviewCount": 0
     },
     {
       "login": "kiruthika-20055",
+      "name": "Kiruthika S",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/200575550?v=4",
+      "profileUrl": "https://github.com/kiruthika-20055",
       "prAuthorCount": 3,
       "commitCount": 0,
       "reviewCount": 0
     },
     {
       "login": "madhuraja05",
+      "name": "R K Madhu Mitha ",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/200576246?v=4",
+      "profileUrl": "https://github.com/madhuraja05",
       "prAuthorCount": 2,
       "commitCount": 0,
       "reviewCount": 0
     },
     {
       "login": "PRAKRITI12918",
+      "name": "Prakriti Dhanasekar",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/205805076?v=4",
+      "profileUrl": "https://github.com/PRAKRITI12918",
       "prAuthorCount": 4,
       "commitCount": 0,
       "reviewCount": 0
     },
     {
       "login": "prrasanna",
+      "name": "Bala Prasanna M",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/200575539?v=4",
+      "profileUrl": "https://github.com/prrasanna",
       "prAuthorCount": 4,
       "commitCount": 0,
       "reviewCount": 0
     },
     {
       "login": "SanthoshKumar021",
+      "name": "SANTHOSH KUMAR M",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/201310446?v=4",
+      "profileUrl": "https://github.com/SanthoshKumar021",
       "prAuthorCount": 2,
       "commitCount": 0,
       "reviewCount": 0
     },
     {
       "login": "senthilkumar979",
+      "name": "Senthil Kumar Thangavel",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/37953260?v=4",
+      "profileUrl": "https://github.com/senthilkumar979",
       "prAuthorCount": 1,
       "commitCount": 0,
       "reviewCount": 0
     },
     {
       "login": "Umarfarook1912",
+      "name": "Umar farook J",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/144304964?v=4",
+      "profileUrl": "https://github.com/Umarfarook1912",
       "prAuthorCount": 1,
       "commitCount": 0,
       "reviewCount": 0
     },
     {
       "login": "umarfarukmohamed",
+      "name": "Umar Faruk M",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/309624943?v=4",
+      "profileUrl": "https://github.com/umarfarukmohamed",
       "prAuthorCount": 1,
       "commitCount": 0,
       "reviewCount": 0
     },
     {
       "login": "VigneshThangarasu-dev",
+      "name": "Vignesh T",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/166244710?v=4",
+      "profileUrl": "https://github.com/VigneshThangarasu-dev",
       "prAuthorCount": 2,
       "commitCount": 0,
       "reviewCount": 0
     },
     {
       "login": "YuvarajaSelvaraj158",
+      "name": "Yuvaraja Selvaraj",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/201304189?v=4",
+      "profileUrl": "https://github.com/YuvarajaSelvaraj158",
       "prAuthorCount": 3,
       "commitCount": 0,
       "reviewCount": 0
