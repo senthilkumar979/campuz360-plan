@@ -132,7 +132,7 @@ async function listCheckRuns(sha) {
 }
 
 const ci = [];
-for (const pr of pullRequests.filter(item => item.state === "open")) {
+for (const pr of pullRequests) {
   const checks = await listCheckRuns(pr.headSha);
   for (const check of checks) {
     const conclusion = check.conclusion || null;
@@ -176,17 +176,6 @@ catch (error) {
   if (!String(error.message).includes("GitHub API 404")) throw error;
 }
 
-if (current?.content) {
-  const existingText = Buffer.from(current.content.replace(/\n/g, ""), "base64").toString("utf8");
-  try {
-    const existing = JSON.parse(existingText);
-    const normalize = value => ({ ...value, generatedAt: null, lastSuccessfulSyncAt: null });
-    if (JSON.stringify(normalize(existing)) === JSON.stringify(normalize(snapshot))) {
-      console.log("Snapshot unchanged; no commit required.");
-      process.exit(0);
-    }
-  } catch { /* replace malformed or obsolete snapshot */ }
-}
 
 await api(path, {
   method: "PUT",
