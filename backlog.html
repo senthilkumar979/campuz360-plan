@@ -122,7 +122,7 @@ document.getElementById('copyPrompt').onclick=()=>copyStoryPrompt(x.id);
 }
 
 let deliverySnapshotRequest=null;
-const DELIVERY_SNAPSHOT_URL='https://raw.githubusercontent.com/senthilkumar979/campuz360-plan/main/data/github-delivery.json';
+const DELIVERY_SNAPSHOT_URL='./data/github-delivery.json';
 const DELIVERY_REPO='senthilkumar979/campuz360';
 const deliveryProfiles=new Map();
 function contributorMarkup(login){
@@ -161,7 +161,7 @@ function formatMergedDate(value){
 function loadDeliverySnapshot(){
  if(module!=='Overview')return;
  if(deliverySnapshotRequest)return deliverySnapshotRequest;
- deliverySnapshotRequest=fetch(DELIVERY_SNAPSHOT_URL+'?v='+Date.now(),{cache:'no-store',headers:{Accept:'application/json','Cache-Control':'no-cache'}})
+ deliverySnapshotRequest=fetch(DELIVERY_SNAPSHOT_URL+'?v='+Date.now(),{cache:'no-store'})
   .then(response=>{if(!response.ok)throw new Error('HTTP '+response.status);return response.json();})
   .then(data=>{if(!isDeliverySnapshotValid(data))throw new Error('Snapshot format or repository does not match the supported contract.');renderDeliverySnapshot(data);})
   .catch(error=>{const state=document.getElementById('deliveryState'),recent=document.getElementById('deliveryRecent'),foot=document.getElementById('deliveryFoot');if(state){state.className='delivery-state degraded';state.textContent='Snapshot unavailable';}if(recent){recent.className='delivery-empty delivery-error';recent.textContent='Live GitHub delivery data could not be loaded. No cached snapshot is being presented as current. Reload the page or check the sync workflow.';}const metrics=document.getElementById('deliveryMetrics'),leaderboard=document.getElementById('studentLeaderboard');if(metrics)metrics.innerHTML='';if(leaderboard){leaderboard.className='delivery-empty delivery-error';leaderboard.textContent='Leaderboard unavailable until live delivery data loads.';}if(foot)foot.textContent='Check data/github-delivery.json and the published site path. '+String(error.message||error);})
