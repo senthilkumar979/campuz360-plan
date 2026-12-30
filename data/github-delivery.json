@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "repository": "senthilkumar979/campuz360",
-  "generatedAt": "2026-12-30T02:44:29.521Z",
-  "lastSuccessfulSyncAt": "2026-12-30T02:44:29.521Z",
+  "generatedAt": "2026-12-30T02:48:07.129Z",
+  "lastSuccessfulSyncAt": "2026-12-30T02:48:07.129Z",
   "pullRequests": [
     {
       "number": 43,
@@ -1174,7 +1174,50 @@
       "verified": false
     }
   ],
-  "ci": [],
+  "ci": [
+    {
+      "pullRequestNumber": 43,
+      "pullRequestTitle": "FLW-05 — Filter includes advisor-approved requests",
+      "headSha": "467f4a0ef11e6b217339e57695531568d39a4111",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52660991074/job/162969004185",
+      "startedAt": "2026-12-30T02:13:47Z",
+      "completedAt": "2026-12-30T02:16:17Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 21,
+      "pullRequestTitle": "SHL-09-Standardise app-local import aliases",
+      "headSha": "0d412e6ad42c79da1748082b0be8bf391de24243",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52486407649/job/162373432850",
+      "startedAt": "2026-12-29T08:58:37Z",
+      "completedAt": "2026-12-29T09:01:07Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 24,
+      "pullRequestTitle": "Enforce membership-aware access in Sphere",
+      "headSha": "41454103c960065f7810d0d910848f4d0fc2eec4",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52537643203/job/162546918924",
+      "startedAt": "2026-12-29T14:07:40Z",
+      "completedAt": "2026-12-29T14:10:58Z",
+      "gates": {
+        "overall": "success"
+      }
+    }
+  ],
   "sync": {
     "status": "healthy",
     "lastError": null
