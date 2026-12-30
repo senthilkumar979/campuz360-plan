@@ -63,7 +63,8 @@ async function installationToken() {
 async function pages(path, token) {
   const all = [];
   for (let page = 1; page <= 10; page++) {
-    const data = await request(`${API}/repos/${path}?per_page=100&page=${page}`, token);
+    const separator = path.includes("?") ? "&" : "?";
+    const data = await request(`${API}/repos/${path}${separator}per_page=100&page=${page}`, token);
     if (!Array.isArray(data)) throw new Error("Unexpected GitHub collection response");
     all.push(...data);
     if (data.length < 100) break;
@@ -174,8 +175,8 @@ export default async function handler(req, res) {
   const event = req.headers["x-github-event"];
   const delivery = req.headers["x-github-delivery"];
   if (!delivery || !/^[0-9a-f-]{20,80}$/i.test(delivery)) return json(res, 400, { error: "invalid_delivery_id" });
-  if (!REQUIRED_EVENTS.has(event)) return json(res, 202, { accepted: false, ignored: "event_not_subscribed" });
   if (payload.repository?.full_name !== SOURCE_REPO) return json(res, 403, { error: "repository_not_allowed" });
+  if (!REQUIRED_EVENTS.has(event)) return json(res, 202, { accepted: false, ignored: "event_not_subscribed" });
   try {
     const token = await installationToken();
     const snapshot = await collectSnapshot(token);
