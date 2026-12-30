@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "repository": "senthilkumar979/campuz360",
-  "generatedAt": "2026-12-30T02:49:11.343Z",
-  "lastSuccessfulSyncAt": "2026-12-30T02:49:11.343Z",
+  "generatedAt": "2026-12-30T02:52:29.110Z",
+  "lastSuccessfulSyncAt": "2026-12-30T02:52:29.110Z",
   "pullRequests": [
     {
       "number": 43,
       "title": "FLW-05 — Filter includes advisor-approved requests",
       "url": "https://github.com/senthilkumar979/campuz360/pull/43",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "author": "Developer-ArunPandi",
       "baseBranch": "main",
       "headBranch": "flow/flw-05-advisor-approved-filter",
       "headSha": "467f4a0ef11e6b217339e57695531568d39a4111",
       "createdAt": "2026-12-30T02:06:52Z",
-      "updatedAt": "2026-12-30T02:13:36Z",
-      "mergedAt": null,
+      "updatedAt": "2026-12-30T02:51:53Z",
+      "mergedAt": "2026-12-30T02:51:53Z",
       "storyIds": [
         "FLW-05"
       ],
@@ -1616,20 +1616,6 @@
     }
   ],
   "ci": [
-    {
-      "pullRequestNumber": 43,
-      "pullRequestTitle": "FLW-05 — Filter includes advisor-approved requests",
-      "headSha": "467f4a0ef11e6b217339e57695531568d39a4111",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52660991074/job/162969004185",
-      "startedAt": "2026-12-30T02:13:47Z",
-      "completedAt": "2026-12-30T02:16:17Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
     {
       "pullRequestNumber": 21,
       "pullRequestTitle": "SHL-09-Standardise app-local import aliases",
