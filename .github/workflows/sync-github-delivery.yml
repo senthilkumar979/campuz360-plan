@@ -1,0 +1,42 @@
+name: Sync GitHub delivery snapshot
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/15 * * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-delivery-snapshot
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out planning repository
+        uses: actions/checkout@v4
+
+      - name: Create GitHub App installation token
+        id: app-token
+        uses: actions/create-github-app-token@v1
+        with:
+          app-id: ${{ secrets.APP_ID }}
+          private-key: ${{ secrets.APP_PRIVATE_KEY }}
+          installation-id: ${{ secrets.APP_INSTALLATION_ID }}
+          owner: senthilkumar979
+          repositories: |
+            campuz360
+            campuz360-plan
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Reconcile delivery snapshot
+        env:
+          GH_APP_TOKEN: ${{ steps.app-token.outputs.token }}
+        run: node scripts/sync-github-delivery.mjs
