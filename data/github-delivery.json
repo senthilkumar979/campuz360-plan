@@ -1,9 +1,144 @@
 {
   "schemaVersion": 1,
   "repository": "senthilkumar979/campuz360",
-  "generatedAt": "2026-12-30T03:17:19.037Z",
-  "lastSuccessfulSyncAt": "2026-12-30T03:17:19.037Z",
+  "generatedAt": "2026-12-30T09:57:49.530Z",
+  "lastSuccessfulSyncAt": "2026-12-30T09:57:49.530Z",
   "pullRequests": [
+    {
+      "number": 46,
+      "title": "PLS-03: Promote waitlist when a seat opens",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/46",
+      "state": "open",
+      "draft": false,
+      "author": "PRAKRITI12918",
+      "baseBranch": "main",
+      "headBranch": "pulse/pls-03-waitlist-promotion",
+      "headSha": "e2c8ce3680c7a3721d9fe3bd01311599a684341d",
+      "createdAt": "2026-12-30T09:28:20Z",
+      "updatedAt": "2026-12-30T09:28:33Z",
+      "mergedAt": null,
+      "storyIds": [
+        "PLS-03",
+        "PLS-05"
+      ],
+      "authorProfile": {
+        "login": "PRAKRITI12918",
+        "name": "Prakriti Dhanasekar",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/205805076?v=4",
+        "profileUrl": "https://github.com/PRAKRITI12918",
+        "prAuthorCount": 5,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 45,
+      "title": "FLOW - 06- Hide Tasks nav without approve permission",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/45",
+      "state": "open",
+      "draft": false,
+      "author": "YuvarajaSelvaraj158",
+      "baseBranch": "main",
+      "headBranch": "flow/flw-06-hide-tasks-nav",
+      "headSha": "3601896625a783f74b3bcbdfb0ddd30d344177bb",
+      "createdAt": "2026-12-30T07:08:45Z",
+      "updatedAt": "2026-12-30T07:08:57Z",
+      "mergedAt": null,
+      "storyIds": [
+        "FLW-06"
+      ],
+      "authorProfile": {
+        "login": "YuvarajaSelvaraj158",
+        "name": "Yuvaraja Selvaraj",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/201304189?v=4",
+        "profileUrl": "https://github.com/YuvarajaSelvaraj158",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 21,
+      "title": "SHL-09-Standardise app-local import aliases",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/21",
+      "state": "open",
+      "draft": false,
+      "author": "prrasanna",
+      "baseBranch": "main",
+      "headBranch": "feature/SHL-09-import-aliases",
+      "headSha": "ea6867ee394504db2ba197fa2e86e6fbd28da638",
+      "createdAt": "2026-12-28T13:29:37Z",
+      "updatedAt": "2026-12-30T06:09:25Z",
+      "mergedAt": null,
+      "storyIds": [
+        "FLW-01",
+        "SHL-06",
+        "SHL-07",
+        "SHL-09",
+        "SPH-01"
+      ],
+      "authorProfile": {
+        "login": "prrasanna",
+        "name": "Bala Prasanna M",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200575539?v=4",
+        "profileUrl": "https://github.com/prrasanna",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 44,
+      "title": "SPH-04 — Leave Community",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/44",
+      "state": "open",
+      "draft": false,
+      "author": "SanthoshKumar021",
+      "baseBranch": "main",
+      "headBranch": "sphere/sph-04-leave-community",
+      "headSha": "4a86f70df57ae3dff45ee5ba47417738d6d0c727",
+      "createdAt": "2026-12-30T04:25:40Z",
+      "updatedAt": "2026-12-30T04:25:53Z",
+      "mergedAt": null,
+      "storyIds": [
+        "SPH-04"
+      ],
+      "authorProfile": {
+        "login": "SanthoshKumar021",
+        "name": "SANTHOSH KUMAR M",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/201310446?v=4",
+        "profileUrl": "https://github.com/SanthoshKumar021",
+        "prAuthorCount": 3,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 24,
+      "title": "Enforce membership-aware access in Sphere",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/24",
+      "state": "open",
+      "draft": false,
+      "author": "ARUNKUMAR09999",
+      "baseBranch": "main",
+      "headBranch": "sph-03-membership-privacy",
+      "headSha": "35f7168b00deb01d5f563507223176de3bdaf9f7",
+      "createdAt": "2026-12-28T14:44:16Z",
+      "updatedAt": "2026-12-30T04:07:48Z",
+      "mergedAt": null,
+      "storyIds": [
+        "SPH-03"
+      ],
+      "authorProfile": {
+        "login": "ARUNKUMAR09999",
+        "name": "T ARUNKUMAR",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/201310882?v=4",
+        "profileUrl": "https://github.com/ARUNKUMAR09999",
+        "prAuthorCount": 3,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
     {
       "number": 43,
       "title": "FLW-05 — Filter includes advisor-approved requests",
@@ -25,36 +160,6 @@
         "name": "ARUN PANDI B",
         "avatarUrl": "https://avatars.githubusercontent.com/u/221702001?v=4",
         "profileUrl": "https://github.com/Developer-ArunPandi",
-        "prAuthorCount": 4,
-        "commitCount": 0,
-        "reviewCount": 0
-      }
-    },
-    {
-      "number": 21,
-      "title": "SHL-09-Standardise app-local import aliases",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/21",
-      "state": "open",
-      "draft": false,
-      "author": "prrasanna",
-      "baseBranch": "main",
-      "headBranch": "feature/SHL-09-import-aliases",
-      "headSha": "0d412e6ad42c79da1748082b0be8bf391de24243",
-      "createdAt": "2026-12-28T13:29:37Z",
-      "updatedAt": "2026-12-30T01:56:33Z",
-      "mergedAt": null,
-      "storyIds": [
-        "FLW-01",
-        "SHL-06",
-        "SHL-07",
-        "SHL-09",
-        "SPH-01"
-      ],
-      "authorProfile": {
-        "login": "prrasanna",
-        "name": "Bala Prasanna M",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/200575539?v=4",
-        "profileUrl": "https://github.com/prrasanna",
         "prAuthorCount": 4,
         "commitCount": 0,
         "reviewCount": 0
@@ -106,32 +211,6 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/37953260?v=4",
         "profileUrl": "https://github.com/senthilkumar979",
         "prAuthorCount": 1,
-        "commitCount": 0,
-        "reviewCount": 0
-      }
-    },
-    {
-      "number": 24,
-      "title": "Enforce membership-aware access in Sphere",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/24",
-      "state": "open",
-      "draft": false,
-      "author": "ARUNKUMAR09999",
-      "baseBranch": "main",
-      "headBranch": "sph-03-membership-privacy",
-      "headSha": "41454103c960065f7810d0d910848f4d0fc2eec4",
-      "createdAt": "2026-12-28T14:44:16Z",
-      "updatedAt": "2026-12-30T01:35:39Z",
-      "mergedAt": null,
-      "storyIds": [
-        "SPH-03"
-      ],
-      "authorProfile": {
-        "login": "ARUNKUMAR09999",
-        "name": "T ARUNKUMAR",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/201310882?v=4",
-        "profileUrl": "https://github.com/ARUNKUMAR09999",
-        "prAuthorCount": 3,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -210,7 +289,7 @@
         "name": "Prakriti Dhanasekar",
         "avatarUrl": "https://avatars.githubusercontent.com/u/205805076?v=4",
         "profileUrl": "https://github.com/PRAKRITI12918",
-        "prAuthorCount": 4,
+        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -236,7 +315,7 @@
         "name": "Yuvaraja Selvaraj",
         "avatarUrl": "https://avatars.githubusercontent.com/u/201304189?v=4",
         "profileUrl": "https://github.com/YuvarajaSelvaraj158",
-        "prAuthorCount": 3,
+        "prAuthorCount": 4,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -366,7 +445,7 @@
         "name": "Prakriti Dhanasekar",
         "avatarUrl": "https://avatars.githubusercontent.com/u/205805076?v=4",
         "profileUrl": "https://github.com/PRAKRITI12918",
-        "prAuthorCount": 4,
+        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -471,7 +550,7 @@
         "name": "Prakriti Dhanasekar",
         "avatarUrl": "https://avatars.githubusercontent.com/u/205805076?v=4",
         "profileUrl": "https://github.com/PRAKRITI12918",
-        "prAuthorCount": 4,
+        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -523,7 +602,7 @@
         "name": "SANTHOSH KUMAR M",
         "avatarUrl": "https://avatars.githubusercontent.com/u/201310446?v=4",
         "profileUrl": "https://github.com/SanthoshKumar021",
-        "prAuthorCount": 2,
+        "prAuthorCount": 3,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -651,7 +730,7 @@
         "name": "Yuvaraja Selvaraj",
         "avatarUrl": "https://avatars.githubusercontent.com/u/201304189?v=4",
         "profileUrl": "https://github.com/YuvarajaSelvaraj158",
-        "prAuthorCount": 3,
+        "prAuthorCount": 4,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -782,7 +861,7 @@
         "name": "Prakriti Dhanasekar",
         "avatarUrl": "https://avatars.githubusercontent.com/u/205805076?v=4",
         "profileUrl": "https://github.com/PRAKRITI12918",
-        "prAuthorCount": 4,
+        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -966,7 +1045,7 @@
         "name": "Yuvaraja Selvaraj",
         "avatarUrl": "https://avatars.githubusercontent.com/u/201304189?v=4",
         "profileUrl": "https://github.com/YuvarajaSelvaraj158",
-        "prAuthorCount": 3,
+        "prAuthorCount": 4,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1044,7 +1123,7 @@
         "name": "SANTHOSH KUMAR M",
         "avatarUrl": "https://avatars.githubusercontent.com/u/201310446?v=4",
         "profileUrl": "https://github.com/SanthoshKumar021",
-        "prAuthorCount": 2,
+        "prAuthorCount": 3,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1222,7 +1301,7 @@
       "name": "Prakriti Dhanasekar",
       "avatarUrl": "https://avatars.githubusercontent.com/u/205805076?v=4",
       "profileUrl": "https://github.com/PRAKRITI12918",
-      "prAuthorCount": 4,
+      "prAuthorCount": 5,
       "commitCount": 0,
       "reviewCount": 0
     },
@@ -1240,7 +1319,7 @@
       "name": "SANTHOSH KUMAR M",
       "avatarUrl": "https://avatars.githubusercontent.com/u/201310446?v=4",
       "profileUrl": "https://github.com/SanthoshKumar021",
-      "prAuthorCount": 2,
+      "prAuthorCount": 3,
       "commitCount": 0,
       "reviewCount": 0
     },
@@ -1285,12 +1364,45 @@
       "name": "Yuvaraja Selvaraj",
       "avatarUrl": "https://avatars.githubusercontent.com/u/201304189?v=4",
       "profileUrl": "https://github.com/YuvarajaSelvaraj158",
-      "prAuthorCount": 3,
+      "prAuthorCount": 4,
       "commitCount": 0,
       "reviewCount": 0
     }
   ],
   "storyLinks": [
+    {
+      "storyId": "PLS-03",
+      "pullRequestNumbers": [
+        46
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "PLS-05",
+      "pullRequestNumbers": [
+        46,
+        32
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "FLW-06",
+      "pullRequestNumbers": [
+        45
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "SPH-04",
+      "pullRequestNumbers": [
+        44
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
     {
       "storyId": "FLW-05",
       "pullRequestNumbers": [
@@ -1387,14 +1499,6 @@
       "storyId": "SHL-13",
       "pullRequestNumbers": [
         34
-      ],
-      "source": "pr_body",
-      "verified": false
-    },
-    {
-      "storyId": "PLS-05",
-      "pullRequestNumbers": [
-        32
       ],
       "source": "pr_body",
       "verified": false
@@ -1617,6 +1721,132 @@
   ],
   "ci": [
     {
+      "pullRequestNumber": 46,
+      "pullRequestTitle": "PLS-03: Promote waitlist when a seat opens",
+      "headSha": "e2c8ce3680c7a3721d9fe3bd01311599a684341d",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52721304181/job/163167520108",
+      "startedAt": "2026-12-30T09:28:26Z",
+      "completedAt": "2026-12-30T09:28:26Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 46,
+      "pullRequestTitle": "PLS-03: Promote waitlist when a seat opens",
+      "headSha": "e2c8ce3680c7a3721d9fe3bd01311599a684341d",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52721304116/job/163167516563",
+      "startedAt": "2026-12-30T09:28:33Z",
+      "completedAt": "2026-12-30T09:31:24Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 45,
+      "pullRequestTitle": "FLOW - 06- Hide Tasks nav without approve permission",
+      "headSha": "3601896625a783f74b3bcbdfb0ddd30d344177bb",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52700449085/job/163098294655",
+      "startedAt": "2026-12-30T07:08:52Z",
+      "completedAt": "2026-12-30T07:08:52Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 45,
+      "pullRequestTitle": "FLOW - 06- Hide Tasks nav without approve permission",
+      "headSha": "3601896625a783f74b3bcbdfb0ddd30d344177bb",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52700449226/job/163098292974",
+      "startedAt": "2026-12-30T07:09:00Z",
+      "completedAt": "2026-12-30T07:12:38Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 21,
+      "pullRequestTitle": "SHL-09-Standardise app-local import aliases",
+      "headSha": "ea6867ee394504db2ba197fa2e86e6fbd28da638",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52691146718/job/163067969094",
+      "startedAt": "2026-12-30T06:00:56Z",
+      "completedAt": "2026-12-30T06:04:37Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 44,
+      "pullRequestTitle": "SPH-04 — Leave Community",
+      "headSha": "4a86f70df57ae3dff45ee5ba47417738d6d0c727",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52678815095/job/163027636260",
+      "startedAt": "2026-12-30T04:25:47Z",
+      "completedAt": "2026-12-30T04:25:46Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 44,
+      "pullRequestTitle": "SPH-04 — Leave Community",
+      "headSha": "4a86f70df57ae3dff45ee5ba47417738d6d0c727",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52678813216/job/163027630530",
+      "startedAt": "2026-12-30T04:25:46Z",
+      "completedAt": "2026-12-30T04:25:45Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 44,
+      "pullRequestTitle": "SPH-04 — Leave Community",
+      "headSha": "4a86f70df57ae3dff45ee5ba47417738d6d0c727",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52678813202/job/163027628080",
+      "startedAt": "2026-12-30T04:25:52Z",
+      "completedAt": "2026-12-30T04:28:46Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 24,
+      "pullRequestTitle": "Enforce membership-aware access in Sphere",
+      "headSha": "35f7168b00deb01d5f563507223176de3bdaf9f7",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52676053461/job/163018509809",
+      "startedAt": "2026-12-30T04:05:07Z",
+      "completedAt": "2026-12-30T04:07:37Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
       "pullRequestNumber": 43,
       "pullRequestTitle": "FLW-05 — Filter includes advisor-approved requests",
       "headSha": "467f4a0ef11e6b217339e57695531568d39a4111",
@@ -1640,20 +1870,6 @@
       "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52660991074/job/162969004185",
       "startedAt": "2026-12-30T02:13:47Z",
       "completedAt": "2026-12-30T02:16:17Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 21,
-      "pullRequestTitle": "SHL-09-Standardise app-local import aliases",
-      "headSha": "0d412e6ad42c79da1748082b0be8bf391de24243",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52486407649/job/162373432850",
-      "startedAt": "2026-12-29T08:58:37Z",
-      "completedAt": "2026-12-29T09:01:07Z",
       "gates": {
         "overall": "success"
       }
@@ -1710,20 +1926,6 @@
       "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52657216656/job/162956461294",
       "startedAt": "2026-12-30T01:46:02Z",
       "completedAt": "2026-12-30T01:48:46Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 24,
-      "pullRequestTitle": "Enforce membership-aware access in Sphere",
-      "headSha": "41454103c960065f7810d0d910848f4d0fc2eec4",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52537643203/job/162546918924",
-      "startedAt": "2026-12-29T14:07:40Z",
-      "completedAt": "2026-12-29T14:10:58Z",
       "gates": {
         "overall": "success"
       }
