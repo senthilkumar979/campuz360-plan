@@ -91,6 +91,42 @@ const pullRequests = prs.map(pr => {
   };
 }).sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
 
+async function listCheckRuns(sha) {
+  const all = [];
+  for (let page = 1; page <= 10; page++) {
+    const result = await api(`/repos/${SOURCE_REPO}/commits/${sha}/check-runs?per_page=100&page=${page}`);
+    const rows = result.check_runs || [];
+    all.push(...rows);
+    if (rows.length < 100) break;
+  }
+  return all;
+}
+
+const ci = [];
+for (const pr of pullRequests.filter(item => item.state === "open")) {
+  const checks = await listCheckRuns(pr.headSha);
+  for (const check of checks) {
+    const conclusion = check.conclusion || null;
+    const overall = conclusion === "failure" || conclusion === "timed_out" || conclusion === "action_required"
+      ? "failure"
+      : check.status !== "completed" ? "pending"
+      : conclusion === "success" || conclusion === "neutral" || conclusion === "skipped" ? "success"
+      : "unknown";
+    ci.push({
+      pullRequestNumber: pr.number,
+      pullRequestTitle: pr.title,
+      headSha: pr.headSha,
+      name: check.name,
+      status: check.status,
+      conclusion,
+      url: check.html_url || check.details_url || pr.url,
+      startedAt: check.started_at || null,
+      completedAt: check.completed_at || null,
+      gates: { overall }
+    });
+  }
+}
+
 const now = new Date().toISOString();
 const snapshot = {
   schemaVersion: 1,
@@ -100,8 +136,7 @@ const snapshot = {
   pullRequests,
   contributors: [...contributors.values()].sort((a, b) => a.login.localeCompare(b.login)),
   storyLinks: mapStoryLinks(prs),
-  // Deliberately empty until CI check/job enrichment can distinguish required gates.
-  ci: [],
+  ci,
   sync: { status: "healthy", lastError: null }
 };
 
