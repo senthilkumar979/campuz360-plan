@@ -1,14 +1,1182 @@
 {
   "schemaVersion": 1,
   "repository": "senthilkumar979/campuz360",
-  "generatedAt": null,
-  "lastSuccessfulSyncAt": null,
-  "pullRequests": [],
-  "contributors": [],
-  "storyLinks": [],
+  "generatedAt": "2026-12-30T02:44:29.521Z",
+  "lastSuccessfulSyncAt": "2026-12-30T02:44:29.521Z",
+  "pullRequests": [
+    {
+      "number": 43,
+      "title": "FLW-05 — Filter includes advisor-approved requests",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/43",
+      "state": "open",
+      "draft": false,
+      "author": "Developer-ArunPandi",
+      "baseBranch": "main",
+      "headBranch": "flow/flw-05-advisor-approved-filter",
+      "headSha": "467f4a0ef11e6b217339e57695531568d39a4111",
+      "createdAt": "2026-12-30T02:06:52Z",
+      "updatedAt": "2026-12-30T02:13:36Z",
+      "mergedAt": null,
+      "storyIds": [
+        "FLW-05"
+      ]
+    },
+    {
+      "number": 21,
+      "title": "SHL-09-Standardise app-local import aliases",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/21",
+      "state": "open",
+      "draft": false,
+      "author": "prrasanna",
+      "baseBranch": "main",
+      "headBranch": "feature/SHL-09-import-aliases",
+      "headSha": "0d412e6ad42c79da1748082b0be8bf391de24243",
+      "createdAt": "2026-12-28T13:29:37Z",
+      "updatedAt": "2026-12-30T01:56:33Z",
+      "mergedAt": null,
+      "storyIds": [
+        "FLW-01",
+        "SHL-06",
+        "SHL-07",
+        "SHL-09",
+        "SPH-01"
+      ]
+    },
+    {
+      "number": 40,
+      "title": "fix pulse: validate event creation and handle duplicate registration …",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/40",
+      "state": "closed",
+      "draft": false,
+      "author": "umarfarukmohamed",
+      "baseBranch": "main",
+      "headBranch": "Pulse/PLS-01-Show-create-and-register-Errors",
+      "headSha": "1ef21737c370412711bfa54006820b29a69fbf8a",
+      "createdAt": "2026-12-29T16:10:16Z",
+      "updatedAt": "2026-12-30T01:55:59Z",
+      "mergedAt": null,
+      "storyIds": [
+        "PLS-01"
+      ]
+    },
+    {
+      "number": 42,
+      "title": "fix(residence): resolve maintenance action typecheck errors",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/42",
+      "state": "merged",
+      "draft": false,
+      "author": "senthilkumar979",
+      "baseBranch": "main",
+      "headBranch": "fix/pr-40-residence-typecheck",
+      "headSha": "607342b99c9c1af957de80efdeca1b598586775c",
+      "createdAt": "2026-12-30T01:39:04Z",
+      "updatedAt": "2026-12-30T01:50:57Z",
+      "mergedAt": "2026-12-30T01:50:57Z",
+      "storyIds": []
+    },
+    {
+      "number": 24,
+      "title": "Enforce membership-aware access in Sphere",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/24",
+      "state": "open",
+      "draft": false,
+      "author": "ARUNKUMAR09999",
+      "baseBranch": "main",
+      "headBranch": "sph-03-membership-privacy",
+      "headSha": "41454103c960065f7810d0d910848f4d0fc2eec4",
+      "createdAt": "2026-12-28T14:44:16Z",
+      "updatedAt": "2026-12-30T01:35:39Z",
+      "mergedAt": null,
+      "storyIds": [
+        "SPH-03"
+      ]
+    },
+    {
+      "number": 41,
+      "title": "CON-03- Open notification links and mark all read",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/41",
+      "state": "merged",
+      "draft": false,
+      "author": "kiruthika-20055",
+      "baseBranch": "main",
+      "headBranch": "connect/con-03-verify-inbox",
+      "headSha": "09582d365a65693b1725a167588041ab63ba12b4",
+      "createdAt": "2026-12-29T17:04:17Z",
+      "updatedAt": "2026-12-30T01:29:19Z",
+      "mergedAt": "2026-12-30T01:29:19Z",
+      "storyIds": [
+        "CON-03",
+        "CON-06"
+      ]
+    },
+    {
+      "number": 39,
+      "title": "RES-03 — Admin decides room-change requests",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/39",
+      "state": "merged",
+      "draft": false,
+      "author": "BalaramanL2006",
+      "baseBranch": "main",
+      "headBranch": "residence/res-03-admin-room-change-requests",
+      "headSha": "a50516222808ef906acdc6221eb2d2224246bdf5",
+      "createdAt": "2026-12-29T16:07:09Z",
+      "updatedAt": "2026-12-30T01:27:09Z",
+      "mergedAt": "2026-12-30T01:27:09Z",
+      "storyIds": [
+        "RES-03"
+      ]
+    },
+    {
+      "number": 32,
+      "title": "fix pulse: restrict attendee tools to event organizers (PLS-05)",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/32",
+      "state": "merged",
+      "draft": false,
+      "author": "PRAKRITI12918",
+      "baseBranch": "main",
+      "headBranch": "pulse/pls-05-organizer-only-attendee-tools",
+      "headSha": "f2ca8f29fa877d6fa4d15a408c9496a04dd12811",
+      "createdAt": "2026-12-29T11:21:03Z",
+      "updatedAt": "2026-12-30T01:25:01Z",
+      "mergedAt": "2026-12-30T01:25:01Z",
+      "storyIds": [
+        "PLS-05"
+      ]
+    },
+    {
+      "number": 38,
+      "title": "Notify approvers when leave is submitted (FLOW-03)",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/38",
+      "state": "merged",
+      "draft": false,
+      "author": "YuvarajaSelvaraj158",
+      "baseBranch": "main",
+      "headBranch": "flow/flw-03-notify-approvers",
+      "headSha": "fd7f2a2e877b90cf7d37c47a1e1744f60a4f3410",
+      "createdAt": "2026-12-29T15:53:10Z",
+      "updatedAt": "2026-12-30T01:23:57Z",
+      "mergedAt": "2026-12-30T01:23:57Z",
+      "storyIds": [
+        "FLW-03"
+      ]
+    },
+    {
+      "number": 37,
+      "title": "CON-02 - Respect Announcement Audience",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/37",
+      "state": "merged",
+      "draft": false,
+      "author": "Dhara-06",
+      "baseBranch": "main",
+      "headBranch": "connect/con-02-respect-announcement-audience",
+      "headSha": "160ee76a3e90786e7cea9975fea42fbe70df2171",
+      "createdAt": "2026-12-29T15:51:06Z",
+      "updatedAt": "2026-12-30T01:21:21Z",
+      "mergedAt": "2026-12-30T01:21:21Z",
+      "storyIds": [
+        "CON-02"
+      ]
+    },
+    {
+      "number": 36,
+      "title": "RES-01 — Show housing and maintenance errors",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/36",
+      "state": "merged",
+      "draft": false,
+      "author": "KamaliGK123",
+      "baseBranch": "main",
+      "headBranch": "residence/res-01-housing-maintenance-errors",
+      "headSha": "e39a6e14f7affcb196a0625d60f57915d0315057",
+      "createdAt": "2026-12-29T15:03:54Z",
+      "updatedAt": "2026-12-30T01:19:52Z",
+      "mergedAt": "2026-12-30T01:19:51Z",
+      "storyIds": [
+        "RES-01"
+      ]
+    },
+    {
+      "number": 35,
+      "title": "SHL-10-Use workspace package exports for shared and cross-app code",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/35",
+      "state": "merged",
+      "draft": false,
+      "author": "prrasanna",
+      "baseBranch": "main",
+      "headBranch": "shell/SHL-10-workspace-package-exports",
+      "headSha": "bbc65f493b59efad0155dbce9dfd1cc76d04d682",
+      "createdAt": "2026-12-29T12:30:51Z",
+      "updatedAt": "2026-12-30T01:19:09Z",
+      "mergedAt": "2026-12-30T01:19:09Z",
+      "storyIds": [
+        "SHL-07",
+        "SHL-10"
+      ]
+    },
+    {
+      "number": 34,
+      "title": "SHL-13: Define incremental data update and pagination contracts",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/34",
+      "state": "merged",
+      "draft": false,
+      "author": "madhuraja05",
+      "baseBranch": "main",
+      "headBranch": "SHL-13-incremental-updates-pagination",
+      "headSha": "39401364bf10e1bc07328411f5f810fac9d7b2d5",
+      "createdAt": "2026-12-29T12:07:56Z",
+      "updatedAt": "2026-12-30T01:18:04Z",
+      "mergedAt": "2026-12-30T01:18:04Z",
+      "storyIds": [
+        "SHL-12",
+        "SHL-13"
+      ]
+    },
+    {
+      "number": 33,
+      "title": "test nexus: avoid dynamic import timeout in avatar.test.ts",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/33",
+      "state": "merged",
+      "draft": false,
+      "author": "PRAKRITI12918",
+      "baseBranch": "main",
+      "headBranch": "nexus/nex-ci-avatar-test-timeout",
+      "headSha": "62015a944f26c52c13ffa12616670271c67f2f8f",
+      "createdAt": "2026-12-29T11:38:54Z",
+      "updatedAt": "2026-12-30T01:17:21Z",
+      "mergedAt": "2026-12-30T01:17:21Z",
+      "storyIds": []
+    },
+    {
+      "number": 31,
+      "title": "SHL-12: Define a mobile-compatible authentication and API contract",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/31",
+      "state": "merged",
+      "draft": false,
+      "author": "anu05anusuya-jpg",
+      "baseBranch": "main",
+      "headBranch": "shell/shl-12-mobile-auth-contract",
+      "headSha": "ae18d066cf4d562585a392e74e25b6aca965dee0",
+      "createdAt": "2026-12-29T09:54:17Z",
+      "updatedAt": "2026-12-30T01:16:05Z",
+      "mergedAt": "2026-12-30T01:16:05Z",
+      "storyIds": [
+        "SHL-12"
+      ]
+    },
+    {
+      "number": 30,
+      "title": "FLW-02 — Attach a file to a leave request ",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/30",
+      "state": "merged",
+      "draft": false,
+      "author": "Developer-ArunPandi",
+      "baseBranch": "main",
+      "headBranch": "flow/flw-02-attach-file",
+      "headSha": "56ccf9f468ad0c4b85f655ef45b4496978ee65f5",
+      "createdAt": "2026-12-29T09:53:46Z",
+      "updatedAt": "2026-12-30T01:14:45Z",
+      "mergedAt": "2026-12-30T01:14:45Z",
+      "storyIds": [
+        "FLW-02"
+      ]
+    },
+    {
+      "number": 26,
+      "title": "CON-01 Show publish and preference errors",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/26",
+      "state": "merged",
+      "draft": false,
+      "author": "Dhara-06",
+      "baseBranch": "main",
+      "headBranch": "connect/con-01-Show-publish-and-preference-error",
+      "headSha": "93527b41330b37e37c9f640ecd1a5dc6666a352e",
+      "createdAt": "2026-12-28T17:48:52Z",
+      "updatedAt": "2026-12-29T08:27:56Z",
+      "mergedAt": "2026-12-29T08:26:50Z",
+      "storyIds": [
+        "CON-01"
+      ]
+    },
+    {
+      "number": 29,
+      "title": "NEX-05: Revoke User Roles",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/29",
+      "state": "merged",
+      "draft": false,
+      "author": "PRAKRITI12918",
+      "baseBranch": "main",
+      "headBranch": "nexus/nex-05-revoke-role",
+      "headSha": "235c32111d922695c6abbf9637eba67a85f6511d",
+      "createdAt": "2026-12-29T06:38:33Z",
+      "updatedAt": "2026-12-29T08:27:44Z",
+      "mergedAt": "2026-12-29T08:27:44Z",
+      "storyIds": [
+        "NEX-03",
+        "NEX-05"
+      ]
+    },
+    {
+      "number": 28,
+      "title": "CON-06: Connect Mobile and Theme Pass",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/28",
+      "state": "merged",
+      "draft": false,
+      "author": "kiruthika-20055",
+      "baseBranch": "main",
+      "headBranch": "connect/con-06-mobile-theme",
+      "headSha": "c0d1f7a14991cd9e1cfac7ff14405717de637267",
+      "createdAt": "2026-12-29T06:10:34Z",
+      "updatedAt": "2026-12-29T06:50:27Z",
+      "mergedAt": "2026-12-29T06:50:27Z",
+      "storyIds": [
+        "CON-06"
+      ]
+    },
+    {
+      "number": 25,
+      "title": "SPH-01 — Show create, join, and post errors",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/25",
+      "state": "merged",
+      "draft": false,
+      "author": "SanthoshKumar021",
+      "baseBranch": "main",
+      "headBranch": "sphere/sph-01-show-create-join-post-errors",
+      "headSha": "6bdf55e6380e96f45e084f7977ccebdedafe38af",
+      "createdAt": "2026-12-28T16:43:21Z",
+      "updatedAt": "2026-12-29T06:49:22Z",
+      "mergedAt": "2026-12-29T06:49:21Z",
+      "storyIds": [
+        "SPH-01"
+      ]
+    },
+    {
+      "number": 23,
+      "title": "SHL - 06 - Make `pnpm start` listen on localhost and 127.0.0.1",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/23",
+      "state": "merged",
+      "draft": false,
+      "author": "anu05anusuya-jpg",
+      "baseBranch": "main",
+      "headBranch": "shell/shl-06-pnpm-start-listen",
+      "headSha": "c90124444aaebeea6930445877c8898ec1586b6b",
+      "createdAt": "2026-12-28T14:27:00Z",
+      "updatedAt": "2026-12-29T06:46:17Z",
+      "mergedAt": "2026-12-29T06:46:17Z",
+      "storyIds": [
+        "SHL-06"
+      ]
+    },
+    {
+      "number": 20,
+      "title": "SHL-07 Keep handbook session chrome consistent or document the difference",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/20",
+      "state": "merged",
+      "draft": false,
+      "author": "KamaliGK123",
+      "baseBranch": "main",
+      "headBranch": "shell/shl-07-handbook-session-chrome",
+      "headSha": "7159902decd46d22dfe1b8f883de47a78caa7e89",
+      "createdAt": "2026-12-28T11:51:55Z",
+      "updatedAt": "2026-12-29T06:39:29Z",
+      "mergedAt": "2026-12-29T06:39:29Z",
+      "storyIds": [
+        "SHL-07"
+      ]
+    },
+    {
+      "number": 22,
+      "title": "feat flow : Show leave submit and decision errors (FLW-01)",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/22",
+      "state": "merged",
+      "draft": false,
+      "author": "Developer-ArunPandi",
+      "baseBranch": "main",
+      "headBranch": "flow/flw-01-leave-submit-errors",
+      "headSha": "65d0faa57f5ea2abc872c60d52cc78c0fa3f3b93",
+      "createdAt": "2026-12-28T13:52:53Z",
+      "updatedAt": "2026-12-29T06:38:39Z",
+      "mergedAt": "2026-12-29T06:38:38Z",
+      "storyIds": [
+        "FLW-01"
+      ]
+    },
+    {
+      "number": 27,
+      "title": "docs: add story workflow overview",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/27",
+      "state": "closed",
+      "draft": false,
+      "author": "ARUNKUMAR09999",
+      "baseBranch": "main",
+      "headBranch": "docs/story-workflow-overview",
+      "headSha": "275bb221aa73fb6f24ac7f85d96011f7f8bef6fd",
+      "createdAt": "2026-12-29T04:38:48Z",
+      "updatedAt": "2026-12-29T06:32:24Z",
+      "mergedAt": null,
+      "storyIds": []
+    },
+    {
+      "number": 19,
+      "title": "Enforce approver checks on decide",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/19",
+      "state": "merged",
+      "draft": false,
+      "author": "YuvarajaSelvaraj158",
+      "baseBranch": "main",
+      "headBranch": "flow/flw-04-enforce-approver-checks",
+      "headSha": "2db4732016c633463679429a6ad27b5f37bcb0f9",
+      "createdAt": "2026-12-28T10:29:20Z",
+      "updatedAt": "2026-12-28T11:44:52Z",
+      "mergedAt": "2026-12-28T11:44:52Z",
+      "storyIds": [
+        "FLW-04"
+      ]
+    },
+    {
+      "number": 17,
+      "title": "SHL-03: Make Search Available in the Mobile Header",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/17",
+      "state": "merged",
+      "draft": false,
+      "author": "kiruthika-20055",
+      "baseBranch": "main",
+      "headBranch": "shell/shl-03-mobile-search",
+      "headSha": "a9397bbaecdd70cd373c542abf53b495c3957d2e",
+      "createdAt": "2026-12-28T08:54:41Z",
+      "updatedAt": "2026-12-28T11:39:14Z",
+      "mergedAt": "2026-12-28T11:39:14Z",
+      "storyIds": [
+        "SHL-03"
+      ]
+    },
+    {
+      "number": 18,
+      "title": "SHL-01 — Installable PWA with an Offline Fallback",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/18",
+      "state": "merged",
+      "draft": false,
+      "author": "VigneshThangarasu-dev",
+      "baseBranch": "main",
+      "headBranch": "shell/shl-01-pwa-offline",
+      "headSha": "7b740da73a56c48c2adff885d6f7138b5616b383",
+      "createdAt": "2026-12-28T09:05:40Z",
+      "updatedAt": "2026-12-28T11:38:25Z",
+      "mergedAt": "2026-12-28T11:38:25Z",
+      "storyIds": [
+        "SHL-01"
+      ]
+    },
+    {
+      "number": 16,
+      "title": "NEXUS-03: Block suspended users across the platform",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/16",
+      "state": "merged",
+      "draft": false,
+      "author": "janani1566",
+      "baseBranch": "main",
+      "headBranch": "nexus/nex-03-suspended-gate",
+      "headSha": "9bbda1a4fc6fcfbd4cc2d895477bda21220e5b1a",
+      "createdAt": "2026-12-27T14:50:22Z",
+      "updatedAt": "2026-12-28T11:36:31Z",
+      "mergedAt": "2026-12-28T11:36:31Z",
+      "storyIds": [
+        "NEX-03",
+        "NEX-06"
+      ]
+    },
+    {
+      "number": 15,
+      "title": "SHL-08-Expand Shell and Nexus smoke E2E coverage",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/15",
+      "state": "merged",
+      "draft": false,
+      "author": "prrasanna",
+      "baseBranch": "main",
+      "headBranch": "shell/shl-08-smoke-e2e",
+      "headSha": "2d2bd2bd75dd15e4efde8471b23000813db42e7a",
+      "createdAt": "2026-12-27T14:49:14Z",
+      "updatedAt": "2026-12-28T11:35:43Z",
+      "mergedAt": "2026-12-28T11:35:43Z",
+      "storyIds": [
+        "SHL-08"
+      ]
+    },
+    {
+      "number": 7,
+      "title": "NEX-04: Upload and Display Profile Avatar",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/7",
+      "state": "merged",
+      "draft": false,
+      "author": "PRAKRITI12918",
+      "baseBranch": "main",
+      "headBranch": "nexus/nex-04-profile-avatar",
+      "headSha": "8b1b09b5c626886213fee70d9923f6c19eb2dadc",
+      "createdAt": "2026-12-25T20:02:37Z",
+      "updatedAt": "2026-12-28T07:40:11Z",
+      "mergedAt": "2026-12-26T10:21:47Z",
+      "storyIds": [
+        "NEX-04"
+      ]
+    },
+    {
+      "number": 10,
+      "title": "NEX-08: Show assigned roles in Directory",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/10",
+      "state": "merged",
+      "draft": false,
+      "author": "madhuraja05",
+      "baseBranch": "main",
+      "headBranch": "nexus/nex-08-show-assigned-roles",
+      "headSha": "a22f2c43e29bb46be8ca7b56f7ced1ccef6ae779",
+      "createdAt": "2026-12-26T15:22:00Z",
+      "updatedAt": "2026-12-28T06:10:51Z",
+      "mergedAt": "2026-12-28T06:10:51Z",
+      "storyIds": [
+        "NEX-05",
+        "NEX-08"
+      ]
+    },
+    {
+      "number": 14,
+      "title": "NEX-12 — Add Nexus authentication and admin authorization tests",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/14",
+      "state": "merged",
+      "draft": false,
+      "author": "BalaramanL2006",
+      "baseBranch": "main",
+      "headBranch": "nexus/NEX-12-auth-admin-authorization-tests",
+      "headSha": "824bfc14c90f88c6db96cb3e419d2e0c6aa90e4b",
+      "createdAt": "2026-12-27T13:59:44Z",
+      "updatedAt": "2026-12-27T16:28:07Z",
+      "mergedAt": "2026-12-27T16:28:07Z",
+      "storyIds": [
+        "NEX-12"
+      ]
+    },
+    {
+      "number": 12,
+      "title": "NEX-06 — Unsuspend a user",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/12",
+      "state": "merged",
+      "draft": false,
+      "author": "Backiyalakshmi03",
+      "baseBranch": "main",
+      "headBranch": "nexus/nex-06-unsuspend-user",
+      "headSha": "6b92dc32f1e2873755b114a122324cac514b01fb",
+      "createdAt": "2026-12-27T07:44:52Z",
+      "updatedAt": "2026-12-27T15:56:50Z",
+      "mergedAt": "2026-12-27T15:56:50Z",
+      "storyIds": [
+        "NEX-04",
+        "NEX-06"
+      ]
+    },
+    {
+      "number": 13,
+      "title": "SHL-05 — Require an Authenticated Session for Search",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/13",
+      "state": "merged",
+      "draft": false,
+      "author": "Dhara-06",
+      "baseBranch": "main",
+      "headBranch": "shell/shl-05-authenticated-section-search",
+      "headSha": "32e9aee9769595314e2a8ab8c0acacbba8810488",
+      "createdAt": "2026-12-27T09:59:17Z",
+      "updatedAt": "2026-12-27T15:56:20Z",
+      "mergedAt": "2026-12-27T15:56:19Z",
+      "storyIds": [
+        "SHL-05"
+      ]
+    },
+    {
+      "number": 11,
+      "title": "NEX-02-Complete Password Reset Journey",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/11",
+      "state": "merged",
+      "draft": false,
+      "author": "KamaliGK123",
+      "baseBranch": "main",
+      "headBranch": "nexus/nex-02-password-reset-journey",
+      "headSha": "ba1cca1c794be23913cda120ce9a61a30d770dd4",
+      "createdAt": "2026-12-26T15:33:22Z",
+      "updatedAt": "2026-12-26T16:36:02Z",
+      "mergedAt": "2026-12-26T16:36:02Z",
+      "storyIds": [
+        "NEX-02"
+      ]
+    },
+    {
+      "number": 9,
+      "title": "NEX-10: Document first platform administrator promotion",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/9",
+      "state": "merged",
+      "draft": false,
+      "author": "ARUNKUMAR09999",
+      "baseBranch": "main",
+      "headBranch": "nexus/nex-10-first-admin-runbook",
+      "headSha": "af1281f7712e31c36918337aae123c783297dbd3",
+      "createdAt": "2026-12-26T12:44:46Z",
+      "updatedAt": "2026-12-26T16:00:13Z",
+      "mergedAt": "2026-12-26T16:00:13Z",
+      "storyIds": [
+        "NEX-10"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "SHL-04 — Show pending approvals only to users who can act on them",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/4",
+      "state": "merged",
+      "draft": false,
+      "author": "YuvarajaSelvaraj158",
+      "baseBranch": "main",
+      "headBranch": "shell/shl-04-pending-approvals",
+      "headSha": "ab5dbaf996b49de4b9ea316cba333ce1966d2029",
+      "createdAt": "2026-12-25T15:50:14Z",
+      "updatedAt": "2026-12-26T15:59:07Z",
+      "mergedAt": "2026-12-26T15:59:06Z",
+      "storyIds": [
+        "SHL-04"
+      ]
+    },
+    {
+      "number": 8,
+      "title": "NEX-01: Show authentication errors on sign-in, sign-up and reset",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/8",
+      "state": "merged",
+      "draft": false,
+      "author": "prrasanna",
+      "baseBranch": "main",
+      "headBranch": "nexus/nex-01-auth-errors",
+      "headSha": "6358dc40cb740f72bde01326266a5ec035e378fa",
+      "createdAt": "2026-12-26T04:35:53Z",
+      "updatedAt": "2026-12-26T12:27:31Z",
+      "mergedAt": "2026-12-26T10:21:18Z",
+      "storyIds": [
+        "NEX-01"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "SHL-02 — Show the correct unread notification badge on Search",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/2",
+      "state": "merged",
+      "draft": false,
+      "author": "Developer-ArunPandi",
+      "baseBranch": "main",
+      "headBranch": "shell/shl-02-unread-notification-badge",
+      "headSha": "944c4c9937ecd0660571ee2ea4f838a04f4e88fb",
+      "createdAt": "2026-12-25T14:50:00Z",
+      "updatedAt": "2026-12-26T10:25:06Z",
+      "mergedAt": "2026-12-26T10:25:06Z",
+      "storyIds": [
+        "SHL-02"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "NEX-07 — Paginate and Search the User Directory",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/3",
+      "state": "merged",
+      "draft": false,
+      "author": "SanthoshKumar021",
+      "baseBranch": "main",
+      "headBranch": "nexus/nex-07-directory-pagination",
+      "headSha": "c164f5f814fe60cdf7508114fec8336073c99b5a",
+      "createdAt": "2026-12-25T14:52:45Z",
+      "updatedAt": "2026-12-26T10:24:26Z",
+      "mergedAt": "2026-12-26T10:24:26Z",
+      "storyIds": [
+        "NEX-07"
+      ]
+    },
+    {
+      "number": 5,
+      "title": "NEX-11 — Make the audit log readable",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/5",
+      "state": "merged",
+      "draft": false,
+      "author": "VigneshThangarasu-dev",
+      "baseBranch": "main",
+      "headBranch": "nexus/nex-11-audit-log",
+      "headSha": "ecb32290bda8e322e98f2c1fc85c6468466c10d3",
+      "createdAt": "2026-12-25T16:00:54Z",
+      "updatedAt": "2026-12-26T10:23:42Z",
+      "mergedAt": "2026-12-26T10:23:42Z",
+      "storyIds": [
+        "NEX-11"
+      ]
+    },
+    {
+      "number": 6,
+      "title": "NEX-09 — Manage organisational hierarchy and membership Backlog:ip completed",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/6",
+      "state": "merged",
+      "draft": false,
+      "author": "Dhara-06",
+      "baseBranch": "main",
+      "headBranch": "nexux/nex-09-organisational-hierarchy",
+      "headSha": "56d4f841ab08912c6b125253c39d9cad2646e1cf",
+      "createdAt": "2026-12-25T17:33:20Z",
+      "updatedAt": "2026-12-26T10:22:38Z",
+      "mergedAt": "2026-12-26T10:22:37Z",
+      "storyIds": [
+        "NEX-09"
+      ]
+    },
+    {
+      "number": 1,
+      "title": "docs: add cohort setup, workflow, dependency and PR review guides",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/1",
+      "state": "merged",
+      "draft": false,
+      "author": "Umarfarook1912",
+      "baseBranch": "main",
+      "headBranch": "docs",
+      "headSha": "323f44dd1989a28a14e30b7e98404954ea294586",
+      "createdAt": "2026-12-24T07:25:35Z",
+      "updatedAt": "2026-12-24T08:00:53Z",
+      "mergedAt": "2026-12-24T08:00:52Z",
+      "storyIds": []
+    }
+  ],
+  "contributors": [
+    {
+      "login": "anu05anusuya-jpg",
+      "prAuthorCount": 2,
+      "commitCount": 0,
+      "reviewCount": 0
+    },
+    {
+      "login": "ARUNKUMAR09999",
+      "prAuthorCount": 3,
+      "commitCount": 0,
+      "reviewCount": 0
+    },
+    {
+      "login": "Backiyalakshmi03",
+      "prAuthorCount": 1,
+      "commitCount": 0,
+      "reviewCount": 0
+    },
+    {
+      "login": "BalaramanL2006",
+      "prAuthorCount": 2,
+      "commitCount": 0,
+      "reviewCount": 0
+    },
+    {
+      "login": "Developer-ArunPandi",
+      "prAuthorCount": 4,
+      "commitCount": 0,
+      "reviewCount": 0
+    },
+    {
+      "login": "Dhara-06",
+      "prAuthorCount": 4,
+      "commitCount": 0,
+      "reviewCount": 0
+    },
+    {
+      "login": "janani1566",
+      "prAuthorCount": 1,
+      "commitCount": 0,
+      "reviewCount": 0
+    },
+    {
+      "login": "KamaliGK123",
+      "prAuthorCount": 3,
+      "commitCount": 0,
+      "reviewCount": 0
+    },
+    {
+      "login": "kiruthika-20055",
+      "prAuthorCount": 3,
+      "commitCount": 0,
+      "reviewCount": 0
+    },
+    {
+      "login": "madhuraja05",
+      "prAuthorCount": 2,
+      "commitCount": 0,
+      "reviewCount": 0
+    },
+    {
+      "login": "PRAKRITI12918",
+      "prAuthorCount": 4,
+      "commitCount": 0,
+      "reviewCount": 0
+    },
+    {
+      "login": "prrasanna",
+      "prAuthorCount": 4,
+      "commitCount": 0,
+      "reviewCount": 0
+    },
+    {
+      "login": "SanthoshKumar021",
+      "prAuthorCount": 2,
+      "commitCount": 0,
+      "reviewCount": 0
+    },
+    {
+      "login": "senthilkumar979",
+      "prAuthorCount": 1,
+      "commitCount": 0,
+      "reviewCount": 0
+    },
+    {
+      "login": "Umarfarook1912",
+      "prAuthorCount": 1,
+      "commitCount": 0,
+      "reviewCount": 0
+    },
+    {
+      "login": "umarfarukmohamed",
+      "prAuthorCount": 1,
+      "commitCount": 0,
+      "reviewCount": 0
+    },
+    {
+      "login": "VigneshThangarasu-dev",
+      "prAuthorCount": 2,
+      "commitCount": 0,
+      "reviewCount": 0
+    },
+    {
+      "login": "YuvarajaSelvaraj158",
+      "prAuthorCount": 3,
+      "commitCount": 0,
+      "reviewCount": 0
+    }
+  ],
+  "storyLinks": [
+    {
+      "storyId": "FLW-05",
+      "pullRequestNumbers": [
+        43
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "CON-03",
+      "pullRequestNumbers": [
+        41
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "CON-06",
+      "pullRequestNumbers": [
+        41,
+        28
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "PLS-01",
+      "pullRequestNumbers": [
+        40
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "RES-03",
+      "pullRequestNumbers": [
+        39
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "FLW-03",
+      "pullRequestNumbers": [
+        38
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "CON-02",
+      "pullRequestNumbers": [
+        37
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "RES-01",
+      "pullRequestNumbers": [
+        36
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "SHL-07",
+      "pullRequestNumbers": [
+        35,
+        21,
+        20
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "SHL-10",
+      "pullRequestNumbers": [
+        35
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "SHL-12",
+      "pullRequestNumbers": [
+        34,
+        31
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "SHL-13",
+      "pullRequestNumbers": [
+        34
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "PLS-05",
+      "pullRequestNumbers": [
+        32
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "FLW-02",
+      "pullRequestNumbers": [
+        30
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "NEX-03",
+      "pullRequestNumbers": [
+        29,
+        16
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "NEX-05",
+      "pullRequestNumbers": [
+        29,
+        10
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "CON-01",
+      "pullRequestNumbers": [
+        26
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "SPH-01",
+      "pullRequestNumbers": [
+        25,
+        21
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "SPH-03",
+      "pullRequestNumbers": [
+        24
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "SHL-06",
+      "pullRequestNumbers": [
+        23,
+        21
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "FLW-01",
+      "pullRequestNumbers": [
+        22,
+        21
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "SHL-09",
+      "pullRequestNumbers": [
+        21
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "FLW-04",
+      "pullRequestNumbers": [
+        19
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "SHL-01",
+      "pullRequestNumbers": [
+        18
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "SHL-03",
+      "pullRequestNumbers": [
+        17
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "NEX-06",
+      "pullRequestNumbers": [
+        16,
+        12
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "SHL-08",
+      "pullRequestNumbers": [
+        15
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "NEX-12",
+      "pullRequestNumbers": [
+        14
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "SHL-05",
+      "pullRequestNumbers": [
+        13
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "NEX-04",
+      "pullRequestNumbers": [
+        12,
+        7
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "NEX-02",
+      "pullRequestNumbers": [
+        11
+      ],
+      "source": "pr_title",
+      "verified": false
+    },
+    {
+      "storyId": "NEX-08",
+      "pullRequestNumbers": [
+        10
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "NEX-10",
+      "pullRequestNumbers": [
+        9
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "NEX-01",
+      "pullRequestNumbers": [
+        8
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "NEX-09",
+      "pullRequestNumbers": [
+        6
+      ],
+      "source": "pr_title",
+      "verified": false
+    },
+    {
+      "storyId": "NEX-11",
+      "pullRequestNumbers": [
+        5
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "SHL-04",
+      "pullRequestNumbers": [
+        4
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "NEX-07",
+      "pullRequestNumbers": [
+        3
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "SHL-02",
+      "pullRequestNumbers": [
+        2
+      ],
+      "source": "pr_body",
+      "verified": false
+    }
+  ],
   "ci": [],
   "sync": {
-    "status": "not_configured",
+    "status": "healthy",
     "lastError": null
   }
 }
