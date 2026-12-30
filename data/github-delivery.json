@@ -1,9 +1,87 @@
 {
   "schemaVersion": 1,
   "repository": "senthilkumar979/campuz360",
-  "generatedAt": "2026-12-30T09:57:49.530Z",
-  "lastSuccessfulSyncAt": "2026-12-30T09:57:49.530Z",
+  "generatedAt": "2026-12-30T17:34:16.172Z",
+  "lastSuccessfulSyncAt": "2026-12-30T17:34:16.172Z",
   "pullRequests": [
+    {
+      "number": 48,
+      "title": "feat pulse: add calendar empty state and mobile agenda (PLS-04)",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/48",
+      "state": "open",
+      "draft": false,
+      "author": "umarfarukmohamed",
+      "baseBranch": "main",
+      "headBranch": "Pulse/PLS-04-Calendar-Empty-State-and-Mobile-Agenda",
+      "headSha": "eaeceff7cd831d958454f24edf2a5af2e3c36911",
+      "createdAt": "2026-12-30T15:12:44Z",
+      "updatedAt": "2026-12-30T15:40:21Z",
+      "mergedAt": null,
+      "storyIds": [
+        "PLS-04"
+      ],
+      "authorProfile": {
+        "login": "umarfarukmohamed",
+        "name": "Umar Faruk M",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/309624943?v=4",
+        "profileUrl": "https://github.com/umarfarukmohamed",
+        "prAuthorCount": 2,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 49,
+      "title": "CON 05: Preferences empty state and first save",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/49",
+      "state": "open",
+      "draft": false,
+      "author": "janani1566",
+      "baseBranch": "main",
+      "headBranch": "connect/con-05-prefs-empty-state",
+      "headSha": "21d91b1a502973fef52dfa756ab608f16fd1a37f",
+      "createdAt": "2026-12-30T15:22:50Z",
+      "updatedAt": "2026-12-30T15:23:02Z",
+      "mergedAt": null,
+      "storyIds": [
+        "CON-05"
+      ],
+      "authorProfile": {
+        "login": "janani1566",
+        "name": "Janani M",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200576588?v=4",
+        "profileUrl": "https://github.com/janani1566",
+        "prAuthorCount": 2,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 47,
+      "title": "RES-02 — Resident sees and tracks room-change requests  ",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/47",
+      "state": "open",
+      "draft": false,
+      "author": "KamaliGK123",
+      "baseBranch": "main",
+      "headBranch": "residence/res-02-room-change-requests",
+      "headSha": "f1c03e5ff05a9659394cff37c03679a90fb2da19",
+      "createdAt": "2026-12-30T14:41:13Z",
+      "updatedAt": "2026-12-30T14:41:26Z",
+      "mergedAt": null,
+      "storyIds": [
+        "RES-02"
+      ],
+      "authorProfile": {
+        "login": "KamaliGK123",
+        "name": "Kamali Ganesan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200575884?v=4",
+        "profileUrl": "https://github.com/KamaliGK123",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
     {
       "number": 46,
       "title": "PLS-03: Promote waitlist when a seat opens",
@@ -186,7 +264,7 @@
         "name": "Umar Faruk M",
         "avatarUrl": "https://avatars.githubusercontent.com/u/309624943?v=4",
         "profileUrl": "https://github.com/umarfarukmohamed",
-        "prAuthorCount": 1,
+        "prAuthorCount": 2,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -367,7 +445,7 @@
         "name": "Kamali Ganesan",
         "avatarUrl": "https://avatars.githubusercontent.com/u/200575884?v=4",
         "profileUrl": "https://github.com/KamaliGK123",
-        "prAuthorCount": 3,
+        "prAuthorCount": 4,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -654,7 +732,7 @@
         "name": "Kamali Ganesan",
         "avatarUrl": "https://avatars.githubusercontent.com/u/200575884?v=4",
         "profileUrl": "https://github.com/KamaliGK123",
-        "prAuthorCount": 3,
+        "prAuthorCount": 4,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -809,7 +887,7 @@
         "name": "Janani M",
         "avatarUrl": "https://avatars.githubusercontent.com/u/200576588?v=4",
         "profileUrl": "https://github.com/janani1566",
-        "prAuthorCount": 1,
+        "prAuthorCount": 2,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -993,7 +1071,7 @@
         "name": "Kamali Ganesan",
         "avatarUrl": "https://avatars.githubusercontent.com/u/200575884?v=4",
         "profileUrl": "https://github.com/KamaliGK123",
-        "prAuthorCount": 3,
+        "prAuthorCount": 4,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1265,7 +1343,7 @@
       "name": "Janani M",
       "avatarUrl": "https://avatars.githubusercontent.com/u/200576588?v=4",
       "profileUrl": "https://github.com/janani1566",
-      "prAuthorCount": 1,
+      "prAuthorCount": 2,
       "commitCount": 0,
       "reviewCount": 0
     },
@@ -1274,7 +1352,7 @@
       "name": "Kamali Ganesan",
       "avatarUrl": "https://avatars.githubusercontent.com/u/200575884?v=4",
       "profileUrl": "https://github.com/KamaliGK123",
-      "prAuthorCount": 3,
+      "prAuthorCount": 4,
       "commitCount": 0,
       "reviewCount": 0
     },
@@ -1346,7 +1424,7 @@
       "name": "Umar Faruk M",
       "avatarUrl": "https://avatars.githubusercontent.com/u/309624943?v=4",
       "profileUrl": "https://github.com/umarfarukmohamed",
-      "prAuthorCount": 1,
+      "prAuthorCount": 2,
       "commitCount": 0,
       "reviewCount": 0
     },
@@ -1370,6 +1448,30 @@
     }
   ],
   "storyLinks": [
+    {
+      "storyId": "CON-05",
+      "pullRequestNumbers": [
+        49
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "PLS-04",
+      "pullRequestNumbers": [
+        48
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "RES-02",
+      "pullRequestNumbers": [
+        47
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
     {
       "storyId": "PLS-03",
       "pullRequestNumbers": [
@@ -1720,6 +1822,90 @@
     }
   ],
   "ci": [
+    {
+      "pullRequestNumber": 48,
+      "pullRequestTitle": "feat pulse: add calendar empty state and mobile agenda (PLS-04)",
+      "headSha": "eaeceff7cd831d958454f24edf2a5af2e3c36911",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52778061680/job/163359553436",
+      "startedAt": "2026-12-30T15:12:52Z",
+      "completedAt": "2026-12-30T15:12:51Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 48,
+      "pullRequestTitle": "feat pulse: add calendar empty state and mobile agenda (PLS-04)",
+      "headSha": "eaeceff7cd831d958454f24edf2a5af2e3c36911",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52778061731/job/163359550956",
+      "startedAt": "2026-12-30T15:12:58Z",
+      "completedAt": "2026-12-30T15:15:45Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 49,
+      "pullRequestTitle": "CON 05: Preferences empty state and first save",
+      "headSha": "21d91b1a502973fef52dfa756ab608f16fd1a37f",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52779908374/job/163365867772",
+      "startedAt": "2026-12-30T15:22:56Z",
+      "completedAt": "2026-12-30T15:22:55Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 49,
+      "pullRequestTitle": "CON 05: Preferences empty state and first save",
+      "headSha": "21d91b1a502973fef52dfa756ab608f16fd1a37f",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52779908321/job/163365863702",
+      "startedAt": "2026-12-30T15:23:03Z",
+      "completedAt": "2026-12-30T15:26:39Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 47,
+      "pullRequestTitle": "RES-02 — Resident sees and tracks room-change requests  ",
+      "headSha": "f1c03e5ff05a9659394cff37c03679a90fb2da19",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52772406188/job/163340268574",
+      "startedAt": "2026-12-30T14:41:20Z",
+      "completedAt": "2026-12-30T14:41:19Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 47,
+      "pullRequestTitle": "RES-02 — Resident sees and tracks room-change requests  ",
+      "headSha": "f1c03e5ff05a9659394cff37c03679a90fb2da19",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52772406173/job/163340266032",
+      "startedAt": "2026-12-30T14:41:27Z",
+      "completedAt": "2026-12-30T14:45:04Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
     {
       "pullRequestNumber": 46,
       "pullRequestTitle": "PLS-03: Promote waitlist when a seat opens",
