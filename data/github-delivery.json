@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "repository": "senthilkumar979/campuz360",
-  "generatedAt": "2026-12-30T02:52:29.110Z",
-  "lastSuccessfulSyncAt": "2026-12-30T02:52:29.110Z",
+  "generatedAt": "2026-12-30T03:17:19.037Z",
+  "lastSuccessfulSyncAt": "2026-12-30T03:17:19.037Z",
   "pullRequests": [
     {
       "number": 43,
@@ -1617,6 +1617,34 @@
   ],
   "ci": [
     {
+      "pullRequestNumber": 43,
+      "pullRequestTitle": "FLW-05 — Filter includes advisor-approved requests",
+      "headSha": "467f4a0ef11e6b217339e57695531568d39a4111",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52666245114/job/162986437313",
+      "startedAt": "2026-12-30T02:51:56Z",
+      "completedAt": "2026-12-30T02:51:56Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 43,
+      "pullRequestTitle": "FLW-05 — Filter includes advisor-approved requests",
+      "headSha": "467f4a0ef11e6b217339e57695531568d39a4111",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52660991074/job/162969004185",
+      "startedAt": "2026-12-30T02:13:47Z",
+      "completedAt": "2026-12-30T02:16:17Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
       "pullRequestNumber": 21,
       "pullRequestTitle": "SHL-09-Standardise app-local import aliases",
       "headSha": "0d412e6ad42c79da1748082b0be8bf391de24243",
@@ -1631,6 +1659,62 @@
       }
     },
     {
+      "pullRequestNumber": 40,
+      "pullRequestTitle": "fix pulse: validate event creation and handle duplicate registration …",
+      "headSha": "1ef21737c370412711bfa54006820b29a69fbf8a",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52658579496/job/162961003793",
+      "startedAt": "2026-12-30T01:56:11Z",
+      "completedAt": "2026-12-30T01:56:01Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 40,
+      "pullRequestTitle": "fix pulse: validate event creation and handle duplicate registration …",
+      "headSha": "1ef21737c370412711bfa54006820b29a69fbf8a",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52658299185/job/162960010195",
+      "startedAt": "2026-12-30T01:54:04Z",
+      "completedAt": "2026-12-30T01:54:40Z",
+      "gates": {
+        "overall": "failure"
+      }
+    },
+    {
+      "pullRequestNumber": 42,
+      "pullRequestTitle": "fix(residence): resolve maintenance action typecheck errors",
+      "headSha": "607342b99c9c1af957de80efdeca1b598586775c",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52657907714/job/162958722970",
+      "startedAt": "2026-12-30T01:51:15Z",
+      "completedAt": "2026-12-30T01:51:20Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 42,
+      "pullRequestTitle": "fix(residence): resolve maintenance action typecheck errors",
+      "headSha": "607342b99c9c1af957de80efdeca1b598586775c",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52657216656/job/162956461294",
+      "startedAt": "2026-12-30T01:46:02Z",
+      "completedAt": "2026-12-30T01:48:46Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
       "pullRequestNumber": 24,
       "pullRequestTitle": "Enforce membership-aware access in Sphere",
       "headSha": "41454103c960065f7810d0d910848f4d0fc2eec4",
@@ -1640,6 +1724,1378 @@
       "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52537643203/job/162546918924",
       "startedAt": "2026-12-29T14:07:40Z",
       "completedAt": "2026-12-29T14:10:58Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 41,
+      "pullRequestTitle": "CON-03- Open notification links and mark all read",
+      "headSha": "09582d365a65693b1725a167588041ab63ba12b4",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52654905245/job/162948979066",
+      "startedAt": "2026-12-30T01:29:32Z",
+      "completedAt": "2026-12-30T01:29:22Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 41,
+      "pullRequestTitle": "CON-03- Open notification links and mark all read",
+      "headSha": "09582d365a65693b1725a167588041ab63ba12b4",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52570545378/job/162671668022",
+      "startedAt": "2026-12-29T17:20:31Z",
+      "completedAt": "2026-12-29T17:20:31Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 41,
+      "pullRequestTitle": "CON-03- Open notification links and mark all read",
+      "headSha": "09582d365a65693b1725a167588041ab63ba12b4",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52570545277/job/162661176641",
+      "startedAt": "2026-12-29T17:04:31Z",
+      "completedAt": "2026-12-29T17:08:15Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 39,
+      "pullRequestTitle": "RES-03 — Admin decides room-change requests",
+      "headSha": "a50516222808ef906acdc6221eb2d2224246bdf5",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52654616032/job/162947995011",
+      "startedAt": "2026-12-30T01:27:21Z",
+      "completedAt": "2026-12-30T01:27:12Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 39,
+      "pullRequestTitle": "RES-03 — Admin decides room-change requests",
+      "headSha": "a50516222808ef906acdc6221eb2d2224246bdf5",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52654578872/job/162947803615",
+      "startedAt": "2026-12-30T01:27:03Z",
+      "completedAt": "2026-12-30T01:27:46Z",
+      "gates": {
+        "overall": "failure"
+      }
+    },
+    {
+      "pullRequestNumber": 32,
+      "pullRequestTitle": "fix pulse: restrict attendee tools to event organizers (PLS-05)",
+      "headSha": "f2ca8f29fa877d6fa4d15a408c9496a04dd12811",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52654319162/job/162946938353",
+      "startedAt": "2026-12-30T01:25:04Z",
+      "completedAt": "2026-12-30T01:25:04Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 32,
+      "pullRequestTitle": "fix pulse: restrict attendee tools to event organizers (PLS-05)",
+      "headSha": "f2ca8f29fa877d6fa4d15a408c9496a04dd12811",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52509713881/job/162943025433",
+      "startedAt": "2026-12-30T01:16:57Z",
+      "completedAt": "2026-12-30T01:17:55Z",
+      "gates": {
+        "overall": "failure"
+      }
+    },
+    {
+      "pullRequestNumber": 32,
+      "pullRequestTitle": "fix pulse: restrict attendee tools to event organizers (PLS-05)",
+      "headSha": "f2ca8f29fa877d6fa4d15a408c9496a04dd12811",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52509713670/job/162452115621",
+      "startedAt": "2026-12-29T11:21:10Z",
+      "completedAt": "2026-12-29T11:21:09Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 38,
+      "pullRequestTitle": "Notify approvers when leave is submitted (FLOW-03)",
+      "headSha": "fd7f2a2e877b90cf7d37c47a1e1744f60a4f3410",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52654167054/job/162946435563",
+      "startedAt": "2026-12-30T01:24:00Z",
+      "completedAt": "2026-12-30T01:24:00Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 38,
+      "pullRequestTitle": "Notify approvers when leave is submitted (FLOW-03)",
+      "headSha": "fd7f2a2e877b90cf7d37c47a1e1744f60a4f3410",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52654087185/job/162946173248",
+      "startedAt": "2026-12-30T01:23:33Z",
+      "completedAt": "2026-12-30T01:24:17Z",
+      "gates": {
+        "overall": "failure"
+      }
+    },
+    {
+      "pullRequestNumber": 37,
+      "pullRequestTitle": "CON-02 - Respect Announcement Audience",
+      "headSha": "160ee76a3e90786e7cea9975fea42fbe70df2171",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52653798258/job/162945207705",
+      "startedAt": "2026-12-30T01:21:24Z",
+      "completedAt": "2026-12-30T01:21:24Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 37,
+      "pullRequestTitle": "CON-02 - Respect Announcement Audience",
+      "headSha": "160ee76a3e90786e7cea9975fea42fbe70df2171",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52556868038/job/162613523347",
+      "startedAt": "2026-12-29T15:51:12Z",
+      "completedAt": "2026-12-29T15:51:11Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 37,
+      "pullRequestTitle": "CON-02 - Respect Announcement Audience",
+      "headSha": "160ee76a3e90786e7cea9975fea42fbe70df2171",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52556868055/job/162613519452",
+      "startedAt": "2026-12-29T15:51:18Z",
+      "completedAt": "2026-12-29T15:54:07Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 36,
+      "pullRequestTitle": "RES-01 — Show housing and maintenance errors",
+      "headSha": "e39a6e14f7affcb196a0625d60f57915d0315057",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52653579343/job/162944556039",
+      "startedAt": "2026-12-30T01:20:03Z",
+      "completedAt": "2026-12-30T01:19:55Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 36,
+      "pullRequestTitle": "RES-01 — Show housing and maintenance errors",
+      "headSha": "e39a6e14f7affcb196a0625d60f57915d0315057",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52580214411/job/162694890936",
+      "startedAt": "2026-12-29T17:57:17Z",
+      "completedAt": "2026-12-29T18:00:56Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 35,
+      "pullRequestTitle": "SHL-10-Use workspace package exports for shared and cross-app code",
+      "headSha": "bbc65f493b59efad0155dbce9dfd1cc76d04d682",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52653476810/job/162944158367",
+      "startedAt": "2026-12-30T01:19:12Z",
+      "completedAt": "2026-12-30T01:19:12Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 35,
+      "pullRequestTitle": "SHL-10-Use workspace package exports for shared and cross-app code",
+      "headSha": "bbc65f493b59efad0155dbce9dfd1cc76d04d682",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52542199795/job/162562603967",
+      "startedAt": "2026-12-29T14:32:38Z",
+      "completedAt": "2026-12-29T14:36:15Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 34,
+      "pullRequestTitle": "SHL-13: Define incremental data update and pagination contracts",
+      "headSha": "39401364bf10e1bc07328411f5f810fac9d7b2d5",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52653325053/job/162943643440",
+      "startedAt": "2026-12-30T01:18:08Z",
+      "completedAt": "2026-12-30T01:18:07Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 34,
+      "pullRequestTitle": "SHL-13: Define incremental data update and pagination contracts",
+      "headSha": "39401364bf10e1bc07328411f5f810fac9d7b2d5",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52517232268/job/162477389303",
+      "startedAt": "2026-12-29T12:08:02Z",
+      "completedAt": "2026-12-29T12:08:02Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 34,
+      "pullRequestTitle": "SHL-13: Define incremental data update and pagination contracts",
+      "headSha": "39401364bf10e1bc07328411f5f810fac9d7b2d5",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52517232066/job/162477384452",
+      "startedAt": "2026-12-29T12:08:17Z",
+      "completedAt": "2026-12-29T12:10:44Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 33,
+      "pullRequestTitle": "test nexus: avoid dynamic import timeout in avatar.test.ts",
+      "headSha": "62015a944f26c52c13ffa12616670271c67f2f8f",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52653222493/job/162943296511",
+      "startedAt": "2026-12-30T01:17:24Z",
+      "completedAt": "2026-12-30T01:17:24Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 33,
+      "pullRequestTitle": "test nexus: avoid dynamic import timeout in avatar.test.ts",
+      "headSha": "62015a944f26c52c13ffa12616670271c67f2f8f",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52512588168/job/162461810352",
+      "startedAt": "2026-12-29T11:39:00Z",
+      "completedAt": "2026-12-29T11:38:59Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 33,
+      "pullRequestTitle": "test nexus: avoid dynamic import timeout in avatar.test.ts",
+      "headSha": "62015a944f26c52c13ffa12616670271c67f2f8f",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52512588273/job/162461807436",
+      "startedAt": "2026-12-29T11:39:07Z",
+      "completedAt": "2026-12-29T11:42:32Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 31,
+      "pullRequestTitle": "SHL-12: Define a mobile-compatible authentication and API contract",
+      "headSha": "ae18d066cf4d562585a392e74e25b6aca965dee0",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52653041165/job/162942697558",
+      "startedAt": "2026-12-30T01:16:09Z",
+      "completedAt": "2026-12-30T01:16:08Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 31,
+      "pullRequestTitle": "SHL-12: Define a mobile-compatible authentication and API contract",
+      "headSha": "ae18d066cf4d562585a392e74e25b6aca965dee0",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52535134408/job/162538357970",
+      "startedAt": "2026-12-29T13:53:37Z",
+      "completedAt": "2026-12-29T13:56:34Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 30,
+      "pullRequestTitle": "FLW-02 — Attach a file to a leave request ",
+      "headSha": "56ccf9f468ad0c4b85f655ef45b4496978ee65f5",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52652839550/job/162942036002",
+      "startedAt": "2026-12-30T01:14:49Z",
+      "completedAt": "2026-12-30T01:14:48Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 30,
+      "pullRequestTitle": "FLW-02 — Attach a file to a leave request ",
+      "headSha": "56ccf9f468ad0c4b85f655ef45b4496978ee65f5",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52495430948/job/162403859169",
+      "startedAt": "2026-12-29T09:54:02Z",
+      "completedAt": "2026-12-29T09:53:53Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 30,
+      "pullRequestTitle": "FLW-02 — Attach a file to a leave request ",
+      "headSha": "56ccf9f468ad0c4b85f655ef45b4496978ee65f5",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52495430830/job/162403779245",
+      "startedAt": "2026-12-29T09:53:59Z",
+      "completedAt": "2026-12-29T09:56:21Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 26,
+      "pullRequestTitle": "CON-01 Show publish and preference errors",
+      "headSha": "93527b41330b37e37c9f640ecd1a5dc6666a352e",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52481590952/job/162357241807",
+      "startedAt": "2026-12-29T08:26:54Z",
+      "completedAt": "2026-12-29T08:26:53Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 26,
+      "pullRequestTitle": "CON-01 Show publish and preference errors",
+      "headSha": "93527b41330b37e37c9f640ecd1a5dc6666a352e",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52480311138/job/162352968372",
+      "startedAt": "2026-12-29T08:18:37Z",
+      "completedAt": "2026-12-29T08:21:53Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 29,
+      "pullRequestTitle": "NEX-05: Revoke User Roles",
+      "headSha": "235c32111d922695c6abbf9637eba67a85f6511d",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52481723116/job/162357688437",
+      "startedAt": "2026-12-29T08:27:47Z",
+      "completedAt": "2026-12-29T08:27:47Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 29,
+      "pullRequestTitle": "NEX-05: Revoke User Roles",
+      "headSha": "235c32111d922695c6abbf9637eba67a85f6511d",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52475187017/job/162336108976",
+      "startedAt": "2026-12-29T07:43:33Z",
+      "completedAt": "2026-12-29T07:46:17Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 28,
+      "pullRequestTitle": "CON-06: Connect Mobile and Theme Pass",
+      "headSha": "c0d1f7a14991cd9e1cfac7ff14405717de637267",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52467669100/job/162311502862",
+      "startedAt": "2026-12-29T06:50:31Z",
+      "completedAt": "2026-12-29T06:50:30Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 28,
+      "pullRequestTitle": "CON-06: Connect Mobile and Theme Pass",
+      "headSha": "c0d1f7a14991cd9e1cfac7ff14405717de637267",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52462185050/job/162293547923",
+      "startedAt": "2026-12-29T06:10:49Z",
+      "completedAt": "2026-12-29T06:10:39Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 28,
+      "pullRequestTitle": "CON-06: Connect Mobile and Theme Pass",
+      "headSha": "c0d1f7a14991cd9e1cfac7ff14405717de637267",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52462185052/job/162293474504",
+      "startedAt": "2026-12-29T06:10:46Z",
+      "completedAt": "2026-12-29T06:14:11Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 25,
+      "pullRequestTitle": "SPH-01 — Show create, join, and post errors",
+      "headSha": "6bdf55e6380e96f45e084f7977ccebdedafe38af",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52467512006/job/162311001615",
+      "startedAt": "2026-12-29T06:49:25Z",
+      "completedAt": "2026-12-29T06:49:24Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 25,
+      "pullRequestTitle": "SPH-01 — Show create, join, and post errors",
+      "headSha": "6bdf55e6380e96f45e084f7977ccebdedafe38af",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52467025901/job/162309391816",
+      "startedAt": "2026-12-29T06:46:06Z",
+      "completedAt": "2026-12-29T06:48:35Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 23,
+      "pullRequestTitle": "SHL - 06 - Make `pnpm start` listen on localhost and 127.0.0.1",
+      "headSha": "c90124444aaebeea6930445877c8898ec1586b6b",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52467095545/job/162309623680",
+      "startedAt": "2026-12-29T06:46:21Z",
+      "completedAt": "2026-12-29T06:46:20Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 23,
+      "pullRequestTitle": "SHL - 06 - Make `pnpm start` listen on localhost and 127.0.0.1",
+      "headSha": "c90124444aaebeea6930445877c8898ec1586b6b",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52315117165/job/162305786716",
+      "startedAt": "2026-12-29T06:37:55Z",
+      "completedAt": "2026-12-29T06:37:49Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 23,
+      "pullRequestTitle": "SHL - 06 - Make `pnpm start` listen on localhost and 127.0.0.1",
+      "headSha": "c90124444aaebeea6930445877c8898ec1586b6b",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52315116976/job/162305739935",
+      "startedAt": "2026-12-29T06:37:56Z",
+      "completedAt": "2026-12-29T06:41:23Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 20,
+      "pullRequestTitle": "SHL-07 Keep handbook session chrome consistent or document the difference",
+      "headSha": "7159902decd46d22dfe1b8f883de47a78caa7e89",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52466139861/job/162306503935",
+      "startedAt": "2026-12-29T06:39:32Z",
+      "completedAt": "2026-12-29T06:39:32Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 20,
+      "pullRequestTitle": "SHL-07 Keep handbook session chrome consistent or document the difference",
+      "headSha": "7159902decd46d22dfe1b8f883de47a78caa7e89",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52289152283/job/161708103173",
+      "startedAt": "2026-12-28T11:52:01Z",
+      "completedAt": "2026-12-28T11:52:01Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 20,
+      "pullRequestTitle": "SHL-07 Keep handbook session chrome consistent or document the difference",
+      "headSha": "7159902decd46d22dfe1b8f883de47a78caa7e89",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52289152331/job/161708100602",
+      "startedAt": "2026-12-28T11:52:08Z",
+      "completedAt": "2026-12-28T11:54:58Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 22,
+      "pullRequestTitle": "feat flow : Show leave submit and decision errors (FLW-01)",
+      "headSha": "65d0faa57f5ea2abc872c60d52cc78c0fa3f3b93",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52466029053/job/162306132851",
+      "startedAt": "2026-12-29T06:38:42Z",
+      "completedAt": "2026-12-29T06:38:41Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 22,
+      "pullRequestTitle": "feat flow : Show leave submit and decision errors (FLW-01)",
+      "headSha": "65d0faa57f5ea2abc872c60d52cc78c0fa3f3b93",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52329392283/job/161844209360",
+      "startedAt": "2026-12-28T15:46:35Z",
+      "completedAt": "2026-12-28T15:49:05Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 27,
+      "pullRequestTitle": "docs: add story workflow overview",
+      "headSha": "275bb221aa73fb6f24ac7f85d96011f7f8bef6fd",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52465176477/job/162303318311",
+      "startedAt": "2026-12-29T06:32:28Z",
+      "completedAt": "2026-12-29T06:32:27Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 27,
+      "pullRequestTitle": "docs: add story workflow overview",
+      "headSha": "275bb221aa73fb6f24ac7f85d96011f7f8bef6fd",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52450278598/job/162254450666",
+      "startedAt": "2026-12-29T04:38:52Z",
+      "completedAt": "2026-12-29T04:38:52Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 27,
+      "pullRequestTitle": "docs: add story workflow overview",
+      "headSha": "275bb221aa73fb6f24ac7f85d96011f7f8bef6fd",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52450278485/job/162254448464",
+      "startedAt": "2026-12-29T04:38:58Z",
+      "completedAt": "2026-12-29T04:41:25Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 19,
+      "pullRequestTitle": "Enforce approver checks on decide",
+      "headSha": "2db4732016c633463679429a6ad27b5f37bcb0f9",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52288049431/job/161704416131",
+      "startedAt": "2026-12-28T11:44:55Z",
+      "completedAt": "2026-12-28T11:44:55Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 19,
+      "pullRequestTitle": "Enforce approver checks on decide",
+      "headSha": "2db4732016c633463679429a6ad27b5f37bcb0f9",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52287344843/job/161702034104",
+      "startedAt": "2026-12-28T11:40:21Z",
+      "completedAt": "2026-12-28T11:43:12Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 17,
+      "pullRequestTitle": "SHL-03: Make Search Available in the Mobile Header",
+      "headSha": "a9397bbaecdd70cd373c542abf53b495c3957d2e",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52287197519/job/161701605923",
+      "startedAt": "2026-12-28T11:39:25Z",
+      "completedAt": "2026-12-28T11:39:17Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 17,
+      "pullRequestTitle": "SHL-03: Make Search Available in the Mobile Header",
+      "headSha": "a9397bbaecdd70cd373c542abf53b495c3957d2e",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52278326805/job/161701430419",
+      "startedAt": "2026-12-28T11:39:23Z",
+      "completedAt": "2026-12-28T11:41:50Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 18,
+      "pullRequestTitle": "SHL-01 — Installable PWA with an Offline Fallback",
+      "headSha": "7b740da73a56c48c2adff885d6f7138b5616b383",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52287076958/job/161701124092",
+      "startedAt": "2026-12-28T11:38:29Z",
+      "completedAt": "2026-12-28T11:38:28Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 18,
+      "pullRequestTitle": "SHL-01 — Installable PWA with an Offline Fallback",
+      "headSha": "7b740da73a56c48c2adff885d6f7138b5616b383",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52262563524/job/161619784730",
+      "startedAt": "2026-12-28T09:05:46Z",
+      "completedAt": "2026-12-28T09:05:46Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 18,
+      "pullRequestTitle": "SHL-01 — Installable PWA with an Offline Fallback",
+      "headSha": "7b740da73a56c48c2adff885d6f7138b5616b383",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52262563908/job/161619782273",
+      "startedAt": "2026-12-28T09:05:54Z",
+      "completedAt": "2026-12-28T09:09:19Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 16,
+      "pullRequestTitle": "NEXUS-03: Block suspended users across the platform",
+      "headSha": "9bbda1a4fc6fcfbd4cc2d895477bda21220e5b1a",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52286790412/job/161700139118",
+      "startedAt": "2026-12-28T11:36:35Z",
+      "completedAt": "2026-12-28T11:36:35Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 16,
+      "pullRequestTitle": "NEXUS-03: Block suspended users across the platform",
+      "headSha": "9bbda1a4fc6fcfbd4cc2d895477bda21220e5b1a",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52240970123/job/161555352905",
+      "startedAt": "2026-12-28T06:49:57Z",
+      "completedAt": "2026-12-28T06:52:43Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 15,
+      "pullRequestTitle": "SHL-08-Expand Shell and Nexus smoke E2E coverage",
+      "headSha": "2d2bd2bd75dd15e4efde8471b23000813db42e7a",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52286662977/job/161699709651",
+      "startedAt": "2026-12-28T11:35:46Z",
+      "completedAt": "2026-12-28T11:35:46Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 15,
+      "pullRequestTitle": "SHL-08-Expand Shell and Nexus smoke E2E coverage",
+      "headSha": "2d2bd2bd75dd15e4efde8471b23000813db42e7a",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52137937728/job/161219856249",
+      "startedAt": "2026-12-27T16:30:29Z",
+      "completedAt": "2026-12-27T16:32:53Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 15,
+      "pullRequestTitle": "SHL-08-Expand Shell and Nexus smoke E2E coverage",
+      "headSha": "2d2bd2bd75dd15e4efde8471b23000813db42e7a",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52127922173/job/161187713735",
+      "startedAt": "2026-12-27T15:09:56Z",
+      "completedAt": "2026-12-27T15:09:56Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 15,
+      "pullRequestTitle": "SHL-08-Expand Shell and Nexus smoke E2E coverage",
+      "headSha": "2d2bd2bd75dd15e4efde8471b23000813db42e7a",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52125388977/job/161179684798",
+      "startedAt": "2026-12-27T14:49:28Z",
+      "completedAt": "2026-12-27T14:49:20Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 15,
+      "pullRequestTitle": "SHL-08-Expand Shell and Nexus smoke E2E coverage",
+      "headSha": "2d2bd2bd75dd15e4efde8471b23000813db42e7a",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52125388908/job/161179634590",
+      "startedAt": "2026-12-27T14:49:29Z",
+      "completedAt": "2026-12-27T14:52:13Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 15,
+      "pullRequestTitle": "SHL-08-Expand Shell and Nexus smoke E2E coverage",
+      "headSha": "2d2bd2bd75dd15e4efde8471b23000813db42e7a",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52125388124/job/161179634551",
+      "startedAt": "2026-12-27T14:49:20Z",
+      "completedAt": "2026-12-27T14:49:20Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 7,
+      "pullRequestTitle": "NEX-04: Upload and Display Profile Avatar",
+      "headSha": "8b1b09b5c626886213fee70d9923f6c19eb2dadc",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51934019410/job/160569301028",
+      "startedAt": "2026-12-26T10:21:50Z",
+      "completedAt": "2026-12-26T10:21:50Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 7,
+      "pullRequestTitle": "NEX-04: Upload and Display Profile Avatar",
+      "headSha": "8b1b09b5c626886213fee70d9923f6c19eb2dadc",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51840530957/job/160568017765",
+      "startedAt": "2026-12-26T10:18:10Z",
+      "completedAt": "2026-12-26T10:18:10Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 7,
+      "pullRequestTitle": "NEX-04: Upload and Display Profile Avatar",
+      "headSha": "8b1b09b5c626886213fee70d9923f6c19eb2dadc",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51840530899/job/160568014159",
+      "startedAt": "2026-12-26T10:18:17Z",
+      "completedAt": "2026-12-26T10:20:51Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 10,
+      "pullRequestTitle": "NEX-08: Show assigned roles in Directory",
+      "headSha": "a22f2c43e29bb46be8ca7b56f7ced1ccef6ae779",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52237303587/job/161538475932",
+      "startedAt": "2026-12-28T06:10:55Z",
+      "completedAt": "2026-12-28T06:10:54Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 10,
+      "pullRequestTitle": "NEX-08: Show assigned roles in Directory",
+      "headSha": "a22f2c43e29bb46be8ca7b56f7ced1ccef6ae779",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52215924563/job/161479073002",
+      "startedAt": "2026-12-28T03:41:03Z",
+      "completedAt": "2026-12-28T03:44:30Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 14,
+      "pullRequestTitle": "NEX-12 — Add Nexus authentication and admin authorization tests",
+      "headSha": "824bfc14c90f88c6db96cb3e419d2e0c6aa90e4b",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52137670077/job/161219035442",
+      "startedAt": "2026-12-27T16:28:16Z",
+      "completedAt": "2026-12-27T16:28:10Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 12,
+      "pullRequestTitle": "NEX-06 — Unsuspend a user",
+      "headSha": "6b92dc32f1e2873755b114a122324cac514b01fb",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52133756128/job/161206495570",
+      "startedAt": "2026-12-27T15:57:02Z",
+      "completedAt": "2026-12-27T15:56:53Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 13,
+      "pullRequestTitle": "SHL-05 — Require an Authenticated Session for Search",
+      "headSha": "32e9aee9769595314e2a8ab8c0acacbba8810488",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52133695524/job/161206245809",
+      "startedAt": "2026-12-27T15:56:23Z",
+      "completedAt": "2026-12-27T15:56:23Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 13,
+      "pullRequestTitle": "SHL-05 — Require an Authenticated Session for Search",
+      "headSha": "32e9aee9769595314e2a8ab8c0acacbba8810488",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52091596248/job/161071517461",
+      "startedAt": "2026-12-27T09:59:33Z",
+      "completedAt": "2026-12-27T09:59:23Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 13,
+      "pullRequestTitle": "SHL-05 — Require an Authenticated Session for Search",
+      "headSha": "32e9aee9769595314e2a8ab8c0acacbba8810488",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52091596240/job/161071463958",
+      "startedAt": "2026-12-27T09:59:41Z",
+      "completedAt": "2026-12-27T10:01:28Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 11,
+      "pullRequestTitle": "NEX-02-Complete Password Reset Journey",
+      "headSha": "ba1cca1c794be23913cda120ce9a61a30d770dd4",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51976329972/job/160702472736",
+      "startedAt": "2026-12-26T16:36:14Z",
+      "completedAt": "2026-12-26T16:36:05Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 9,
+      "pullRequestTitle": "NEX-10: Document first platform administrator promotion",
+      "headSha": "af1281f7712e31c36918337aae123c783297dbd3",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51971948725/job/160688663550",
+      "startedAt": "2026-12-26T16:00:16Z",
+      "completedAt": "2026-12-26T16:00:16Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 9,
+      "pullRequestTitle": "NEX-10: Document first platform administrator promotion",
+      "headSha": "af1281f7712e31c36918337aae123c783297dbd3",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51959934509/job/160650755013",
+      "startedAt": "2026-12-26T14:17:26Z",
+      "completedAt": "2026-12-26T14:17:16Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 9,
+      "pullRequestTitle": "NEX-10: Document first platform administrator promotion",
+      "headSha": "af1281f7712e31c36918337aae123c783297dbd3",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51952783285/job/160650730141",
+      "startedAt": "2026-12-26T14:17:22Z",
+      "completedAt": "2026-12-26T14:17:15Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 9,
+      "pullRequestTitle": "NEX-10: Document first platform administrator promotion",
+      "headSha": "af1281f7712e31c36918337aae123c783297dbd3",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51952847151/job/160650700031",
+      "startedAt": "2026-12-26T14:17:24Z",
+      "completedAt": "2026-12-26T14:19:46Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 4,
+      "pullRequestTitle": "SHL-04 — Show pending approvals only to users who can act on them",
+      "headSha": "ab5dbaf996b49de4b9ea316cba333ce1966d2029",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51971819924/job/160688264545",
+      "startedAt": "2026-12-26T15:59:10Z",
+      "completedAt": "2026-12-26T15:59:09Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 8,
+      "pullRequestTitle": "NEX-01: Show authentication errors on sign-in, sign-up and reset",
+      "headSha": "6358dc40cb740f72bde01326266a5ec035e378fa",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51933965390/job/160569163389",
+      "startedAt": "2026-12-26T10:21:27Z",
+      "completedAt": "2026-12-26T10:21:21Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 8,
+      "pullRequestTitle": "NEX-01: Show authentication errors on sign-in, sign-up and reset",
+      "headSha": "6358dc40cb740f72bde01326266a5ec035e378fa",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51897576873/job/160567774775",
+      "startedAt": "2026-12-26T10:17:28Z",
+      "completedAt": "2026-12-26T10:17:27Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 8,
+      "pullRequestTitle": "NEX-01: Show authentication errors on sign-in, sign-up and reset",
+      "headSha": "6358dc40cb740f72bde01326266a5ec035e378fa",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51897577292/job/160567774476",
+      "startedAt": "2026-12-26T10:17:28Z",
+      "completedAt": "2026-12-26T10:17:27Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 8,
+      "pullRequestTitle": "NEX-01: Show authentication errors on sign-in, sign-up and reset",
+      "headSha": "6358dc40cb740f72bde01326266a5ec035e378fa",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51897577139/job/160567773389",
+      "startedAt": "2026-12-26T10:17:36Z",
+      "completedAt": "2026-12-26T10:20:15Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 2,
+      "pullRequestTitle": "SHL-02 — Show the correct unread notification badge on Search",
+      "headSha": "944c4c9937ecd0660571ee2ea4f838a04f4e88fb",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51934379706/job/160570471261",
+      "startedAt": "2026-12-26T10:25:10Z",
+      "completedAt": "2026-12-26T10:25:09Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 2,
+      "pullRequestTitle": "SHL-02 — Show the correct unread notification badge on Search",
+      "headSha": "944c4c9937ecd0660571ee2ea4f838a04f4e88fb",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51886720182/job/160568677053",
+      "startedAt": "2026-12-26T10:20:12Z",
+      "completedAt": "2026-12-26T10:22:33Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 3,
+      "pullRequestTitle": "NEX-07 — Paginate and Search the User Directory",
+      "headSha": "c164f5f814fe60cdf7508114fec8336073c99b5a",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51934306560/job/160570235351",
+      "startedAt": "2026-12-26T10:24:29Z",
+      "completedAt": "2026-12-26T10:24:29Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 3,
+      "pullRequestTitle": "NEX-07 — Paginate and Search the User Directory",
+      "headSha": "c164f5f814fe60cdf7508114fec8336073c99b5a",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51802723137/job/160568440417",
+      "startedAt": "2026-12-26T10:19:23Z",
+      "completedAt": "2026-12-26T10:19:23Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 3,
+      "pullRequestTitle": "NEX-07 — Paginate and Search the User Directory",
+      "headSha": "c164f5f814fe60cdf7508114fec8336073c99b5a",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51802723144/job/160568439413",
+      "startedAt": "2026-12-26T10:19:29Z",
+      "completedAt": "2026-12-26T10:21:09Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 3,
+      "pullRequestTitle": "NEX-07 — Paginate and Search the User Directory",
+      "headSha": "c164f5f814fe60cdf7508114fec8336073c99b5a",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51802722939/job/160568437409",
+      "startedAt": "2026-12-26T10:19:23Z",
+      "completedAt": "2026-12-26T10:19:23Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 5,
+      "pullRequestTitle": "NEX-11 — Make the audit log readable",
+      "headSha": "ecb32290bda8e322e98f2c1fc85c6468466c10d3",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51934226363/job/160569978286",
+      "startedAt": "2026-12-26T10:23:45Z",
+      "completedAt": "2026-12-26T10:23:45Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 5,
+      "pullRequestTitle": "NEX-11 — Make the audit log readable",
+      "headSha": "ecb32290bda8e322e98f2c1fc85c6468466c10d3",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51811162921/job/160568358767",
+      "startedAt": "2026-12-26T10:19:09Z",
+      "completedAt": "2026-12-26T10:19:01Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 5,
+      "pullRequestTitle": "NEX-11 — Make the audit log readable",
+      "headSha": "ecb32290bda8e322e98f2c1fc85c6468466c10d3",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51811162945/job/160568311679",
+      "startedAt": "2026-12-26T10:19:10Z",
+      "completedAt": "2026-12-26T10:21:41Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 6,
+      "pullRequestTitle": "NEX-09 — Manage organisational hierarchy and membership Backlog:ip completed",
+      "headSha": "56d4f841ab08912c6b125253c39d9cad2646e1cf",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51934113628/job/160569602148",
+      "startedAt": "2026-12-26T10:22:41Z",
+      "completedAt": "2026-12-26T10:22:40Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 6,
+      "pullRequestTitle": "NEX-09 — Manage organisational hierarchy and membership Backlog:ip completed",
+      "headSha": "56d4f841ab08912c6b125253c39d9cad2646e1cf",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51934029382/job/160569458498",
+      "startedAt": "2026-12-26T10:22:17Z",
+      "completedAt": "2026-12-26T10:22:16Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 6,
+      "pullRequestTitle": "NEX-09 — Manage organisational hierarchy and membership Backlog:ip completed",
+      "headSha": "56d4f841ab08912c6b125253c39d9cad2646e1cf",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51834310754/job/160568141414",
+      "startedAt": "2026-12-26T10:18:50Z",
+      "completedAt": "2026-12-26T10:20:39Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 1,
+      "pullRequestTitle": "docs: add cohort setup, workflow, dependency and PR review guides",
+      "headSha": "323f44dd1989a28a14e30b7e98404954ea294586",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51541197022/job/159290295982",
+      "startedAt": "2026-12-24T08:01:14Z",
+      "completedAt": "2026-12-24T08:01:17Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 1,
+      "pullRequestTitle": "docs: add cohort setup, workflow, dependency and PR review guides",
+      "headSha": "323f44dd1989a28a14e30b7e98404954ea294586",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51535724205/job/159272393877",
+      "startedAt": "2026-12-24T07:25:47Z",
+      "completedAt": "2026-12-24T07:25:50Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 1,
+      "pullRequestTitle": "docs: add cohort setup, workflow, dependency and PR review guides",
+      "headSha": "323f44dd1989a28a14e30b7e98404954ea294586",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/51535724177/job/159272393666",
+      "startedAt": "2026-12-24T07:25:47Z",
+      "completedAt": "2026-12-24T07:27:47Z",
       "gates": {
         "overall": "success"
       }
