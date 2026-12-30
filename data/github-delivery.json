@@ -1,35 +1,9 @@
 {
   "schemaVersion": 1,
   "repository": "senthilkumar979/campuz360",
-  "generatedAt": "2026-12-30T17:34:16.172Z",
-  "lastSuccessfulSyncAt": "2026-12-30T17:34:16.172Z",
+  "generatedAt": "2026-12-30T22:58:35.608Z",
+  "lastSuccessfulSyncAt": "2026-12-30T22:58:35.608Z",
   "pullRequests": [
-    {
-      "number": 48,
-      "title": "feat pulse: add calendar empty state and mobile agenda (PLS-04)",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/48",
-      "state": "open",
-      "draft": false,
-      "author": "umarfarukmohamed",
-      "baseBranch": "main",
-      "headBranch": "Pulse/PLS-04-Calendar-Empty-State-and-Mobile-Agenda",
-      "headSha": "eaeceff7cd831d958454f24edf2a5af2e3c36911",
-      "createdAt": "2026-12-30T15:12:44Z",
-      "updatedAt": "2026-12-30T15:40:21Z",
-      "mergedAt": null,
-      "storyIds": [
-        "PLS-04"
-      ],
-      "authorProfile": {
-        "login": "umarfarukmohamed",
-        "name": "Umar Faruk M",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/309624943?v=4",
-        "profileUrl": "https://github.com/umarfarukmohamed",
-        "prAuthorCount": 2,
-        "commitCount": 0,
-        "reviewCount": 0
-      }
-    },
     {
       "number": 49,
       "title": "CON 05: Preferences empty state and first save",
@@ -41,7 +15,7 @@
       "headBranch": "connect/con-05-prefs-empty-state",
       "headSha": "21d91b1a502973fef52dfa756ab608f16fd1a37f",
       "createdAt": "2026-12-30T15:22:50Z",
-      "updatedAt": "2026-12-30T15:23:02Z",
+      "updatedAt": "2026-12-30T20:45:15Z",
       "mergedAt": null,
       "storyIds": [
         "CON-05"
@@ -57,44 +31,18 @@
       }
     },
     {
-      "number": 47,
-      "title": "RES-02 — Resident sees and tracks room-change requests  ",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/47",
-      "state": "open",
-      "draft": false,
-      "author": "KamaliGK123",
-      "baseBranch": "main",
-      "headBranch": "residence/res-02-room-change-requests",
-      "headSha": "f1c03e5ff05a9659394cff37c03679a90fb2da19",
-      "createdAt": "2026-12-30T14:41:13Z",
-      "updatedAt": "2026-12-30T14:41:26Z",
-      "mergedAt": null,
-      "storyIds": [
-        "RES-02"
-      ],
-      "authorProfile": {
-        "login": "KamaliGK123",
-        "name": "Kamali Ganesan",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/200575884?v=4",
-        "profileUrl": "https://github.com/KamaliGK123",
-        "prAuthorCount": 4,
-        "commitCount": 0,
-        "reviewCount": 0
-      }
-    },
-    {
       "number": 46,
       "title": "PLS-03: Promote waitlist when a seat opens",
       "url": "https://github.com/senthilkumar979/campuz360/pull/46",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "author": "PRAKRITI12918",
       "baseBranch": "main",
       "headBranch": "pulse/pls-03-waitlist-promotion",
       "headSha": "e2c8ce3680c7a3721d9fe3bd01311599a684341d",
       "createdAt": "2026-12-30T09:28:20Z",
-      "updatedAt": "2026-12-30T09:28:33Z",
-      "mergedAt": null,
+      "updatedAt": "2026-12-30T20:43:06Z",
+      "mergedAt": "2026-12-30T20:43:06Z",
       "storyIds": [
         "PLS-03",
         "PLS-05"
@@ -120,7 +68,7 @@
       "headBranch": "flow/flw-06-hide-tasks-nav",
       "headSha": "3601896625a783f74b3bcbdfb0ddd30d344177bb",
       "createdAt": "2026-12-30T07:08:45Z",
-      "updatedAt": "2026-12-30T07:08:57Z",
+      "updatedAt": "2026-12-30T20:42:18Z",
       "mergedAt": null,
       "storyIds": [
         "FLW-06"
@@ -139,15 +87,15 @@
       "number": 21,
       "title": "SHL-09-Standardise app-local import aliases",
       "url": "https://github.com/senthilkumar979/campuz360/pull/21",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "author": "prrasanna",
       "baseBranch": "main",
       "headBranch": "feature/SHL-09-import-aliases",
       "headSha": "ea6867ee394504db2ba197fa2e86e6fbd28da638",
       "createdAt": "2026-12-28T13:29:37Z",
-      "updatedAt": "2026-12-30T06:09:25Z",
-      "mergedAt": null,
+      "updatedAt": "2026-12-30T20:23:04Z",
+      "mergedAt": "2026-12-30T20:23:04Z",
       "storyIds": [
         "FLW-01",
         "SHL-06",
@@ -176,7 +124,7 @@
       "headBranch": "sphere/sph-04-leave-community",
       "headSha": "4a86f70df57ae3dff45ee5ba47417738d6d0c727",
       "createdAt": "2026-12-30T04:25:40Z",
-      "updatedAt": "2026-12-30T04:25:53Z",
+      "updatedAt": "2026-12-30T18:07:35Z",
       "mergedAt": null,
       "storyIds": [
         "SPH-04"
@@ -202,7 +150,7 @@
       "headBranch": "sph-03-membership-privacy",
       "headSha": "35f7168b00deb01d5f563507223176de3bdaf9f7",
       "createdAt": "2026-12-28T14:44:16Z",
-      "updatedAt": "2026-12-30T04:07:48Z",
+      "updatedAt": "2026-12-30T18:05:52Z",
       "mergedAt": null,
       "storyIds": [
         "SPH-03"
@@ -213,6 +161,58 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/201310882?v=4",
         "profileUrl": "https://github.com/ARUNKUMAR09999",
         "prAuthorCount": 3,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 48,
+      "title": "feat pulse: add calendar empty state and mobile agenda (PLS-04)",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/48",
+      "state": "open",
+      "draft": false,
+      "author": "umarfarukmohamed",
+      "baseBranch": "main",
+      "headBranch": "Pulse/PLS-04-Calendar-Empty-State-and-Mobile-Agenda",
+      "headSha": "eaeceff7cd831d958454f24edf2a5af2e3c36911",
+      "createdAt": "2026-12-30T15:12:44Z",
+      "updatedAt": "2026-12-30T18:03:54Z",
+      "mergedAt": null,
+      "storyIds": [
+        "PLS-04"
+      ],
+      "authorProfile": {
+        "login": "umarfarukmohamed",
+        "name": "Umar Faruk M",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/309624943?v=4",
+        "profileUrl": "https://github.com/umarfarukmohamed",
+        "prAuthorCount": 2,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 47,
+      "title": "RES-02 — Resident sees and tracks room-change requests  ",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/47",
+      "state": "open",
+      "draft": false,
+      "author": "KamaliGK123",
+      "baseBranch": "main",
+      "headBranch": "residence/res-02-room-change-requests",
+      "headSha": "f1c03e5ff05a9659394cff37c03679a90fb2da19",
+      "createdAt": "2026-12-30T14:41:13Z",
+      "updatedAt": "2026-12-30T14:41:26Z",
+      "mergedAt": null,
+      "storyIds": [
+        "RES-02"
+      ],
+      "authorProfile": {
+        "login": "KamaliGK123",
+        "name": "Kamali Ganesan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200575884?v=4",
+        "profileUrl": "https://github.com/KamaliGK123",
+        "prAuthorCount": 4,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1823,34 +1823,6 @@
   ],
   "ci": [
     {
-      "pullRequestNumber": 48,
-      "pullRequestTitle": "feat pulse: add calendar empty state and mobile agenda (PLS-04)",
-      "headSha": "eaeceff7cd831d958454f24edf2a5af2e3c36911",
-      "name": "notify",
-      "status": "completed",
-      "conclusion": "skipped",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52778061680/job/163359553436",
-      "startedAt": "2026-12-30T15:12:52Z",
-      "completedAt": "2026-12-30T15:12:51Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 48,
-      "pullRequestTitle": "feat pulse: add calendar empty state and mobile agenda (PLS-04)",
-      "headSha": "eaeceff7cd831d958454f24edf2a5af2e3c36911",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52778061731/job/163359550956",
-      "startedAt": "2026-12-30T15:12:58Z",
-      "completedAt": "2026-12-30T15:15:45Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
       "pullRequestNumber": 49,
       "pullRequestTitle": "CON 05: Preferences empty state and first save",
       "headSha": "21d91b1a502973fef52dfa756ab608f16fd1a37f",
@@ -1879,29 +1851,15 @@
       }
     },
     {
-      "pullRequestNumber": 47,
-      "pullRequestTitle": "RES-02 — Resident sees and tracks room-change requests  ",
-      "headSha": "f1c03e5ff05a9659394cff37c03679a90fb2da19",
+      "pullRequestNumber": 46,
+      "pullRequestTitle": "PLS-03: Promote waitlist when a seat opens",
+      "headSha": "e2c8ce3680c7a3721d9fe3bd01311599a684341d",
       "name": "notify",
       "status": "completed",
       "conclusion": "skipped",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52772406188/job/163340268574",
-      "startedAt": "2026-12-30T14:41:20Z",
-      "completedAt": "2026-12-30T14:41:19Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 47,
-      "pullRequestTitle": "RES-02 — Resident sees and tracks room-change requests  ",
-      "headSha": "f1c03e5ff05a9659394cff37c03679a90fb2da19",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52772406173/job/163340266032",
-      "startedAt": "2026-12-30T14:41:27Z",
-      "completedAt": "2026-12-30T14:45:04Z",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52836197172/job/163558041515",
+      "startedAt": "2026-12-30T20:43:10Z",
+      "completedAt": "2026-12-30T20:43:10Z",
       "gates": {
         "overall": "success"
       }
@@ -1958,6 +1916,20 @@
       "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52700449226/job/163098292974",
       "startedAt": "2026-12-30T07:09:00Z",
       "completedAt": "2026-12-30T07:12:38Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 21,
+      "pullRequestTitle": "SHL-09-Standardise app-local import aliases",
+      "headSha": "ea6867ee394504db2ba197fa2e86e6fbd28da638",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52832857194/job/163546774927",
+      "startedAt": "2026-12-30T20:23:15Z",
+      "completedAt": "2026-12-30T20:23:07Z",
       "gates": {
         "overall": "success"
       }
@@ -2028,6 +2000,62 @@
       "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52676053461/job/163018509809",
       "startedAt": "2026-12-30T04:05:07Z",
       "completedAt": "2026-12-30T04:07:37Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 48,
+      "pullRequestTitle": "feat pulse: add calendar empty state and mobile agenda (PLS-04)",
+      "headSha": "eaeceff7cd831d958454f24edf2a5af2e3c36911",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52778061680/job/163359553436",
+      "startedAt": "2026-12-30T15:12:52Z",
+      "completedAt": "2026-12-30T15:12:51Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 48,
+      "pullRequestTitle": "feat pulse: add calendar empty state and mobile agenda (PLS-04)",
+      "headSha": "eaeceff7cd831d958454f24edf2a5af2e3c36911",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52778061731/job/163359550956",
+      "startedAt": "2026-12-30T15:12:58Z",
+      "completedAt": "2026-12-30T15:15:45Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 47,
+      "pullRequestTitle": "RES-02 — Resident sees and tracks room-change requests  ",
+      "headSha": "f1c03e5ff05a9659394cff37c03679a90fb2da19",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52772406188/job/163340268574",
+      "startedAt": "2026-12-30T14:41:20Z",
+      "completedAt": "2026-12-30T14:41:19Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 47,
+      "pullRequestTitle": "RES-02 — Resident sees and tracks room-change requests  ",
+      "headSha": "f1c03e5ff05a9659394cff37c03679a90fb2da19",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52772406173/job/163340266032",
+      "startedAt": "2026-12-30T14:41:27Z",
+      "completedAt": "2026-12-30T14:45:04Z",
       "gates": {
         "overall": "success"
       }
