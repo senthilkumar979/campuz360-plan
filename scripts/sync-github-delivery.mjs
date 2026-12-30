@@ -62,12 +62,33 @@ function mapStoryLinks(prs) {
 }
 
 const prs = await listPullRequests();
+const profileCache = new Map();
+async function getPublicProfile(login) {
+  if (!login) return { login: null, name: null, avatarUrl: null, profileUrl: null };
+  if (profileCache.has(login)) return profileCache.get(login);
+  try {
+    const profile = await api(`/users/${encodeURIComponent(login)}`);
+    const value = {
+      login,
+      name: profile.name || null,
+      avatarUrl: profile.avatar_url || null,
+      profileUrl: profile.html_url || `https://github.com/${login}`
+    };
+    profileCache.set(login, value);
+    return value;
+  } catch (error) {
+    console.warn(`Could not resolve public profile for ${login}: ${error.message}`);
+    const value = { login, name: null, avatarUrl: null, profileUrl: `https://github.com/${login}` };
+    profileCache.set(login, value);
+    return value;
+  }
+}
 const contributors = new Map();
 const pullRequests = prs.map(pr => {
   const merged = Boolean(pr.merged_at);
   if (pr.user?.login) {
     const item = contributors.get(pr.user.login) || {
-      login: pr.user.login, prAuthorCount: 0, commitCount: 0, reviewCount: 0
+      login: pr.user.login, name: null, avatarUrl: null, profileUrl: `https://github.com/${pr.user.login}`, prAuthorCount: 0, commitCount: 0, reviewCount: 0
     };
     item.prAuthorCount++;
     contributors.set(pr.user.login, item);
@@ -90,6 +111,14 @@ const pullRequests = prs.map(pr => {
     storyIds: bodyIds.length ? bodyIds : titleIds.length ? titleIds : extractIds(pr.head.ref)
   };
 }).sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
+
+for (const contributor of contributors.values()) {
+  Object.assign(contributor, await getPublicProfile(contributor.login));
+}
+const authorProfiles = new Map([...contributors.values()].map(profile => [profile.login, profile]));
+for (const pr of pullRequests) {
+  pr.authorProfile = pr.author ? authorProfiles.get(pr.author) || await getPublicProfile(pr.author) : null;
+}
 
 async function listCheckRuns(sha) {
   const all = [];
