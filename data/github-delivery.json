@@ -1,9 +1,35 @@
 {
   "schemaVersion": 1,
   "repository": "senthilkumar979/campuz360",
-  "generatedAt": "2026-12-30T22:58:35.608Z",
-  "lastSuccessfulSyncAt": "2026-12-30T22:58:35.608Z",
+  "generatedAt": "2026-12-31T03:35:47.186Z",
+  "lastSuccessfulSyncAt": "2026-12-31T03:35:47.186Z",
   "pullRequests": [
+    {
+      "number": 24,
+      "title": "Enforce membership-aware access in Sphere",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/24",
+      "state": "open",
+      "draft": false,
+      "author": "ARUNKUMAR09999",
+      "baseBranch": "main",
+      "headBranch": "sph-03-membership-privacy",
+      "headSha": "b2bac03a1a57d4b23474d26e2d80c82399907766",
+      "createdAt": "2026-12-28T14:44:16Z",
+      "updatedAt": "2026-12-31T03:18:36Z",
+      "mergedAt": null,
+      "storyIds": [
+        "SPH-03"
+      ],
+      "authorProfile": {
+        "login": "ARUNKUMAR09999",
+        "name": "T ARUNKUMAR",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/201310882?v=4",
+        "profileUrl": "https://github.com/ARUNKUMAR09999",
+        "prAuthorCount": 3,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
     {
       "number": 49,
       "title": "CON 05: Preferences empty state and first save",
@@ -13,9 +39,9 @@
       "author": "janani1566",
       "baseBranch": "main",
       "headBranch": "connect/con-05-prefs-empty-state",
-      "headSha": "21d91b1a502973fef52dfa756ab608f16fd1a37f",
+      "headSha": "b07b148fead72fe608783a05e59818c72c078885",
       "createdAt": "2026-12-30T15:22:50Z",
-      "updatedAt": "2026-12-30T20:45:15Z",
+      "updatedAt": "2026-12-31T03:14:52Z",
       "mergedAt": null,
       "storyIds": [
         "CON-05"
@@ -134,32 +160,6 @@
         "name": "SANTHOSH KUMAR M",
         "avatarUrl": "https://avatars.githubusercontent.com/u/201310446?v=4",
         "profileUrl": "https://github.com/SanthoshKumar021",
-        "prAuthorCount": 3,
-        "commitCount": 0,
-        "reviewCount": 0
-      }
-    },
-    {
-      "number": 24,
-      "title": "Enforce membership-aware access in Sphere",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/24",
-      "state": "open",
-      "draft": false,
-      "author": "ARUNKUMAR09999",
-      "baseBranch": "main",
-      "headBranch": "sph-03-membership-privacy",
-      "headSha": "35f7168b00deb01d5f563507223176de3bdaf9f7",
-      "createdAt": "2026-12-28T14:44:16Z",
-      "updatedAt": "2026-12-30T18:05:52Z",
-      "mergedAt": null,
-      "storyIds": [
-        "SPH-03"
-      ],
-      "authorProfile": {
-        "login": "ARUNKUMAR09999",
-        "name": "T ARUNKUMAR",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/201310882?v=4",
-        "profileUrl": "https://github.com/ARUNKUMAR09999",
         "prAuthorCount": 3,
         "commitCount": 0,
         "reviewCount": 0
@@ -1823,15 +1823,15 @@
   ],
   "ci": [
     {
-      "pullRequestNumber": 49,
-      "pullRequestTitle": "CON 05: Preferences empty state and first save",
-      "headSha": "21d91b1a502973fef52dfa756ab608f16fd1a37f",
-      "name": "notify",
+      "pullRequestNumber": 24,
+      "pullRequestTitle": "Enforce membership-aware access in Sphere",
+      "headSha": "b2bac03a1a57d4b23474d26e2d80c82399907766",
+      "name": "check",
       "status": "completed",
-      "conclusion": "skipped",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52779908374/job/163365867772",
-      "startedAt": "2026-12-30T15:22:56Z",
-      "completedAt": "2026-12-30T15:22:55Z",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52892020883/job/163746080886",
+      "startedAt": "2026-12-31T03:12:15Z",
+      "completedAt": "2026-12-31T03:15:56Z",
       "gates": {
         "overall": "success"
       }
@@ -1839,13 +1839,13 @@
     {
       "pullRequestNumber": 49,
       "pullRequestTitle": "CON 05: Preferences empty state and first save",
-      "headSha": "21d91b1a502973fef52dfa756ab608f16fd1a37f",
+      "headSha": "b07b148fead72fe608783a05e59818c72c078885",
       "name": "check",
       "status": "completed",
       "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52779908321/job/163365863702",
-      "startedAt": "2026-12-30T15:23:03Z",
-      "completedAt": "2026-12-30T15:26:39Z",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52892355171/job/163747186654",
+      "startedAt": "2026-12-31T03:14:54Z",
+      "completedAt": "2026-12-31T03:18:26Z",
       "gates": {
         "overall": "success"
       }
@@ -1986,20 +1986,6 @@
       "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52678813202/job/163027628080",
       "startedAt": "2026-12-30T04:25:52Z",
       "completedAt": "2026-12-30T04:28:46Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 24,
-      "pullRequestTitle": "Enforce membership-aware access in Sphere",
-      "headSha": "35f7168b00deb01d5f563507223176de3bdaf9f7",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52676053461/job/163018509809",
-      "startedAt": "2026-12-30T04:05:07Z",
-      "completedAt": "2026-12-30T04:07:37Z",
       "gates": {
         "overall": "success"
       }
