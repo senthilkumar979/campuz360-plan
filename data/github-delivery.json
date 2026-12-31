@@ -1,9 +1,114 @@
 {
   "schemaVersion": 1,
   "repository": "senthilkumar979/campuz360",
-  "generatedAt": "2026-12-31T11:37:43.663Z",
-  "lastSuccessfulSyncAt": "2026-12-31T11:37:43.663Z",
+  "generatedAt": "2026-12-31T19:02:58.718Z",
+  "lastSuccessfulSyncAt": "2026-12-31T19:02:58.718Z",
   "pullRequests": [
+    {
+      "number": 55,
+      "title": "SPH-06 — Sphere mobile and theme pass",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/55",
+      "state": "open",
+      "draft": false,
+      "author": "SanthoshKumar021",
+      "baseBranch": "main",
+      "headBranch": "sphere/sph-06-sphere-mobile-theme-pass",
+      "headSha": "9def565db2baf898e3e0630a0587b3795ba3e261",
+      "createdAt": "2026-12-31T15:39:46Z",
+      "updatedAt": "2026-12-31T15:39:57Z",
+      "mergedAt": null,
+      "storyIds": [
+        "SPH-06"
+      ],
+      "authorProfile": {
+        "login": "SanthoshKumar021",
+        "name": "SANTHOSH KUMAR M",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/201310446?v=4",
+        "profileUrl": "https://github.com/SanthoshKumar021",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 54,
+      "title": "RES-04 — Maintenance ticket progress",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/54",
+      "state": "open",
+      "draft": false,
+      "author": "BalaramanL2006",
+      "baseBranch": "main",
+      "headBranch": "residence/res-04-maintenance-ticket-progress",
+      "headSha": "b673c0a76a2618f3d85e979fdcd69412898b7b4c",
+      "createdAt": "2026-12-31T14:48:36Z",
+      "updatedAt": "2026-12-31T14:48:47Z",
+      "mergedAt": null,
+      "storyIds": [
+        "RES-04"
+      ],
+      "authorProfile": {
+        "login": "BalaramanL2006",
+        "name": "Balaraman L",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/183892727?v=4",
+        "profileUrl": "https://github.com/BalaramanL2006",
+        "prAuthorCount": 3,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 49,
+      "title": "CON 05: Preferences empty state and first save",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/49",
+      "state": "open",
+      "draft": false,
+      "author": "janani1566",
+      "baseBranch": "main",
+      "headBranch": "connect/con-05-prefs-empty-state",
+      "headSha": "b07b148fead72fe608783a05e59818c72c078885",
+      "createdAt": "2026-12-30T15:22:50Z",
+      "updatedAt": "2026-12-31T13:46:15Z",
+      "mergedAt": null,
+      "storyIds": [
+        "CON-05"
+      ],
+      "authorProfile": {
+        "login": "janani1566",
+        "name": "Janani M",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200576588?v=4",
+        "profileUrl": "https://github.com/janani1566",
+        "prAuthorCount": 2,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 53,
+      "title": "PLS-02 : Capacity counts ignore cancelled rows",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/53",
+      "state": "open",
+      "draft": false,
+      "author": "madhuraja05",
+      "baseBranch": "main",
+      "headBranch": "fix/capacity-count-ignore-cancelled-rows",
+      "headSha": "3ccff2c9f775122401ba39c68d22f0f22ee97885",
+      "createdAt": "2026-12-31T12:32:39Z",
+      "updatedAt": "2026-12-31T12:55:34Z",
+      "mergedAt": null,
+      "storyIds": [
+        "PLS-02",
+        "PLS-05"
+      ],
+      "authorProfile": {
+        "login": "madhuraja05",
+        "name": "R K Madhu Mitha ",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200576246?v=4",
+        "profileUrl": "https://github.com/madhuraja05",
+        "prAuthorCount": 3,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
     {
       "number": 48,
       "title": "feat pulse: add calendar empty state and mobile agenda (PLS-04)",
@@ -140,32 +245,6 @@
       }
     },
     {
-      "number": 49,
-      "title": "CON 05: Preferences empty state and first save",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/49",
-      "state": "open",
-      "draft": false,
-      "author": "janani1566",
-      "baseBranch": "main",
-      "headBranch": "connect/con-05-prefs-empty-state",
-      "headSha": "b07b148fead72fe608783a05e59818c72c078885",
-      "createdAt": "2026-12-30T15:22:50Z",
-      "updatedAt": "2026-12-31T03:43:56Z",
-      "mergedAt": null,
-      "storyIds": [
-        "CON-05"
-      ],
-      "authorProfile": {
-        "login": "janani1566",
-        "name": "Janani M",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/200576588?v=4",
-        "profileUrl": "https://github.com/janani1566",
-        "prAuthorCount": 2,
-        "commitCount": 0,
-        "reviewCount": 0
-      }
-    },
-    {
       "number": 46,
       "title": "PLS-03: Promote waitlist when a seat opens",
       "url": "https://github.com/senthilkumar979/campuz360/pull/46",
@@ -269,7 +348,7 @@
         "name": "SANTHOSH KUMAR M",
         "avatarUrl": "https://avatars.githubusercontent.com/u/201310446?v=4",
         "profileUrl": "https://github.com/SanthoshKumar021",
-        "prAuthorCount": 3,
+        "prAuthorCount": 4,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -424,7 +503,7 @@
         "name": "Balaraman L",
         "avatarUrl": "https://avatars.githubusercontent.com/u/183892727?v=4",
         "profileUrl": "https://github.com/BalaramanL2006",
-        "prAuthorCount": 2,
+        "prAuthorCount": 3,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -582,7 +661,7 @@
         "name": "R K Madhu Mitha ",
         "avatarUrl": "https://avatars.githubusercontent.com/u/200576246?v=4",
         "profileUrl": "https://github.com/madhuraja05",
-        "prAuthorCount": 2,
+        "prAuthorCount": 3,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -763,7 +842,7 @@
         "name": "SANTHOSH KUMAR M",
         "avatarUrl": "https://avatars.githubusercontent.com/u/201310446?v=4",
         "profileUrl": "https://github.com/SanthoshKumar021",
-        "prAuthorCount": 3,
+        "prAuthorCount": 4,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1049,7 +1128,7 @@
         "name": "R K Madhu Mitha ",
         "avatarUrl": "https://avatars.githubusercontent.com/u/200576246?v=4",
         "profileUrl": "https://github.com/madhuraja05",
-        "prAuthorCount": 2,
+        "prAuthorCount": 3,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1075,7 +1154,7 @@
         "name": "Balaraman L",
         "avatarUrl": "https://avatars.githubusercontent.com/u/183892727?v=4",
         "profileUrl": "https://github.com/BalaramanL2006",
-        "prAuthorCount": 2,
+        "prAuthorCount": 3,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1284,7 +1363,7 @@
         "name": "SANTHOSH KUMAR M",
         "avatarUrl": "https://avatars.githubusercontent.com/u/201310446?v=4",
         "profileUrl": "https://github.com/SanthoshKumar021",
-        "prAuthorCount": 3,
+        "prAuthorCount": 4,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1399,7 +1478,7 @@
       "name": "Balaraman L",
       "avatarUrl": "https://avatars.githubusercontent.com/u/183892727?v=4",
       "profileUrl": "https://github.com/BalaramanL2006",
-      "prAuthorCount": 2,
+      "prAuthorCount": 3,
       "commitCount": 0,
       "reviewCount": 0
     },
@@ -1453,7 +1532,7 @@
       "name": "R K Madhu Mitha ",
       "avatarUrl": "https://avatars.githubusercontent.com/u/200576246?v=4",
       "profileUrl": "https://github.com/madhuraja05",
-      "prAuthorCount": 2,
+      "prAuthorCount": 3,
       "commitCount": 0,
       "reviewCount": 0
     },
@@ -1480,7 +1559,7 @@
       "name": "SANTHOSH KUMAR M",
       "avatarUrl": "https://avatars.githubusercontent.com/u/201310446?v=4",
       "profileUrl": "https://github.com/SanthoshKumar021",
-      "prAuthorCount": 3,
+      "prAuthorCount": 4,
       "commitCount": 0,
       "reviewCount": 0
     },
@@ -1531,6 +1610,40 @@
     }
   ],
   "storyLinks": [
+    {
+      "storyId": "SPH-06",
+      "pullRequestNumbers": [
+        55
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "RES-04",
+      "pullRequestNumbers": [
+        54
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "PLS-02",
+      "pullRequestNumbers": [
+        53
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "PLS-05",
+      "pullRequestNumbers": [
+        53,
+        46,
+        32
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
     {
       "storyId": "FLW-07",
       "pullRequestNumbers": [
@@ -1624,15 +1737,6 @@
       "storyId": "PLS-03",
       "pullRequestNumbers": [
         46
-      ],
-      "source": "pr_body",
-      "verified": false
-    },
-    {
-      "storyId": "PLS-05",
-      "pullRequestNumbers": [
-        46,
-        32
       ],
       "source": "pr_body",
       "verified": false
@@ -1963,6 +2067,132 @@
   ],
   "ci": [
     {
+      "pullRequestNumber": 55,
+      "pullRequestTitle": "SPH-06 — Sphere mobile and theme pass",
+      "headSha": "9def565db2baf898e3e0630a0587b3795ba3e261",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52992413926/job/164078080738",
+      "startedAt": "2026-12-31T15:39:53Z",
+      "completedAt": "2026-12-31T15:39:52Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 55,
+      "pullRequestTitle": "SPH-06 — Sphere mobile and theme pass",
+      "headSha": "9def565db2baf898e3e0630a0587b3795ba3e261",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52992411330/job/164078072570",
+      "startedAt": "2026-12-31T15:39:52Z",
+      "completedAt": "2026-12-31T15:39:51Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 55,
+      "pullRequestTitle": "SPH-06 — Sphere mobile and theme pass",
+      "headSha": "9def565db2baf898e3e0630a0587b3795ba3e261",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52992411354/job/164078070044",
+      "startedAt": "2026-12-31T15:39:58Z",
+      "completedAt": "2026-12-31T15:42:42Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 54,
+      "pullRequestTitle": "RES-04 — Maintenance ticket progress",
+      "headSha": "b673c0a76a2618f3d85e979fdcd69412898b7b4c",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52984797047/job/164052526243",
+      "startedAt": "2026-12-31T14:48:41Z",
+      "completedAt": "2026-12-31T14:48:41Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 54,
+      "pullRequestTitle": "RES-04 — Maintenance ticket progress",
+      "headSha": "b673c0a76a2618f3d85e979fdcd69412898b7b4c",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52984797077/job/164052525683",
+      "startedAt": "2026-12-31T14:48:41Z",
+      "completedAt": "2026-12-31T14:48:41Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 54,
+      "pullRequestTitle": "RES-04 — Maintenance ticket progress",
+      "headSha": "b673c0a76a2618f3d85e979fdcd69412898b7b4c",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52984796857/job/164052522962",
+      "startedAt": "2026-12-31T14:48:51Z",
+      "completedAt": "2026-12-31T14:51:23Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 49,
+      "pullRequestTitle": "CON 05: Preferences empty state and first save",
+      "headSha": "b07b148fead72fe608783a05e59818c72c078885",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52975705792/job/164022368182",
+      "startedAt": "2026-12-31T13:46:27Z",
+      "completedAt": "2026-12-31T13:46:18Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 49,
+      "pullRequestTitle": "CON 05: Preferences empty state and first save",
+      "headSha": "b07b148fead72fe608783a05e59818c72c078885",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52892355171/job/163747186654",
+      "startedAt": "2026-12-31T03:14:54Z",
+      "completedAt": "2026-12-31T03:18:26Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 53,
+      "pullRequestTitle": "PLS-02 : Capacity counts ignore cancelled rows",
+      "headSha": "3ccff2c9f775122401ba39c68d22f0f22ee97885",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52968433654/job/163998193148",
+      "startedAt": "2026-12-31T12:55:34Z",
+      "completedAt": "2026-12-31T12:58:25Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
       "pullRequestNumber": 48,
       "pullRequestTitle": "feat pulse: add calendar empty state and mobile agenda (PLS-04)",
       "headSha": "1ad8547cb1cf36ebd565d5bfb45f372015fba277",
@@ -2042,20 +2272,6 @@
       "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52892020883/job/163746080886",
       "startedAt": "2026-12-31T03:12:15Z",
       "completedAt": "2026-12-31T03:15:56Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 49,
-      "pullRequestTitle": "CON 05: Preferences empty state and first save",
-      "headSha": "b07b148fead72fe608783a05e59818c72c078885",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52892355171/job/163747186654",
-      "startedAt": "2026-12-31T03:14:54Z",
-      "completedAt": "2026-12-31T03:18:26Z",
       "gates": {
         "overall": "success"
       }
