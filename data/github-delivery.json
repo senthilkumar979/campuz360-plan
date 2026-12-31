@@ -1,12 +1,121 @@
 {
   "schemaVersion": 1,
   "repository": "senthilkumar979/campuz360",
-  "generatedAt": "2026-12-31T03:35:47.186Z",
-  "lastSuccessfulSyncAt": "2026-12-31T03:35:47.186Z",
+  "generatedAt": "2026-12-31T11:37:43.663Z",
+  "lastSuccessfulSyncAt": "2026-12-31T11:37:43.663Z",
   "pullRequests": [
     {
+      "number": 48,
+      "title": "feat pulse: add calendar empty state and mobile agenda (PLS-04)",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/48",
+      "state": "open",
+      "draft": false,
+      "author": "umarfarukmohamed",
+      "baseBranch": "main",
+      "headBranch": "Pulse/PLS-04-Calendar-Empty-State-and-Mobile-Agenda",
+      "headSha": "1ad8547cb1cf36ebd565d5bfb45f372015fba277",
+      "createdAt": "2026-12-30T15:12:44Z",
+      "updatedAt": "2026-12-31T10:23:05Z",
+      "mergedAt": null,
+      "storyIds": [
+        "PLS-04"
+      ],
+      "authorProfile": {
+        "login": "umarfarukmohamed",
+        "name": "Umar Faruk M",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/309624943?v=4",
+        "profileUrl": "https://github.com/umarfarukmohamed",
+        "prAuthorCount": 2,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 50,
+      "title": "SHL-11-Enforce import alias and workspace boundary conventions",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/50",
+      "state": "open",
+      "draft": false,
+      "author": "prrasanna",
+      "baseBranch": "main",
+      "headBranch": "shell/SHL-11-import-boundary-checks",
+      "headSha": "6ad84fd617502456594f993bd574332fafed8926",
+      "createdAt": "2026-12-31T04:40:17Z",
+      "updatedAt": "2026-12-31T09:28:04Z",
+      "mergedAt": null,
+      "storyIds": [
+        "SHL-09",
+        "SHL-11"
+      ],
+      "authorProfile": {
+        "login": "prrasanna",
+        "name": "Bala Prasanna M",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200575539?v=4",
+        "profileUrl": "https://github.com/prrasanna",
+        "prAuthorCount": 5,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 52,
+      "title": "FLW-07 — Flow mobile and theme pass + Shared Mobile Navigation",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/52",
+      "state": "open",
+      "draft": false,
+      "author": "VigneshThangarasu-dev",
+      "baseBranch": "main",
+      "headBranch": "flow/flw-07-mobile-theme",
+      "headSha": "56c648c98a2bae05c0b486a50e78d789dff3f2f4",
+      "createdAt": "2026-12-31T08:17:18Z",
+      "updatedAt": "2026-12-31T09:21:59Z",
+      "mergedAt": null,
+      "storyIds": [
+        "FLW-07"
+      ],
+      "authorProfile": {
+        "login": "VigneshThangarasu-dev",
+        "name": "Vignesh T",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/166244710?v=4",
+        "profileUrl": "https://github.com/VigneshThangarasu-dev",
+        "prAuthorCount": 3,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 51,
+      "title": "AUT-06- Define a central permission catalog and effective-permission resolver",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/51",
+      "state": "open",
+      "draft": false,
+      "author": "kiruthika-20055",
+      "baseBranch": "main",
+      "headBranch": "aut/aut-06-permission-catalog",
+      "headSha": "e48e91f9bd784e55630de27c23359f186e84d316",
+      "createdAt": "2026-12-31T07:39:33Z",
+      "updatedAt": "2026-12-31T09:05:36Z",
+      "mergedAt": null,
+      "storyIds": [
+        "AUT-04",
+        "AUT-05",
+        "AUT-06",
+        "AUT-08",
+        "AUT-09"
+      ],
+      "authorProfile": {
+        "login": "kiruthika-20055",
+        "name": "Kiruthika S",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200575550?v=4",
+        "profileUrl": "https://github.com/kiruthika-20055",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
       "number": 24,
-      "title": "Enforce membership-aware access in Sphere",
+      "title": "SPH-03 Enforce membership-aware access in Sphere",
       "url": "https://github.com/senthilkumar979/campuz360/pull/24",
       "state": "open",
       "draft": false,
@@ -15,7 +124,7 @@
       "headBranch": "sph-03-membership-privacy",
       "headSha": "b2bac03a1a57d4b23474d26e2d80c82399907766",
       "createdAt": "2026-12-28T14:44:16Z",
-      "updatedAt": "2026-12-31T03:18:36Z",
+      "updatedAt": "2026-12-31T04:11:56Z",
       "mergedAt": null,
       "storyIds": [
         "SPH-03"
@@ -41,7 +150,7 @@
       "headBranch": "connect/con-05-prefs-empty-state",
       "headSha": "b07b148fead72fe608783a05e59818c72c078885",
       "createdAt": "2026-12-30T15:22:50Z",
-      "updatedAt": "2026-12-31T03:14:52Z",
+      "updatedAt": "2026-12-31T03:43:56Z",
       "mergedAt": null,
       "storyIds": [
         "CON-05"
@@ -134,7 +243,7 @@
         "name": "Bala Prasanna M",
         "avatarUrl": "https://avatars.githubusercontent.com/u/200575539?v=4",
         "profileUrl": "https://github.com/prrasanna",
-        "prAuthorCount": 4,
+        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -161,32 +270,6 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/201310446?v=4",
         "profileUrl": "https://github.com/SanthoshKumar021",
         "prAuthorCount": 3,
-        "commitCount": 0,
-        "reviewCount": 0
-      }
-    },
-    {
-      "number": 48,
-      "title": "feat pulse: add calendar empty state and mobile agenda (PLS-04)",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/48",
-      "state": "open",
-      "draft": false,
-      "author": "umarfarukmohamed",
-      "baseBranch": "main",
-      "headBranch": "Pulse/PLS-04-Calendar-Empty-State-and-Mobile-Agenda",
-      "headSha": "eaeceff7cd831d958454f24edf2a5af2e3c36911",
-      "createdAt": "2026-12-30T15:12:44Z",
-      "updatedAt": "2026-12-30T18:03:54Z",
-      "mergedAt": null,
-      "storyIds": [
-        "PLS-04"
-      ],
-      "authorProfile": {
-        "login": "umarfarukmohamed",
-        "name": "Umar Faruk M",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/309624943?v=4",
-        "profileUrl": "https://github.com/umarfarukmohamed",
-        "prAuthorCount": 2,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -315,7 +398,7 @@
         "name": "Kiruthika S",
         "avatarUrl": "https://avatars.githubusercontent.com/u/200575550?v=4",
         "profileUrl": "https://github.com/kiruthika-20055",
-        "prAuthorCount": 3,
+        "prAuthorCount": 4,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -472,7 +555,7 @@
         "name": "Bala Prasanna M",
         "avatarUrl": "https://avatars.githubusercontent.com/u/200575539?v=4",
         "profileUrl": "https://github.com/prrasanna",
-        "prAuthorCount": 4,
+        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -654,7 +737,7 @@
         "name": "Kiruthika S",
         "avatarUrl": "https://avatars.githubusercontent.com/u/200575550?v=4",
         "profileUrl": "https://github.com/kiruthika-20055",
-        "prAuthorCount": 3,
+        "prAuthorCount": 4,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -834,7 +917,7 @@
         "name": "Kiruthika S",
         "avatarUrl": "https://avatars.githubusercontent.com/u/200575550?v=4",
         "profileUrl": "https://github.com/kiruthika-20055",
-        "prAuthorCount": 3,
+        "prAuthorCount": 4,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -860,7 +943,7 @@
         "name": "Vignesh T",
         "avatarUrl": "https://avatars.githubusercontent.com/u/166244710?v=4",
         "profileUrl": "https://github.com/VigneshThangarasu-dev",
-        "prAuthorCount": 2,
+        "prAuthorCount": 3,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -913,7 +996,7 @@
         "name": "Bala Prasanna M",
         "avatarUrl": "https://avatars.githubusercontent.com/u/200575539?v=4",
         "profileUrl": "https://github.com/prrasanna",
-        "prAuthorCount": 4,
+        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1149,7 +1232,7 @@
         "name": "Bala Prasanna M",
         "avatarUrl": "https://avatars.githubusercontent.com/u/200575539?v=4",
         "profileUrl": "https://github.com/prrasanna",
-        "prAuthorCount": 4,
+        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1227,7 +1310,7 @@
         "name": "Vignesh T",
         "avatarUrl": "https://avatars.githubusercontent.com/u/166244710?v=4",
         "profileUrl": "https://github.com/VigneshThangarasu-dev",
-        "prAuthorCount": 2,
+        "prAuthorCount": 3,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1361,7 +1444,7 @@
       "name": "Kiruthika S",
       "avatarUrl": "https://avatars.githubusercontent.com/u/200575550?v=4",
       "profileUrl": "https://github.com/kiruthika-20055",
-      "prAuthorCount": 3,
+      "prAuthorCount": 4,
       "commitCount": 0,
       "reviewCount": 0
     },
@@ -1388,7 +1471,7 @@
       "name": "Bala Prasanna M",
       "avatarUrl": "https://avatars.githubusercontent.com/u/200575539?v=4",
       "profileUrl": "https://github.com/prrasanna",
-      "prAuthorCount": 4,
+      "prAuthorCount": 5,
       "commitCount": 0,
       "reviewCount": 0
     },
@@ -1433,7 +1516,7 @@
       "name": "Vignesh T",
       "avatarUrl": "https://avatars.githubusercontent.com/u/166244710?v=4",
       "profileUrl": "https://github.com/VigneshThangarasu-dev",
-      "prAuthorCount": 2,
+      "prAuthorCount": 3,
       "commitCount": 0,
       "reviewCount": 0
     },
@@ -1448,6 +1531,71 @@
     }
   ],
   "storyLinks": [
+    {
+      "storyId": "FLW-07",
+      "pullRequestNumbers": [
+        52
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "AUT-04",
+      "pullRequestNumbers": [
+        51
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "AUT-05",
+      "pullRequestNumbers": [
+        51
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "AUT-06",
+      "pullRequestNumbers": [
+        51
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "AUT-08",
+      "pullRequestNumbers": [
+        51
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "AUT-09",
+      "pullRequestNumbers": [
+        51
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "SHL-09",
+      "pullRequestNumbers": [
+        50,
+        21
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "SHL-11",
+      "pullRequestNumbers": [
+        50
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
     {
       "storyId": "CON-05",
       "pullRequestNumbers": [
@@ -1675,14 +1823,6 @@
       "verified": false
     },
     {
-      "storyId": "SHL-09",
-      "pullRequestNumbers": [
-        21
-      ],
-      "source": "pr_body",
-      "verified": false
-    },
-    {
       "storyId": "FLW-04",
       "pullRequestNumbers": [
         19
@@ -1823,8 +1963,78 @@
   ],
   "ci": [
     {
+      "pullRequestNumber": 48,
+      "pullRequestTitle": "feat pulse: add calendar empty state and mobile agenda (PLS-04)",
+      "headSha": "1ad8547cb1cf36ebd565d5bfb45f372015fba277",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52946498120/job/163925275311",
+      "startedAt": "2026-12-31T10:16:51Z",
+      "completedAt": "2026-12-31T10:20:35Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 50,
+      "pullRequestTitle": "SHL-11-Enforce import alias and workspace boundary conventions",
+      "headSha": "6ad84fd617502456594f993bd574332fafed8926",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52939642656/job/163902342936",
+      "startedAt": "2026-12-31T09:27:45Z",
+      "completedAt": "2026-12-31T09:31:24Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 52,
+      "pullRequestTitle": "FLW-07 — Flow mobile and theme pass + Shared Mobile Navigation",
+      "headSha": "56c648c98a2bae05c0b486a50e78d789dff3f2f4",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52929989103/job/163870235835",
+      "startedAt": "2026-12-31T08:17:32Z",
+      "completedAt": "2026-12-31T08:17:22Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 52,
+      "pullRequestTitle": "FLW-07 — Flow mobile and theme pass + Shared Mobile Navigation",
+      "headSha": "56c648c98a2bae05c0b486a50e78d789dff3f2f4",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52929989143/job/163870164395",
+      "startedAt": "2026-12-31T08:17:45Z",
+      "completedAt": "2026-12-31T08:20:18Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 51,
+      "pullRequestTitle": "AUT-06- Define a central permission catalog and effective-permission resolver",
+      "headSha": "e48e91f9bd784e55630de27c23359f186e84d316",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52936508380/job/163891880779",
+      "startedAt": "2026-12-31T09:05:33Z",
+      "completedAt": "2026-12-31T09:09:14Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
       "pullRequestNumber": 24,
-      "pullRequestTitle": "Enforce membership-aware access in Sphere",
+      "pullRequestTitle": "SPH-03 Enforce membership-aware access in Sphere",
       "headSha": "b2bac03a1a57d4b23474d26e2d80c82399907766",
       "name": "check",
       "status": "completed",
@@ -1986,34 +2196,6 @@
       "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52678813202/job/163027628080",
       "startedAt": "2026-12-30T04:25:52Z",
       "completedAt": "2026-12-30T04:28:46Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 48,
-      "pullRequestTitle": "feat pulse: add calendar empty state and mobile agenda (PLS-04)",
-      "headSha": "eaeceff7cd831d958454f24edf2a5af2e3c36911",
-      "name": "notify",
-      "status": "completed",
-      "conclusion": "skipped",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52778061680/job/163359553436",
-      "startedAt": "2026-12-30T15:12:52Z",
-      "completedAt": "2026-12-30T15:12:51Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 48,
-      "pullRequestTitle": "feat pulse: add calendar empty state and mobile agenda (PLS-04)",
-      "headSha": "eaeceff7cd831d958454f24edf2a5af2e3c36911",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52778061731/job/163359550956",
-      "startedAt": "2026-12-30T15:12:58Z",
-      "completedAt": "2026-12-30T15:15:45Z",
       "gates": {
         "overall": "success"
       }
