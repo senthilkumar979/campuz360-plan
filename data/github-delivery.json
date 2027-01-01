@@ -1,54 +1,78 @@
 {
   "schemaVersion": 1,
   "repository": "senthilkumar979/campuz360",
-  "generatedAt": "2027-01-01T13:12:28.110Z",
-  "lastSuccessfulSyncAt": "2027-01-01T13:12:28.110Z",
+  "generatedAt": "2027-01-01T16:06:46.662Z",
+  "lastSuccessfulSyncAt": "2027-01-01T16:06:46.662Z",
   "pullRequests": [
     {
-      "number": 51,
-      "title": "AUT-06- Define a central permission catalog and effective-permission resolver",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/51",
-      "state": "merged",
+      "number": 58,
+      "title": "AUT-01 — Manage Departments and Organisational Structure",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/58",
+      "state": "open",
       "draft": false,
-      "author": "kiruthika-20055",
+      "author": "Dhara-06",
       "baseBranch": "main",
-      "headBranch": "aut/aut-06-permission-catalog",
-      "headSha": "e48e91f9bd784e55630de27c23359f186e84d316",
-      "createdAt": "2026-12-31T07:39:33Z",
-      "updatedAt": "2027-01-01T07:31:56Z",
-      "mergedAt": "2027-01-01T07:31:56Z",
+      "headBranch": "nexus/aut-01-departments-org-builder",
+      "headSha": "5d414e1e2f98d6a619f7abfba4c6196b21b4d0d7",
+      "createdAt": "2027-01-01T15:57:00Z",
+      "updatedAt": "2027-01-01T15:57:14Z",
+      "mergedAt": null,
       "storyIds": [
-        "AUT-04",
-        "AUT-05",
-        "AUT-06",
-        "AUT-08",
-        "AUT-09"
+        "AUT-01",
+        "SHL-11"
       ],
       "authorProfile": {
-        "login": "kiruthika-20055",
-        "name": "Kiruthika S",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/200575550?v=4",
-        "profileUrl": "https://github.com/kiruthika-20055",
-        "prAuthorCount": 4,
+        "login": "Dhara-06",
+        "name": "Dharani Kesavan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/199271487?v=4",
+        "profileUrl": "https://github.com/Dhara-06",
+        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
     },
     {
-      "number": 44,
-      "title": "SPH-04 — Leave Community",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/44",
+      "number": 56,
+      "title": "CON-4-Paginate announcements and inbox",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/56",
+      "state": "merged",
+      "draft": false,
+      "author": "prrasanna",
+      "baseBranch": "main",
+      "headBranch": "connect/CON-04-paginate-announcements-inbox",
+      "headSha": "cb7ab23678805549a76dd4580563bced5261c96c",
+      "createdAt": "2027-01-01T08:13:12Z",
+      "updatedAt": "2027-01-01T13:00:23Z",
+      "mergedAt": "2027-01-01T13:00:23Z",
+      "storyIds": [
+        "CON-02",
+        "CON-04"
+      ],
+      "authorProfile": {
+        "login": "prrasanna",
+        "name": "Bala Prasanna M",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200575539?v=4",
+        "profileUrl": "https://github.com/prrasanna",
+        "prAuthorCount": 6,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 55,
+      "title": "SPH-06 — Sphere mobile and theme pass",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/55",
       "state": "merged",
       "draft": false,
       "author": "SanthoshKumar021",
       "baseBranch": "main",
-      "headBranch": "sphere/sph-04-leave-community",
-      "headSha": "2c544f199f5d95ff9b55e8e1bccd7dad7823d85b",
-      "createdAt": "2026-12-30T04:25:40Z",
-      "updatedAt": "2027-01-01T12:48:52Z",
-      "mergedAt": "2027-01-01T12:48:52Z",
+      "headBranch": "sphere/sph-06-sphere-mobile-theme-pass",
+      "headSha": "ff543597564ab3234a1828d08335c0f5e73cd1a5",
+      "createdAt": "2026-12-31T15:39:46Z",
+      "updatedAt": "2027-01-01T12:59:49Z",
+      "mergedAt": "2027-01-01T12:59:49Z",
       "storyIds": [
-        "SPH-04"
+        "SPH-06"
       ],
       "authorProfile": {
         "login": "SanthoshKumar021",
@@ -61,27 +85,81 @@
       }
     },
     {
-      "number": 47,
-      "title": "RES-02 — Resident sees and tracks room-change requests  ",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/47",
+      "number": 54,
+      "title": "RES-04 — Maintenance ticket progress",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/54",
       "state": "merged",
       "draft": false,
-      "author": "KamaliGK123",
+      "author": "BalaramanL2006",
       "baseBranch": "main",
-      "headBranch": "residence/res-02-room-change-requests",
-      "headSha": "fafe5c3ca0b280ecaa7bf8074a3392344adb08e2",
-      "createdAt": "2026-12-30T14:41:13Z",
-      "updatedAt": "2027-01-01T12:53:02Z",
-      "mergedAt": "2027-01-01T12:53:02Z",
+      "headBranch": "residence/res-04-maintenance-ticket-progress",
+      "headSha": "b673c0a76a2618f3d85e979fdcd69412898b7b4c",
+      "createdAt": "2026-12-31T14:48:36Z",
+      "updatedAt": "2027-01-01T12:59:18Z",
+      "mergedAt": "2027-01-01T12:59:18Z",
       "storyIds": [
-        "RES-02"
+        "RES-04"
       ],
       "authorProfile": {
-        "login": "KamaliGK123",
-        "name": "Kamali Ganesan",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/200575884?v=4",
-        "profileUrl": "https://github.com/KamaliGK123",
-        "prAuthorCount": 4,
+        "login": "BalaramanL2006",
+        "name": "Balaraman L",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/183892727?v=4",
+        "profileUrl": "https://github.com/BalaramanL2006",
+        "prAuthorCount": 3,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 53,
+      "title": "PLS-02 : Capacity counts ignore cancelled rows",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/53",
+      "state": "merged",
+      "draft": false,
+      "author": "madhuraja05",
+      "baseBranch": "main",
+      "headBranch": "fix/capacity-count-ignore-cancelled-rows",
+      "headSha": "72d5ac01fad60bd16964dd9663169970ab93275a",
+      "createdAt": "2026-12-31T12:32:39Z",
+      "updatedAt": "2027-01-01T12:55:38Z",
+      "mergedAt": "2027-01-01T12:55:37Z",
+      "storyIds": [
+        "PLS-02",
+        "PLS-05"
+      ],
+      "authorProfile": {
+        "login": "madhuraja05",
+        "name": "R K Madhu Mitha ",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200576246?v=4",
+        "profileUrl": "https://github.com/madhuraja05",
+        "prAuthorCount": 3,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 50,
+      "title": "SHL-11-Enforce import alias and workspace boundary conventions",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/50",
+      "state": "merged",
+      "draft": false,
+      "author": "prrasanna",
+      "baseBranch": "main",
+      "headBranch": "shell/SHL-11-import-boundary-checks",
+      "headSha": "6ad84fd617502456594f993bd574332fafed8926",
+      "createdAt": "2026-12-31T04:40:17Z",
+      "updatedAt": "2027-01-01T12:54:49Z",
+      "mergedAt": "2027-01-01T12:54:49Z",
+      "storyIds": [
+        "SHL-09",
+        "SHL-11"
+      ],
+      "authorProfile": {
+        "login": "prrasanna",
+        "name": "Bala Prasanna M",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200575539?v=4",
+        "profileUrl": "https://github.com/prrasanna",
+        "prAuthorCount": 6,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -113,20 +191,46 @@
       }
     },
     {
-      "number": 55,
-      "title": "SPH-06 — Sphere mobile and theme pass",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/55",
+      "number": 47,
+      "title": "RES-02 — Resident sees and tracks room-change requests  ",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/47",
+      "state": "merged",
+      "draft": false,
+      "author": "KamaliGK123",
+      "baseBranch": "main",
+      "headBranch": "residence/res-02-room-change-requests",
+      "headSha": "fafe5c3ca0b280ecaa7bf8074a3392344adb08e2",
+      "createdAt": "2026-12-30T14:41:13Z",
+      "updatedAt": "2027-01-01T12:53:02Z",
+      "mergedAt": "2027-01-01T12:53:02Z",
+      "storyIds": [
+        "RES-02"
+      ],
+      "authorProfile": {
+        "login": "KamaliGK123",
+        "name": "Kamali Ganesan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200575884?v=4",
+        "profileUrl": "https://github.com/KamaliGK123",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 44,
+      "title": "SPH-04 — Leave Community",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/44",
       "state": "merged",
       "draft": false,
       "author": "SanthoshKumar021",
       "baseBranch": "main",
-      "headBranch": "sphere/sph-06-sphere-mobile-theme-pass",
-      "headSha": "9def565db2baf898e3e0630a0587b3795ba3e261",
-      "createdAt": "2026-12-31T15:39:46Z",
-      "updatedAt": "2027-01-01T12:59:49Z",
-      "mergedAt": "2027-01-01T12:59:49Z",
+      "headBranch": "sphere/sph-04-leave-community",
+      "headSha": "2c544f199f5d95ff9b55e8e1bccd7dad7823d85b",
+      "createdAt": "2026-12-30T04:25:40Z",
+      "updatedAt": "2027-01-01T12:48:53Z",
+      "mergedAt": "2027-01-01T12:48:52Z",
       "storyIds": [
-        "SPH-06"
+        "SPH-04"
       ],
       "authorProfile": {
         "login": "SanthoshKumar021",
@@ -139,28 +243,81 @@
       }
     },
     {
-      "number": 53,
-      "title": "PLS-02 : Capacity counts ignore cancelled rows",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/53",
+      "number": 57,
+      "title": "Bug fix",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/57",
+      "state": "closed",
+      "draft": false,
+      "author": "Umarfarook1912",
+      "baseBranch": "main",
+      "headBranch": "bug-fix",
+      "headSha": "a71e0a2f60e980ab7cbca7d7d3c3d9e1c064464a",
+      "createdAt": "2027-01-01T08:57:51Z",
+      "updatedAt": "2027-01-01T08:58:51Z",
+      "mergedAt": null,
+      "storyIds": [],
+      "authorProfile": {
+        "login": "Umarfarook1912",
+        "name": "Umar farook J",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/144304964?v=4",
+        "profileUrl": "https://github.com/Umarfarook1912",
+        "prAuthorCount": 2,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 48,
+      "title": "feat pulse: add calendar empty state and mobile agenda (PLS-04)",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/48",
       "state": "merged",
       "draft": false,
-      "author": "madhuraja05",
+      "author": "umarfarukmohamed",
       "baseBranch": "main",
-      "headBranch": "fix/capacity-count-ignore-cancelled-rows",
-      "headSha": "3ccff2c9f775122401ba39c68d22f0f22ee97885",
-      "createdAt": "2026-12-31T12:32:39Z",
-      "updatedAt": "2027-01-01T12:55:37Z",
-      "mergedAt": "2027-01-01T12:55:37Z",
+      "headBranch": "Pulse/PLS-04-Calendar-Empty-State-and-Mobile-Agenda",
+      "headSha": "1ad8547cb1cf36ebd565d5bfb45f372015fba277",
+      "createdAt": "2026-12-30T15:12:44Z",
+      "updatedAt": "2027-01-01T08:41:11Z",
+      "mergedAt": "2027-01-01T08:41:11Z",
       "storyIds": [
-        "PLS-02",
-        "PLS-05"
+        "PLS-04"
       ],
       "authorProfile": {
-        "login": "madhuraja05",
-        "name": "R K Madhu Mitha ",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/200576246?v=4",
-        "profileUrl": "https://github.com/madhuraja05",
-        "prAuthorCount": 3,
+        "login": "umarfarukmohamed",
+        "name": "Umar Faruk M",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/309624943?v=4",
+        "profileUrl": "https://github.com/umarfarukmohamed",
+        "prAuthorCount": 2,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 51,
+      "title": "AUT-06- Define a central permission catalog and effective-permission resolver",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/51",
+      "state": "merged",
+      "draft": false,
+      "author": "kiruthika-20055",
+      "baseBranch": "main",
+      "headBranch": "aut/aut-06-permission-catalog",
+      "headSha": "e48e91f9bd784e55630de27c23359f186e84d316",
+      "createdAt": "2026-12-31T07:39:33Z",
+      "updatedAt": "2027-01-01T07:31:56Z",
+      "mergedAt": "2027-01-01T07:31:56Z",
+      "storyIds": [
+        "AUT-04",
+        "AUT-05",
+        "AUT-06",
+        "AUT-08",
+        "AUT-09"
+      ],
+      "authorProfile": {
+        "login": "kiruthika-20055",
+        "name": "Kiruthika S",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200575550?v=4",
+        "profileUrl": "https://github.com/kiruthika-20055",
+        "prAuthorCount": 4,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -187,33 +344,6 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/201310882?v=4",
         "profileUrl": "https://github.com/ARUNKUMAR09999",
         "prAuthorCount": 3,
-        "commitCount": 0,
-        "reviewCount": 0
-      }
-    },
-    {
-      "number": 50,
-      "title": "SHL-11-Enforce import alias and workspace boundary conventions",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/50",
-      "state": "merged",
-      "draft": false,
-      "author": "prrasanna",
-      "baseBranch": "main",
-      "headBranch": "shell/SHL-11-import-boundary-checks",
-      "headSha": "6ad84fd617502456594f993bd574332fafed8926",
-      "createdAt": "2026-12-31T04:40:17Z",
-      "updatedAt": "2027-01-01T12:54:49Z",
-      "mergedAt": "2027-01-01T12:54:49Z",
-      "storyIds": [
-        "SHL-09",
-        "SHL-11"
-      ],
-      "authorProfile": {
-        "login": "prrasanna",
-        "name": "Bala Prasanna M",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/200575539?v=4",
-        "profileUrl": "https://github.com/prrasanna",
-        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -271,58 +401,6 @@
       }
     },
     {
-      "number": 54,
-      "title": "RES-04 — Maintenance ticket progress",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/54",
-      "state": "merged",
-      "draft": false,
-      "author": "BalaramanL2006",
-      "baseBranch": "main",
-      "headBranch": "residence/res-04-maintenance-ticket-progress",
-      "headSha": "b673c0a76a2618f3d85e979fdcd69412898b7b4c",
-      "createdAt": "2026-12-31T14:48:36Z",
-      "updatedAt": "2027-01-01T12:59:18Z",
-      "mergedAt": "2027-01-01T12:59:18Z",
-      "storyIds": [
-        "RES-04"
-      ],
-      "authorProfile": {
-        "login": "BalaramanL2006",
-        "name": "Balaraman L",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/183892727?v=4",
-        "profileUrl": "https://github.com/BalaramanL2006",
-        "prAuthorCount": 3,
-        "commitCount": 0,
-        "reviewCount": 0
-      }
-    },
-    {
-      "number": 48,
-      "title": "feat pulse: add calendar empty state and mobile agenda (PLS-04)",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/48",
-      "state": "merged",
-      "draft": false,
-      "author": "umarfarukmohamed",
-      "baseBranch": "main",
-      "headBranch": "Pulse/PLS-04-Calendar-Empty-State-and-Mobile-Agenda",
-      "headSha": "1ad8547cb1cf36ebd565d5bfb45f372015fba277",
-      "createdAt": "2026-12-30T15:12:44Z",
-      "updatedAt": "2027-01-01T08:41:11Z",
-      "mergedAt": "2027-01-01T08:41:11Z",
-      "storyIds": [
-        "PLS-04"
-      ],
-      "authorProfile": {
-        "login": "umarfarukmohamed",
-        "name": "Umar Faruk M",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/309624943?v=4",
-        "profileUrl": "https://github.com/umarfarukmohamed",
-        "prAuthorCount": 2,
-        "commitCount": 0,
-        "reviewCount": 0
-      }
-    },
-    {
       "number": 46,
       "title": "PLS-03: Promote waitlist when a seat opens",
       "url": "https://github.com/senthilkumar979/campuz360/pull/46",
@@ -374,7 +452,7 @@
         "name": "Bala Prasanna M",
         "avatarUrl": "https://avatars.githubusercontent.com/u/200575539?v=4",
         "profileUrl": "https://github.com/prrasanna",
-        "prAuthorCount": 5,
+        "prAuthorCount": 6,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -581,7 +659,7 @@
         "name": "Dharani Kesavan",
         "avatarUrl": "https://avatars.githubusercontent.com/u/199271487?v=4",
         "profileUrl": "https://github.com/Dhara-06",
-        "prAuthorCount": 4,
+        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -634,7 +712,7 @@
         "name": "Bala Prasanna M",
         "avatarUrl": "https://avatars.githubusercontent.com/u/200575539?v=4",
         "profileUrl": "https://github.com/prrasanna",
-        "prAuthorCount": 5,
+        "prAuthorCount": 6,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -763,7 +841,7 @@
         "name": "Dharani Kesavan",
         "avatarUrl": "https://avatars.githubusercontent.com/u/199271487?v=4",
         "profileUrl": "https://github.com/Dhara-06",
-        "prAuthorCount": 4,
+        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1075,7 +1153,7 @@
         "name": "Bala Prasanna M",
         "avatarUrl": "https://avatars.githubusercontent.com/u/200575539?v=4",
         "profileUrl": "https://github.com/prrasanna",
-        "prAuthorCount": 5,
+        "prAuthorCount": 6,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1207,7 +1285,7 @@
         "name": "Dharani Kesavan",
         "avatarUrl": "https://avatars.githubusercontent.com/u/199271487?v=4",
         "profileUrl": "https://github.com/Dhara-06",
-        "prAuthorCount": 4,
+        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1311,7 +1389,7 @@
         "name": "Bala Prasanna M",
         "avatarUrl": "https://avatars.githubusercontent.com/u/200575539?v=4",
         "profileUrl": "https://github.com/prrasanna",
-        "prAuthorCount": 5,
+        "prAuthorCount": 6,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1415,7 +1493,7 @@
         "name": "Dharani Kesavan",
         "avatarUrl": "https://avatars.githubusercontent.com/u/199271487?v=4",
         "profileUrl": "https://github.com/Dhara-06",
-        "prAuthorCount": 4,
+        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1439,7 +1517,7 @@
         "name": "Umar farook J",
         "avatarUrl": "https://avatars.githubusercontent.com/u/144304964?v=4",
         "profileUrl": "https://github.com/Umarfarook1912",
-        "prAuthorCount": 1,
+        "prAuthorCount": 2,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1496,7 +1574,7 @@
       "name": "Dharani Kesavan",
       "avatarUrl": "https://avatars.githubusercontent.com/u/199271487?v=4",
       "profileUrl": "https://github.com/Dhara-06",
-      "prAuthorCount": 4,
+      "prAuthorCount": 5,
       "commitCount": 0,
       "reviewCount": 0
     },
@@ -1550,7 +1628,7 @@
       "name": "Bala Prasanna M",
       "avatarUrl": "https://avatars.githubusercontent.com/u/200575539?v=4",
       "profileUrl": "https://github.com/prrasanna",
-      "prAuthorCount": 5,
+      "prAuthorCount": 6,
       "commitCount": 0,
       "reviewCount": 0
     },
@@ -1577,7 +1655,7 @@
       "name": "Umar farook J",
       "avatarUrl": "https://avatars.githubusercontent.com/u/144304964?v=4",
       "profileUrl": "https://github.com/Umarfarook1912",
-      "prAuthorCount": 1,
+      "prAuthorCount": 2,
       "commitCount": 0,
       "reviewCount": 0
     },
@@ -1610,6 +1688,40 @@
     }
   ],
   "storyLinks": [
+    {
+      "storyId": "AUT-01",
+      "pullRequestNumbers": [
+        58
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "SHL-11",
+      "pullRequestNumbers": [
+        58,
+        50
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "CON-02",
+      "pullRequestNumbers": [
+        56,
+        37
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "CON-04",
+      "pullRequestNumbers": [
+        56
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
     {
       "storyId": "SPH-06",
       "pullRequestNumbers": [
@@ -1697,14 +1809,6 @@
       "pullRequestNumbers": [
         50,
         21
-      ],
-      "source": "pr_body",
-      "verified": false
-    },
-    {
-      "storyId": "SHL-11",
-      "pullRequestNumbers": [
-        50
       ],
       "source": "pr_body",
       "verified": false
@@ -1802,14 +1906,6 @@
       "storyId": "FLW-03",
       "pullRequestNumbers": [
         38
-      ],
-      "source": "pr_body",
-      "verified": false
-    },
-    {
-      "storyId": "CON-02",
-      "pullRequestNumbers": [
-        37
       ],
       "source": "pr_body",
       "verified": false
@@ -2067,6 +2163,384 @@
   ],
   "ci": [
     {
+      "pullRequestNumber": 58,
+      "pullRequestTitle": "AUT-01 — Manage Departments and Organisational Structure",
+      "headSha": "5d414e1e2f98d6a619f7abfba4c6196b21b4d0d7",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53162204710/job/164625152021",
+      "startedAt": "2027-01-01T15:57:14Z",
+      "completedAt": "2027-01-01T15:57:05Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 58,
+      "pullRequestTitle": "AUT-01 — Manage Departments and Organisational Structure",
+      "headSha": "5d414e1e2f98d6a619f7abfba4c6196b21b4d0d7",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53162204690/job/164625101846",
+      "startedAt": "2027-01-01T15:57:08Z",
+      "completedAt": "2027-01-01T15:59:39Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 56,
+      "pullRequestTitle": "CON-4-Paginate announcements and inbox",
+      "headSha": "cb7ab23678805549a76dd4580563bced5261c96c",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53141958513/job/164561546838",
+      "startedAt": "2027-01-01T13:00:27Z",
+      "completedAt": "2027-01-01T13:00:26Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 56,
+      "pullRequestTitle": "CON-4-Paginate announcements and inbox",
+      "headSha": "cb7ab23678805549a76dd4580563bced5261c96c",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53111560820/job/164466485955",
+      "startedAt": "2027-01-01T08:13:23Z",
+      "completedAt": "2027-01-01T08:13:16Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 56,
+      "pullRequestTitle": "CON-4-Paginate announcements and inbox",
+      "headSha": "cb7ab23678805549a76dd4580563bced5261c96c",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53111560885/job/164466454398",
+      "startedAt": "2027-01-01T08:13:17Z",
+      "completedAt": "2027-01-01T08:13:16Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 56,
+      "pullRequestTitle": "CON-4-Paginate announcements and inbox",
+      "headSha": "cb7ab23678805549a76dd4580563bced5261c96c",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53111560929/job/164466453014",
+      "startedAt": "2027-01-01T08:13:19Z",
+      "completedAt": "2027-01-01T08:15:57Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 55,
+      "pullRequestTitle": "SPH-06 — Sphere mobile and theme pass",
+      "headSha": "ff543597564ab3234a1828d08335c0f5e73cd1a5",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53141885639/job/164561379856",
+      "startedAt": "2027-01-01T13:00:00Z",
+      "completedAt": "2027-01-01T12:59:52Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 55,
+      "pullRequestTitle": "SPH-06 — Sphere mobile and theme pass",
+      "headSha": "ff543597564ab3234a1828d08335c0f5e73cd1a5",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53117279454/job/164484312049",
+      "startedAt": "2027-01-01T09:08:38Z",
+      "completedAt": "2027-01-01T09:11:08Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 54,
+      "pullRequestTitle": "RES-04 — Maintenance ticket progress",
+      "headSha": "b673c0a76a2618f3d85e979fdcd69412898b7b4c",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53141836713/job/164561209928",
+      "startedAt": "2027-01-01T12:59:29Z",
+      "completedAt": "2027-01-01T12:59:22Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 54,
+      "pullRequestTitle": "RES-04 — Maintenance ticket progress",
+      "headSha": "b673c0a76a2618f3d85e979fdcd69412898b7b4c",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52984797047/job/164052526243",
+      "startedAt": "2026-12-31T14:48:41Z",
+      "completedAt": "2026-12-31T14:48:41Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 54,
+      "pullRequestTitle": "RES-04 — Maintenance ticket progress",
+      "headSha": "b673c0a76a2618f3d85e979fdcd69412898b7b4c",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52984797077/job/164052525683",
+      "startedAt": "2026-12-31T14:48:41Z",
+      "completedAt": "2026-12-31T14:48:41Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 54,
+      "pullRequestTitle": "RES-04 — Maintenance ticket progress",
+      "headSha": "b673c0a76a2618f3d85e979fdcd69412898b7b4c",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52984796857/job/164052522962",
+      "startedAt": "2026-12-31T14:48:51Z",
+      "completedAt": "2026-12-31T14:51:23Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 53,
+      "pullRequestTitle": "PLS-02 : Capacity counts ignore cancelled rows",
+      "headSha": "72d5ac01fad60bd16964dd9663169970ab93275a",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53141464218/job/164559983513",
+      "startedAt": "2027-01-01T12:55:47Z",
+      "completedAt": "2027-01-01T12:55:41Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 53,
+      "pullRequestTitle": "PLS-02 : Capacity counts ignore cancelled rows",
+      "headSha": "72d5ac01fad60bd16964dd9663169970ab93275a",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53110480597/job/164463066406",
+      "startedAt": "2027-01-01T08:02:59Z",
+      "completedAt": "2027-01-01T08:06:03Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 50,
+      "pullRequestTitle": "SHL-11-Enforce import alias and workspace boundary conventions",
+      "headSha": "6ad84fd617502456594f993bd574332fafed8926",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53141373849/job/164559670109",
+      "startedAt": "2027-01-01T12:54:52Z",
+      "completedAt": "2027-01-01T12:54:52Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 50,
+      "pullRequestTitle": "SHL-11-Enforce import alias and workspace boundary conventions",
+      "headSha": "6ad84fd617502456594f993bd574332fafed8926",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52939642656/job/163902342936",
+      "startedAt": "2026-12-31T09:27:45Z",
+      "completedAt": "2026-12-31T09:31:24Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 52,
+      "pullRequestTitle": "FLW-07 — Flow mobile and theme pass + Shared Mobile Navigation",
+      "headSha": "8777d4a401d53abcdde44e192f6806fb82d37a8b",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53141340698/job/164559604753",
+      "startedAt": "2027-01-01T12:54:40Z",
+      "completedAt": "2027-01-01T12:54:33Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 52,
+      "pullRequestTitle": "FLW-07 — Flow mobile and theme pass + Shared Mobile Navigation",
+      "headSha": "8777d4a401d53abcdde44e192f6806fb82d37a8b",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53105837770/job/164448696699",
+      "startedAt": "2027-01-01T07:17:38Z",
+      "completedAt": "2027-01-01T07:20:05Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 47,
+      "pullRequestTitle": "RES-02 — Resident sees and tracks room-change requests  ",
+      "headSha": "fafe5c3ca0b280ecaa7bf8074a3392344adb08e2",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53141186024/job/164559077406",
+      "startedAt": "2027-01-01T12:53:05Z",
+      "completedAt": "2027-01-01T12:53:05Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 47,
+      "pullRequestTitle": "RES-02 — Resident sees and tracks room-change requests  ",
+      "headSha": "fafe5c3ca0b280ecaa7bf8074a3392344adb08e2",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53105225433/job/164446806615",
+      "startedAt": "2027-01-01T07:11:56Z",
+      "completedAt": "2027-01-01T07:14:42Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 44,
+      "pullRequestTitle": "SPH-04 — Leave Community",
+      "headSha": "2c544f199f5d95ff9b55e8e1bccd7dad7823d85b",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53140737850/job/164557692228",
+      "startedAt": "2027-01-01T12:48:56Z",
+      "completedAt": "2027-01-01T12:48:55Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 44,
+      "pullRequestTitle": "SPH-04 — Leave Community",
+      "headSha": "2c544f199f5d95ff9b55e8e1bccd7dad7823d85b",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53103297230/job/164440840084",
+      "startedAt": "2027-01-01T06:53:41Z",
+      "completedAt": "2027-01-01T06:56:12Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 57,
+      "pullRequestTitle": "Bug fix",
+      "headSha": "a71e0a2f60e980ab7cbca7d7d3c3d9e1c064464a",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53116261292/job/164481130722",
+      "startedAt": "2027-01-01T08:58:56Z",
+      "completedAt": "2027-01-01T08:58:59Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 57,
+      "pullRequestTitle": "Bug fix",
+      "headSha": "a71e0a2f60e980ab7cbca7d7d3c3d9e1c064464a",
+      "name": "Vercel Preview Comments",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/runs/164480975525",
+      "startedAt": "2027-01-01T08:58:23Z",
+      "completedAt": "2027-01-01T08:58:23Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 57,
+      "pullRequestTitle": "Bug fix",
+      "headSha": "a71e0a2f60e980ab7cbca7d7d3c3d9e1c064464a",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53116211635/job/164480969406",
+      "startedAt": "2027-01-01T08:58:25Z",
+      "completedAt": "2027-01-01T09:01:34Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 48,
+      "pullRequestTitle": "feat pulse: add calendar empty state and mobile agenda (PLS-04)",
+      "headSha": "1ad8547cb1cf36ebd565d5bfb45f372015fba277",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53114514385/job/164475626390",
+      "startedAt": "2027-01-01T08:41:15Z",
+      "completedAt": "2027-01-01T08:41:14Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 48,
+      "pullRequestTitle": "feat pulse: add calendar empty state and mobile agenda (PLS-04)",
+      "headSha": "1ad8547cb1cf36ebd565d5bfb45f372015fba277",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52946498120/job/163925275311",
+      "startedAt": "2026-12-31T10:16:51Z",
+      "completedAt": "2026-12-31T10:20:35Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
       "pullRequestNumber": 51,
       "pullRequestTitle": "AUT-06- Define a central permission catalog and effective-permission resolver",
       "headSha": "e48e91f9bd784e55630de27c23359f186e84d316",
@@ -2095,118 +2569,6 @@
       }
     },
     {
-      "pullRequestNumber": 44,
-      "pullRequestTitle": "SPH-04 — Leave Community",
-      "headSha": "2c544f199f5d95ff9b55e8e1bccd7dad7823d85b",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53103297230/job/164440840084",
-      "startedAt": "2027-01-01T06:53:41Z",
-      "completedAt": "2027-01-01T06:56:12Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 47,
-      "pullRequestTitle": "RES-02 — Resident sees and tracks room-change requests  ",
-      "headSha": "fafe5c3ca0b280ecaa7bf8074a3392344adb08e2",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53105225433/job/164446806615",
-      "startedAt": "2027-01-01T07:11:56Z",
-      "completedAt": "2027-01-01T07:14:42Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 52,
-      "pullRequestTitle": "FLW-07 — Flow mobile and theme pass + Shared Mobile Navigation",
-      "headSha": "8777d4a401d53abcdde44e192f6806fb82d37a8b",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53105837770/job/164448696699",
-      "startedAt": "2027-01-01T07:17:38Z",
-      "completedAt": "2027-01-01T07:20:05Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 55,
-      "pullRequestTitle": "SPH-06 — Sphere mobile and theme pass",
-      "headSha": "9def565db2baf898e3e0630a0587b3795ba3e261",
-      "name": "notify",
-      "status": "completed",
-      "conclusion": "skipped",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52992413926/job/164078080738",
-      "startedAt": "2026-12-31T15:39:53Z",
-      "completedAt": "2026-12-31T15:39:52Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 55,
-      "pullRequestTitle": "SPH-06 — Sphere mobile and theme pass",
-      "headSha": "9def565db2baf898e3e0630a0587b3795ba3e261",
-      "name": "notify",
-      "status": "completed",
-      "conclusion": "skipped",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52992411330/job/164078072570",
-      "startedAt": "2026-12-31T15:39:52Z",
-      "completedAt": "2026-12-31T15:39:51Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 55,
-      "pullRequestTitle": "SPH-06 — Sphere mobile and theme pass",
-      "headSha": "9def565db2baf898e3e0630a0587b3795ba3e261",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52992411354/job/164078070044",
-      "startedAt": "2026-12-31T15:39:58Z",
-      "completedAt": "2026-12-31T15:42:42Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 53,
-      "pullRequestTitle": "PLS-02 : Capacity counts ignore cancelled rows",
-      "headSha": "3ccff2c9f775122401ba39c68d22f0f22ee97885",
-      "name": "notify",
-      "status": "completed",
-      "conclusion": "skipped",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53079614537/job/164365966496",
-      "startedAt": "2027-01-01T03:03:06Z",
-      "completedAt": "2027-01-01T03:03:06Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 53,
-      "pullRequestTitle": "PLS-02 : Capacity counts ignore cancelled rows",
-      "headSha": "3ccff2c9f775122401ba39c68d22f0f22ee97885",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52968433654/job/163998193148",
-      "startedAt": "2026-12-31T12:55:34Z",
-      "completedAt": "2026-12-31T12:58:25Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
       "pullRequestNumber": 24,
       "pullRequestTitle": "SPH-03 Enforce membership-aware access in Sphere",
       "headSha": "b2bac03a1a57d4b23474d26e2d80c82399907766",
@@ -2230,20 +2592,6 @@
       "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52892020883/job/163746080886",
       "startedAt": "2026-12-31T03:12:15Z",
       "completedAt": "2026-12-31T03:15:56Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 50,
-      "pullRequestTitle": "SHL-11-Enforce import alias and workspace boundary conventions",
-      "headSha": "6ad84fd617502456594f993bd574332fafed8926",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52939642656/job/163902342936",
-      "startedAt": "2026-12-31T09:27:45Z",
-      "completedAt": "2026-12-31T09:31:24Z",
       "gates": {
         "overall": "success"
       }
@@ -2328,62 +2676,6 @@
       "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52700449226/job/163098292974",
       "startedAt": "2026-12-30T07:09:00Z",
       "completedAt": "2026-12-30T07:12:38Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 54,
-      "pullRequestTitle": "RES-04 — Maintenance ticket progress",
-      "headSha": "b673c0a76a2618f3d85e979fdcd69412898b7b4c",
-      "name": "notify",
-      "status": "completed",
-      "conclusion": "skipped",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52984797047/job/164052526243",
-      "startedAt": "2026-12-31T14:48:41Z",
-      "completedAt": "2026-12-31T14:48:41Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 54,
-      "pullRequestTitle": "RES-04 — Maintenance ticket progress",
-      "headSha": "b673c0a76a2618f3d85e979fdcd69412898b7b4c",
-      "name": "notify",
-      "status": "completed",
-      "conclusion": "skipped",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52984797077/job/164052525683",
-      "startedAt": "2026-12-31T14:48:41Z",
-      "completedAt": "2026-12-31T14:48:41Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 54,
-      "pullRequestTitle": "RES-04 — Maintenance ticket progress",
-      "headSha": "b673c0a76a2618f3d85e979fdcd69412898b7b4c",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52984796857/job/164052522962",
-      "startedAt": "2026-12-31T14:48:51Z",
-      "completedAt": "2026-12-31T14:51:23Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 48,
-      "pullRequestTitle": "feat pulse: add calendar empty state and mobile agenda (PLS-04)",
-      "headSha": "1ad8547cb1cf36ebd565d5bfb45f372015fba277",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52946498120/job/163925275311",
-      "startedAt": "2026-12-31T10:16:51Z",
-      "completedAt": "2026-12-31T10:20:35Z",
       "gates": {
         "overall": "success"
       }
