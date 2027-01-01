@@ -1,9 +1,117 @@
 {
   "schemaVersion": 1,
   "repository": "senthilkumar979/campuz360",
-  "generatedAt": "2027-01-01T00:38:11.087Z",
-  "lastSuccessfulSyncAt": "2027-01-01T00:38:11.087Z",
+  "generatedAt": "2027-01-01T07:40:43.071Z",
+  "lastSuccessfulSyncAt": "2027-01-01T07:40:43.071Z",
   "pullRequests": [
+    {
+      "number": 51,
+      "title": "AUT-06- Define a central permission catalog and effective-permission resolver",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/51",
+      "state": "merged",
+      "draft": false,
+      "author": "kiruthika-20055",
+      "baseBranch": "main",
+      "headBranch": "aut/aut-06-permission-catalog",
+      "headSha": "e48e91f9bd784e55630de27c23359f186e84d316",
+      "createdAt": "2026-12-31T07:39:33Z",
+      "updatedAt": "2027-01-01T07:31:56Z",
+      "mergedAt": "2027-01-01T07:31:56Z",
+      "storyIds": [
+        "AUT-04",
+        "AUT-05",
+        "AUT-06",
+        "AUT-08",
+        "AUT-09"
+      ],
+      "authorProfile": {
+        "login": "kiruthika-20055",
+        "name": "Kiruthika S",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200575550?v=4",
+        "profileUrl": "https://github.com/kiruthika-20055",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 44,
+      "title": "SPH-04 — Leave Community",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/44",
+      "state": "open",
+      "draft": false,
+      "author": "SanthoshKumar021",
+      "baseBranch": "main",
+      "headBranch": "sphere/sph-04-leave-community",
+      "headSha": "2c544f199f5d95ff9b55e8e1bccd7dad7823d85b",
+      "createdAt": "2026-12-30T04:25:40Z",
+      "updatedAt": "2027-01-01T07:25:57Z",
+      "mergedAt": null,
+      "storyIds": [
+        "SPH-04"
+      ],
+      "authorProfile": {
+        "login": "SanthoshKumar021",
+        "name": "SANTHOSH KUMAR M",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/201310446?v=4",
+        "profileUrl": "https://github.com/SanthoshKumar021",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 47,
+      "title": "RES-02 — Resident sees and tracks room-change requests  ",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/47",
+      "state": "open",
+      "draft": false,
+      "author": "KamaliGK123",
+      "baseBranch": "main",
+      "headBranch": "residence/res-02-room-change-requests",
+      "headSha": "fafe5c3ca0b280ecaa7bf8074a3392344adb08e2",
+      "createdAt": "2026-12-30T14:41:13Z",
+      "updatedAt": "2027-01-01T07:19:46Z",
+      "mergedAt": null,
+      "storyIds": [
+        "RES-02"
+      ],
+      "authorProfile": {
+        "login": "KamaliGK123",
+        "name": "Kamali Ganesan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200575884?v=4",
+        "profileUrl": "https://github.com/KamaliGK123",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 52,
+      "title": "FLW-07 — Flow mobile and theme pass + Shared Mobile Navigation",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/52",
+      "state": "open",
+      "draft": false,
+      "author": "VigneshThangarasu-dev",
+      "baseBranch": "main",
+      "headBranch": "flow/flw-07-mobile-theme",
+      "headSha": "8777d4a401d53abcdde44e192f6806fb82d37a8b",
+      "createdAt": "2026-12-31T08:17:18Z",
+      "updatedAt": "2027-01-01T07:17:57Z",
+      "mergedAt": null,
+      "storyIds": [
+        "FLW-07"
+      ],
+      "authorProfile": {
+        "login": "VigneshThangarasu-dev",
+        "name": "Vignesh T",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/166244710?v=4",
+        "profileUrl": "https://github.com/VigneshThangarasu-dev",
+        "prAuthorCount": 3,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
     {
       "number": 55,
       "title": "SPH-06 — Sphere mobile and theme pass",
@@ -15,7 +123,7 @@
       "headBranch": "sphere/sph-06-sphere-mobile-theme-pass",
       "headSha": "9def565db2baf898e3e0630a0587b3795ba3e261",
       "createdAt": "2026-12-31T15:39:46Z",
-      "updatedAt": "2026-12-31T15:39:57Z",
+      "updatedAt": "2027-01-01T07:11:07Z",
       "mergedAt": null,
       "storyIds": [
         "SPH-06"
@@ -25,6 +133,138 @@
         "name": "SANTHOSH KUMAR M",
         "avatarUrl": "https://avatars.githubusercontent.com/u/201310446?v=4",
         "profileUrl": "https://github.com/SanthoshKumar021",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 53,
+      "title": "PLS-02 : Capacity counts ignore cancelled rows",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/53",
+      "state": "open",
+      "draft": false,
+      "author": "madhuraja05",
+      "baseBranch": "main",
+      "headBranch": "fix/capacity-count-ignore-cancelled-rows",
+      "headSha": "3ccff2c9f775122401ba39c68d22f0f22ee97885",
+      "createdAt": "2026-12-31T12:32:39Z",
+      "updatedAt": "2027-01-01T07:06:28Z",
+      "mergedAt": null,
+      "storyIds": [
+        "PLS-02",
+        "PLS-05"
+      ],
+      "authorProfile": {
+        "login": "madhuraja05",
+        "name": "R K Madhu Mitha ",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200576246?v=4",
+        "profileUrl": "https://github.com/madhuraja05",
+        "prAuthorCount": 3,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 24,
+      "title": "SPH-03 Enforce membership-aware access in Sphere",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/24",
+      "state": "merged",
+      "draft": false,
+      "author": "ARUNKUMAR09999",
+      "baseBranch": "main",
+      "headBranch": "sph-03-membership-privacy",
+      "headSha": "b2bac03a1a57d4b23474d26e2d80c82399907766",
+      "createdAt": "2026-12-28T14:44:16Z",
+      "updatedAt": "2027-01-01T06:49:50Z",
+      "mergedAt": "2027-01-01T06:49:50Z",
+      "storyIds": [
+        "SPH-03"
+      ],
+      "authorProfile": {
+        "login": "ARUNKUMAR09999",
+        "name": "T ARUNKUMAR",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/201310882?v=4",
+        "profileUrl": "https://github.com/ARUNKUMAR09999",
+        "prAuthorCount": 3,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 50,
+      "title": "SHL-11-Enforce import alias and workspace boundary conventions",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/50",
+      "state": "open",
+      "draft": false,
+      "author": "prrasanna",
+      "baseBranch": "main",
+      "headBranch": "shell/SHL-11-import-boundary-checks",
+      "headSha": "6ad84fd617502456594f993bd574332fafed8926",
+      "createdAt": "2026-12-31T04:40:17Z",
+      "updatedAt": "2027-01-01T05:36:06Z",
+      "mergedAt": null,
+      "storyIds": [
+        "SHL-09",
+        "SHL-11"
+      ],
+      "authorProfile": {
+        "login": "prrasanna",
+        "name": "Bala Prasanna M",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200575539?v=4",
+        "profileUrl": "https://github.com/prrasanna",
+        "prAuthorCount": 5,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 49,
+      "title": "CON 05: Preferences empty state and first save",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/49",
+      "state": "merged",
+      "draft": false,
+      "author": "janani1566",
+      "baseBranch": "main",
+      "headBranch": "connect/con-05-prefs-empty-state",
+      "headSha": "b07b148fead72fe608783a05e59818c72c078885",
+      "createdAt": "2026-12-30T15:22:50Z",
+      "updatedAt": "2027-01-01T02:17:42Z",
+      "mergedAt": "2027-01-01T02:17:42Z",
+      "storyIds": [
+        "CON-05"
+      ],
+      "authorProfile": {
+        "login": "janani1566",
+        "name": "Janani M",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200576588?v=4",
+        "profileUrl": "https://github.com/janani1566",
+        "prAuthorCount": 2,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 45,
+      "title": "FLOW - 06- Hide Tasks nav without approve permission",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/45",
+      "state": "merged",
+      "draft": false,
+      "author": "YuvarajaSelvaraj158",
+      "baseBranch": "main",
+      "headBranch": "flow/flw-06-hide-tasks-nav",
+      "headSha": "3601896625a783f74b3bcbdfb0ddd30d344177bb",
+      "createdAt": "2026-12-30T07:08:45Z",
+      "updatedAt": "2027-01-01T02:16:51Z",
+      "mergedAt": "2027-01-01T02:16:51Z",
+      "storyIds": [
+        "FLW-06"
+      ],
+      "authorProfile": {
+        "login": "YuvarajaSelvaraj158",
+        "name": "Yuvaraja Selvaraj",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/201304189?v=4",
+        "profileUrl": "https://github.com/YuvarajaSelvaraj158",
         "prAuthorCount": 4,
         "commitCount": 0,
         "reviewCount": 0
@@ -57,59 +297,6 @@
       }
     },
     {
-      "number": 49,
-      "title": "CON 05: Preferences empty state and first save",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/49",
-      "state": "open",
-      "draft": false,
-      "author": "janani1566",
-      "baseBranch": "main",
-      "headBranch": "connect/con-05-prefs-empty-state",
-      "headSha": "b07b148fead72fe608783a05e59818c72c078885",
-      "createdAt": "2026-12-30T15:22:50Z",
-      "updatedAt": "2026-12-31T13:46:15Z",
-      "mergedAt": null,
-      "storyIds": [
-        "CON-05"
-      ],
-      "authorProfile": {
-        "login": "janani1566",
-        "name": "Janani M",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/200576588?v=4",
-        "profileUrl": "https://github.com/janani1566",
-        "prAuthorCount": 2,
-        "commitCount": 0,
-        "reviewCount": 0
-      }
-    },
-    {
-      "number": 53,
-      "title": "PLS-02 : Capacity counts ignore cancelled rows",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/53",
-      "state": "open",
-      "draft": false,
-      "author": "madhuraja05",
-      "baseBranch": "main",
-      "headBranch": "fix/capacity-count-ignore-cancelled-rows",
-      "headSha": "3ccff2c9f775122401ba39c68d22f0f22ee97885",
-      "createdAt": "2026-12-31T12:32:39Z",
-      "updatedAt": "2026-12-31T12:55:34Z",
-      "mergedAt": null,
-      "storyIds": [
-        "PLS-02",
-        "PLS-05"
-      ],
-      "authorProfile": {
-        "login": "madhuraja05",
-        "name": "R K Madhu Mitha ",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/200576246?v=4",
-        "profileUrl": "https://github.com/madhuraja05",
-        "prAuthorCount": 3,
-        "commitCount": 0,
-        "reviewCount": 0
-      }
-    },
-    {
       "number": 48,
       "title": "feat pulse: add calendar empty state and mobile agenda (PLS-04)",
       "url": "https://github.com/senthilkumar979/campuz360/pull/48",
@@ -131,115 +318,6 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/309624943?v=4",
         "profileUrl": "https://github.com/umarfarukmohamed",
         "prAuthorCount": 2,
-        "commitCount": 0,
-        "reviewCount": 0
-      }
-    },
-    {
-      "number": 50,
-      "title": "SHL-11-Enforce import alias and workspace boundary conventions",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/50",
-      "state": "open",
-      "draft": false,
-      "author": "prrasanna",
-      "baseBranch": "main",
-      "headBranch": "shell/SHL-11-import-boundary-checks",
-      "headSha": "6ad84fd617502456594f993bd574332fafed8926",
-      "createdAt": "2026-12-31T04:40:17Z",
-      "updatedAt": "2026-12-31T09:28:04Z",
-      "mergedAt": null,
-      "storyIds": [
-        "SHL-09",
-        "SHL-11"
-      ],
-      "authorProfile": {
-        "login": "prrasanna",
-        "name": "Bala Prasanna M",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/200575539?v=4",
-        "profileUrl": "https://github.com/prrasanna",
-        "prAuthorCount": 5,
-        "commitCount": 0,
-        "reviewCount": 0
-      }
-    },
-    {
-      "number": 52,
-      "title": "FLW-07 — Flow mobile and theme pass + Shared Mobile Navigation",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/52",
-      "state": "open",
-      "draft": false,
-      "author": "VigneshThangarasu-dev",
-      "baseBranch": "main",
-      "headBranch": "flow/flw-07-mobile-theme",
-      "headSha": "56c648c98a2bae05c0b486a50e78d789dff3f2f4",
-      "createdAt": "2026-12-31T08:17:18Z",
-      "updatedAt": "2026-12-31T09:21:59Z",
-      "mergedAt": null,
-      "storyIds": [
-        "FLW-07"
-      ],
-      "authorProfile": {
-        "login": "VigneshThangarasu-dev",
-        "name": "Vignesh T",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/166244710?v=4",
-        "profileUrl": "https://github.com/VigneshThangarasu-dev",
-        "prAuthorCount": 3,
-        "commitCount": 0,
-        "reviewCount": 0
-      }
-    },
-    {
-      "number": 51,
-      "title": "AUT-06- Define a central permission catalog and effective-permission resolver",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/51",
-      "state": "open",
-      "draft": false,
-      "author": "kiruthika-20055",
-      "baseBranch": "main",
-      "headBranch": "aut/aut-06-permission-catalog",
-      "headSha": "e48e91f9bd784e55630de27c23359f186e84d316",
-      "createdAt": "2026-12-31T07:39:33Z",
-      "updatedAt": "2026-12-31T09:05:36Z",
-      "mergedAt": null,
-      "storyIds": [
-        "AUT-04",
-        "AUT-05",
-        "AUT-06",
-        "AUT-08",
-        "AUT-09"
-      ],
-      "authorProfile": {
-        "login": "kiruthika-20055",
-        "name": "Kiruthika S",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/200575550?v=4",
-        "profileUrl": "https://github.com/kiruthika-20055",
-        "prAuthorCount": 4,
-        "commitCount": 0,
-        "reviewCount": 0
-      }
-    },
-    {
-      "number": 24,
-      "title": "SPH-03 Enforce membership-aware access in Sphere",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/24",
-      "state": "open",
-      "draft": false,
-      "author": "ARUNKUMAR09999",
-      "baseBranch": "main",
-      "headBranch": "sph-03-membership-privacy",
-      "headSha": "b2bac03a1a57d4b23474d26e2d80c82399907766",
-      "createdAt": "2026-12-28T14:44:16Z",
-      "updatedAt": "2026-12-31T04:11:56Z",
-      "mergedAt": null,
-      "storyIds": [
-        "SPH-03"
-      ],
-      "authorProfile": {
-        "login": "ARUNKUMAR09999",
-        "name": "T ARUNKUMAR",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/201310882?v=4",
-        "profileUrl": "https://github.com/ARUNKUMAR09999",
-        "prAuthorCount": 3,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -272,32 +350,6 @@
       }
     },
     {
-      "number": 45,
-      "title": "FLOW - 06- Hide Tasks nav without approve permission",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/45",
-      "state": "open",
-      "draft": false,
-      "author": "YuvarajaSelvaraj158",
-      "baseBranch": "main",
-      "headBranch": "flow/flw-06-hide-tasks-nav",
-      "headSha": "3601896625a783f74b3bcbdfb0ddd30d344177bb",
-      "createdAt": "2026-12-30T07:08:45Z",
-      "updatedAt": "2026-12-30T20:42:18Z",
-      "mergedAt": null,
-      "storyIds": [
-        "FLW-06"
-      ],
-      "authorProfile": {
-        "login": "YuvarajaSelvaraj158",
-        "name": "Yuvaraja Selvaraj",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/201304189?v=4",
-        "profileUrl": "https://github.com/YuvarajaSelvaraj158",
-        "prAuthorCount": 4,
-        "commitCount": 0,
-        "reviewCount": 0
-      }
-    },
-    {
       "number": 21,
       "title": "SHL-09-Standardise app-local import aliases",
       "url": "https://github.com/senthilkumar979/campuz360/pull/21",
@@ -323,58 +375,6 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/200575539?v=4",
         "profileUrl": "https://github.com/prrasanna",
         "prAuthorCount": 5,
-        "commitCount": 0,
-        "reviewCount": 0
-      }
-    },
-    {
-      "number": 44,
-      "title": "SPH-04 — Leave Community",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/44",
-      "state": "open",
-      "draft": false,
-      "author": "SanthoshKumar021",
-      "baseBranch": "main",
-      "headBranch": "sphere/sph-04-leave-community",
-      "headSha": "4a86f70df57ae3dff45ee5ba47417738d6d0c727",
-      "createdAt": "2026-12-30T04:25:40Z",
-      "updatedAt": "2026-12-30T18:07:35Z",
-      "mergedAt": null,
-      "storyIds": [
-        "SPH-04"
-      ],
-      "authorProfile": {
-        "login": "SanthoshKumar021",
-        "name": "SANTHOSH KUMAR M",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/201310446?v=4",
-        "profileUrl": "https://github.com/SanthoshKumar021",
-        "prAuthorCount": 4,
-        "commitCount": 0,
-        "reviewCount": 0
-      }
-    },
-    {
-      "number": 47,
-      "title": "RES-02 — Resident sees and tracks room-change requests  ",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/47",
-      "state": "open",
-      "draft": false,
-      "author": "KamaliGK123",
-      "baseBranch": "main",
-      "headBranch": "residence/res-02-room-change-requests",
-      "headSha": "f1c03e5ff05a9659394cff37c03679a90fb2da19",
-      "createdAt": "2026-12-30T14:41:13Z",
-      "updatedAt": "2026-12-30T14:41:26Z",
-      "mergedAt": null,
-      "storyIds": [
-        "RES-02"
-      ],
-      "authorProfile": {
-        "login": "KamaliGK123",
-        "name": "Kamali Ganesan",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/200575884?v=4",
-        "profileUrl": "https://github.com/KamaliGK123",
-        "prAuthorCount": 4,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -2067,6 +2067,76 @@
   ],
   "ci": [
     {
+      "pullRequestNumber": 51,
+      "pullRequestTitle": "AUT-06- Define a central permission catalog and effective-permission resolver",
+      "headSha": "e48e91f9bd784e55630de27c23359f186e84d316",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53107348986/job/164453376784",
+      "startedAt": "2027-01-01T07:32:01Z",
+      "completedAt": "2027-01-01T07:32:00Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 51,
+      "pullRequestTitle": "AUT-06- Define a central permission catalog and effective-permission resolver",
+      "headSha": "e48e91f9bd784e55630de27c23359f186e84d316",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52936508380/job/163891880779",
+      "startedAt": "2026-12-31T09:05:33Z",
+      "completedAt": "2026-12-31T09:09:14Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 44,
+      "pullRequestTitle": "SPH-04 — Leave Community",
+      "headSha": "2c544f199f5d95ff9b55e8e1bccd7dad7823d85b",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53103297230/job/164440840084",
+      "startedAt": "2027-01-01T06:53:41Z",
+      "completedAt": "2027-01-01T06:56:12Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 47,
+      "pullRequestTitle": "RES-02 — Resident sees and tracks room-change requests  ",
+      "headSha": "fafe5c3ca0b280ecaa7bf8074a3392344adb08e2",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53105225433/job/164446806615",
+      "startedAt": "2027-01-01T07:11:56Z",
+      "completedAt": "2027-01-01T07:14:42Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 52,
+      "pullRequestTitle": "FLW-07 — Flow mobile and theme pass + Shared Mobile Navigation",
+      "headSha": "8777d4a401d53abcdde44e192f6806fb82d37a8b",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53105837770/job/164448696699",
+      "startedAt": "2027-01-01T07:17:38Z",
+      "completedAt": "2027-01-01T07:20:05Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
       "pullRequestNumber": 55,
       "pullRequestTitle": "SPH-06 — Sphere mobile and theme pass",
       "headSha": "9def565db2baf898e3e0630a0587b3795ba3e261",
@@ -2104,6 +2174,160 @@
       "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52992411354/job/164078070044",
       "startedAt": "2026-12-31T15:39:58Z",
       "completedAt": "2026-12-31T15:42:42Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 53,
+      "pullRequestTitle": "PLS-02 : Capacity counts ignore cancelled rows",
+      "headSha": "3ccff2c9f775122401ba39c68d22f0f22ee97885",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53079614537/job/164365966496",
+      "startedAt": "2027-01-01T03:03:06Z",
+      "completedAt": "2027-01-01T03:03:06Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 53,
+      "pullRequestTitle": "PLS-02 : Capacity counts ignore cancelled rows",
+      "headSha": "3ccff2c9f775122401ba39c68d22f0f22ee97885",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52968433654/job/163998193148",
+      "startedAt": "2026-12-31T12:55:34Z",
+      "completedAt": "2026-12-31T12:58:25Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 24,
+      "pullRequestTitle": "SPH-03 Enforce membership-aware access in Sphere",
+      "headSha": "b2bac03a1a57d4b23474d26e2d80c82399907766",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53102931563/job/164439736126",
+      "startedAt": "2027-01-01T06:49:53Z",
+      "completedAt": "2027-01-01T06:49:53Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 24,
+      "pullRequestTitle": "SPH-03 Enforce membership-aware access in Sphere",
+      "headSha": "b2bac03a1a57d4b23474d26e2d80c82399907766",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52892020883/job/163746080886",
+      "startedAt": "2026-12-31T03:12:15Z",
+      "completedAt": "2026-12-31T03:15:56Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 50,
+      "pullRequestTitle": "SHL-11-Enforce import alias and workspace boundary conventions",
+      "headSha": "6ad84fd617502456594f993bd574332fafed8926",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52939642656/job/163902342936",
+      "startedAt": "2026-12-31T09:27:45Z",
+      "completedAt": "2026-12-31T09:31:24Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 49,
+      "pullRequestTitle": "CON 05: Preferences empty state and first save",
+      "headSha": "b07b148fead72fe608783a05e59818c72c078885",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53074772233/job/164350399428",
+      "startedAt": "2027-01-01T02:17:46Z",
+      "completedAt": "2027-01-01T02:17:45Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 49,
+      "pullRequestTitle": "CON 05: Preferences empty state and first save",
+      "headSha": "b07b148fead72fe608783a05e59818c72c078885",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52975705792/job/164022368182",
+      "startedAt": "2026-12-31T13:46:27Z",
+      "completedAt": "2026-12-31T13:46:18Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 49,
+      "pullRequestTitle": "CON 05: Preferences empty state and first save",
+      "headSha": "b07b148fead72fe608783a05e59818c72c078885",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52892355171/job/163747186654",
+      "startedAt": "2026-12-31T03:14:54Z",
+      "completedAt": "2026-12-31T03:18:26Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 45,
+      "pullRequestTitle": "FLOW - 06- Hide Tasks nav without approve permission",
+      "headSha": "3601896625a783f74b3bcbdfb0ddd30d344177bb",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53074674607/job/164350147671",
+      "startedAt": "2027-01-01T02:17:04Z",
+      "completedAt": "2027-01-01T02:16:54Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 45,
+      "pullRequestTitle": "FLOW - 06- Hide Tasks nav without approve permission",
+      "headSha": "3601896625a783f74b3bcbdfb0ddd30d344177bb",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52700449085/job/163098294655",
+      "startedAt": "2026-12-30T07:08:52Z",
+      "completedAt": "2026-12-30T07:08:52Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 45,
+      "pullRequestTitle": "FLOW - 06- Hide Tasks nav without approve permission",
+      "headSha": "3601896625a783f74b3bcbdfb0ddd30d344177bb",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52700449226/job/163098292974",
+      "startedAt": "2026-12-30T07:09:00Z",
+      "completedAt": "2026-12-30T07:12:38Z",
       "gates": {
         "overall": "success"
       }
@@ -2151,48 +2375,6 @@
       }
     },
     {
-      "pullRequestNumber": 49,
-      "pullRequestTitle": "CON 05: Preferences empty state and first save",
-      "headSha": "b07b148fead72fe608783a05e59818c72c078885",
-      "name": "notify",
-      "status": "completed",
-      "conclusion": "skipped",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52975705792/job/164022368182",
-      "startedAt": "2026-12-31T13:46:27Z",
-      "completedAt": "2026-12-31T13:46:18Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 49,
-      "pullRequestTitle": "CON 05: Preferences empty state and first save",
-      "headSha": "b07b148fead72fe608783a05e59818c72c078885",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52892355171/job/163747186654",
-      "startedAt": "2026-12-31T03:14:54Z",
-      "completedAt": "2026-12-31T03:18:26Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 53,
-      "pullRequestTitle": "PLS-02 : Capacity counts ignore cancelled rows",
-      "headSha": "3ccff2c9f775122401ba39c68d22f0f22ee97885",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52968433654/job/163998193148",
-      "startedAt": "2026-12-31T12:55:34Z",
-      "completedAt": "2026-12-31T12:58:25Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
       "pullRequestNumber": 48,
       "pullRequestTitle": "feat pulse: add calendar empty state and mobile agenda (PLS-04)",
       "headSha": "1ad8547cb1cf36ebd565d5bfb45f372015fba277",
@@ -2202,76 +2384,6 @@
       "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52946498120/job/163925275311",
       "startedAt": "2026-12-31T10:16:51Z",
       "completedAt": "2026-12-31T10:20:35Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 50,
-      "pullRequestTitle": "SHL-11-Enforce import alias and workspace boundary conventions",
-      "headSha": "6ad84fd617502456594f993bd574332fafed8926",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52939642656/job/163902342936",
-      "startedAt": "2026-12-31T09:27:45Z",
-      "completedAt": "2026-12-31T09:31:24Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 52,
-      "pullRequestTitle": "FLW-07 — Flow mobile and theme pass + Shared Mobile Navigation",
-      "headSha": "56c648c98a2bae05c0b486a50e78d789dff3f2f4",
-      "name": "notify",
-      "status": "completed",
-      "conclusion": "skipped",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52929989103/job/163870235835",
-      "startedAt": "2026-12-31T08:17:32Z",
-      "completedAt": "2026-12-31T08:17:22Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 52,
-      "pullRequestTitle": "FLW-07 — Flow mobile and theme pass + Shared Mobile Navigation",
-      "headSha": "56c648c98a2bae05c0b486a50e78d789dff3f2f4",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52929989143/job/163870164395",
-      "startedAt": "2026-12-31T08:17:45Z",
-      "completedAt": "2026-12-31T08:20:18Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 51,
-      "pullRequestTitle": "AUT-06- Define a central permission catalog and effective-permission resolver",
-      "headSha": "e48e91f9bd784e55630de27c23359f186e84d316",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52936508380/job/163891880779",
-      "startedAt": "2026-12-31T09:05:33Z",
-      "completedAt": "2026-12-31T09:09:14Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 24,
-      "pullRequestTitle": "SPH-03 Enforce membership-aware access in Sphere",
-      "headSha": "b2bac03a1a57d4b23474d26e2d80c82399907766",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52892020883/job/163746080886",
-      "startedAt": "2026-12-31T03:12:15Z",
-      "completedAt": "2026-12-31T03:15:56Z",
       "gates": {
         "overall": "success"
       }
@@ -2319,34 +2431,6 @@
       }
     },
     {
-      "pullRequestNumber": 45,
-      "pullRequestTitle": "FLOW - 06- Hide Tasks nav without approve permission",
-      "headSha": "3601896625a783f74b3bcbdfb0ddd30d344177bb",
-      "name": "notify",
-      "status": "completed",
-      "conclusion": "skipped",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52700449085/job/163098294655",
-      "startedAt": "2026-12-30T07:08:52Z",
-      "completedAt": "2026-12-30T07:08:52Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 45,
-      "pullRequestTitle": "FLOW - 06- Hide Tasks nav without approve permission",
-      "headSha": "3601896625a783f74b3bcbdfb0ddd30d344177bb",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52700449226/job/163098292974",
-      "startedAt": "2026-12-30T07:09:00Z",
-      "completedAt": "2026-12-30T07:12:38Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
       "pullRequestNumber": 21,
       "pullRequestTitle": "SHL-09-Standardise app-local import aliases",
       "headSha": "ea6867ee394504db2ba197fa2e86e6fbd28da638",
@@ -2370,76 +2454,6 @@
       "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52691146718/job/163067969094",
       "startedAt": "2026-12-30T06:00:56Z",
       "completedAt": "2026-12-30T06:04:37Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 44,
-      "pullRequestTitle": "SPH-04 — Leave Community",
-      "headSha": "4a86f70df57ae3dff45ee5ba47417738d6d0c727",
-      "name": "notify",
-      "status": "completed",
-      "conclusion": "skipped",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52678815095/job/163027636260",
-      "startedAt": "2026-12-30T04:25:47Z",
-      "completedAt": "2026-12-30T04:25:46Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 44,
-      "pullRequestTitle": "SPH-04 — Leave Community",
-      "headSha": "4a86f70df57ae3dff45ee5ba47417738d6d0c727",
-      "name": "notify",
-      "status": "completed",
-      "conclusion": "skipped",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52678813216/job/163027630530",
-      "startedAt": "2026-12-30T04:25:46Z",
-      "completedAt": "2026-12-30T04:25:45Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 44,
-      "pullRequestTitle": "SPH-04 — Leave Community",
-      "headSha": "4a86f70df57ae3dff45ee5ba47417738d6d0c727",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52678813202/job/163027628080",
-      "startedAt": "2026-12-30T04:25:52Z",
-      "completedAt": "2026-12-30T04:28:46Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 47,
-      "pullRequestTitle": "RES-02 — Resident sees and tracks room-change requests  ",
-      "headSha": "f1c03e5ff05a9659394cff37c03679a90fb2da19",
-      "name": "notify",
-      "status": "completed",
-      "conclusion": "skipped",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52772406188/job/163340268574",
-      "startedAt": "2026-12-30T14:41:20Z",
-      "completedAt": "2026-12-30T14:41:19Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 47,
-      "pullRequestTitle": "RES-02 — Resident sees and tracks room-change requests  ",
-      "headSha": "f1c03e5ff05a9659394cff37c03679a90fb2da19",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/52772406173/job/163340266032",
-      "startedAt": "2026-12-30T14:41:27Z",
-      "completedAt": "2026-12-30T14:45:04Z",
       "gates": {
         "overall": "success"
       }
