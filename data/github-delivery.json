@@ -1,9 +1,40 @@
 {
   "schemaVersion": 1,
   "repository": "senthilkumar979/campuz360",
-  "generatedAt": "2027-01-01T16:06:46.662Z",
-  "lastSuccessfulSyncAt": "2027-01-01T16:06:46.662Z",
+  "generatedAt": "2027-01-01T22:16:32.625Z",
+  "lastSuccessfulSyncAt": "2027-01-01T22:16:32.625Z",
   "pullRequests": [
+    {
+      "number": 60,
+      "title": "PLS-06: Improve Pulse mobile responsiveness and theme compatibility",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/60",
+      "state": "merged",
+      "draft": false,
+      "author": "PRAKRITI12918",
+      "baseBranch": "main",
+      "headBranch": "pulse/pls-06-mobile-theme-pass",
+      "headSha": "8256a8d01f5481e7efa44a01bcb400fe1ff09656",
+      "createdAt": "2027-01-01T18:18:07Z",
+      "updatedAt": "2027-01-01T21:51:04Z",
+      "mergedAt": "2027-01-01T21:51:04Z",
+      "storyIds": [
+        "PLS-02",
+        "PLS-04",
+        "PLS-05",
+        "PLS-06",
+        "SHL-09",
+        "SHL-11"
+      ],
+      "authorProfile": {
+        "login": "PRAKRITI12918",
+        "name": "Prakriti Dhanasekar",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/205805076?v=4",
+        "profileUrl": "https://github.com/PRAKRITI12918",
+        "prAuthorCount": 6,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
     {
       "number": 58,
       "title": "AUT-01 — Manage Departments and Organisational Structure",
@@ -15,7 +46,7 @@
       "headBranch": "nexus/aut-01-departments-org-builder",
       "headSha": "5d414e1e2f98d6a619f7abfba4c6196b21b4d0d7",
       "createdAt": "2027-01-01T15:57:00Z",
-      "updatedAt": "2027-01-01T15:57:14Z",
+      "updatedAt": "2027-01-01T17:29:05Z",
       "mergedAt": null,
       "storyIds": [
         "AUT-01",
@@ -26,6 +57,32 @@
         "name": "Dharani Kesavan",
         "avatarUrl": "https://avatars.githubusercontent.com/u/199271487?v=4",
         "profileUrl": "https://github.com/Dhara-06",
+        "prAuthorCount": 5,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 59,
+      "title": "RES-06 — Residence Mobile and Theme Pass ",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/59",
+      "state": "open",
+      "draft": false,
+      "author": "KamaliGK123",
+      "baseBranch": "main",
+      "headBranch": "residence/res-06-mobile-theme-pass",
+      "headSha": "86cbda85f1ed689174c31ae93240bd9c1aa0834b",
+      "createdAt": "2027-01-01T16:28:16Z",
+      "updatedAt": "2027-01-01T16:31:44Z",
+      "mergedAt": null,
+      "storyIds": [
+        "RES-06"
+      ],
+      "authorProfile": {
+        "login": "KamaliGK123",
+        "name": "Kamali Ganesan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200575884?v=4",
+        "profileUrl": "https://github.com/KamaliGK123",
         "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
@@ -211,7 +268,7 @@
         "name": "Kamali Ganesan",
         "avatarUrl": "https://avatars.githubusercontent.com/u/200575884?v=4",
         "profileUrl": "https://github.com/KamaliGK123",
-        "prAuthorCount": 4,
+        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -422,7 +479,7 @@
         "name": "Prakriti Dhanasekar",
         "avatarUrl": "https://avatars.githubusercontent.com/u/205805076?v=4",
         "profileUrl": "https://github.com/PRAKRITI12918",
-        "prAuthorCount": 5,
+        "prAuthorCount": 6,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -607,7 +664,7 @@
         "name": "Prakriti Dhanasekar",
         "avatarUrl": "https://avatars.githubusercontent.com/u/205805076?v=4",
         "profileUrl": "https://github.com/PRAKRITI12918",
-        "prAuthorCount": 5,
+        "prAuthorCount": 6,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -685,7 +742,7 @@
         "name": "Kamali Ganesan",
         "avatarUrl": "https://avatars.githubusercontent.com/u/200575884?v=4",
         "profileUrl": "https://github.com/KamaliGK123",
-        "prAuthorCount": 4,
+        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -763,7 +820,7 @@
         "name": "Prakriti Dhanasekar",
         "avatarUrl": "https://avatars.githubusercontent.com/u/205805076?v=4",
         "profileUrl": "https://github.com/PRAKRITI12918",
-        "prAuthorCount": 5,
+        "prAuthorCount": 6,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -868,7 +925,7 @@
         "name": "Prakriti Dhanasekar",
         "avatarUrl": "https://avatars.githubusercontent.com/u/205805076?v=4",
         "profileUrl": "https://github.com/PRAKRITI12918",
-        "prAuthorCount": 5,
+        "prAuthorCount": 6,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -972,7 +1029,7 @@
         "name": "Kamali Ganesan",
         "avatarUrl": "https://avatars.githubusercontent.com/u/200575884?v=4",
         "profileUrl": "https://github.com/KamaliGK123",
-        "prAuthorCount": 4,
+        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1179,7 +1236,7 @@
         "name": "Prakriti Dhanasekar",
         "avatarUrl": "https://avatars.githubusercontent.com/u/205805076?v=4",
         "profileUrl": "https://github.com/PRAKRITI12918",
-        "prAuthorCount": 5,
+        "prAuthorCount": 6,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1311,7 +1368,7 @@
         "name": "Kamali Ganesan",
         "avatarUrl": "https://avatars.githubusercontent.com/u/200575884?v=4",
         "profileUrl": "https://github.com/KamaliGK123",
-        "prAuthorCount": 4,
+        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1592,7 +1649,7 @@
       "name": "Kamali Ganesan",
       "avatarUrl": "https://avatars.githubusercontent.com/u/200575884?v=4",
       "profileUrl": "https://github.com/KamaliGK123",
-      "prAuthorCount": 4,
+      "prAuthorCount": 5,
       "commitCount": 0,
       "reviewCount": 0
     },
@@ -1619,7 +1676,7 @@
       "name": "Prakriti Dhanasekar",
       "avatarUrl": "https://avatars.githubusercontent.com/u/205805076?v=4",
       "profileUrl": "https://github.com/PRAKRITI12918",
-      "prAuthorCount": 5,
+      "prAuthorCount": 6,
       "commitCount": 0,
       "reviewCount": 0
     },
@@ -1689,9 +1746,48 @@
   ],
   "storyLinks": [
     {
-      "storyId": "AUT-01",
+      "storyId": "PLS-02",
       "pullRequestNumbers": [
-        58
+        60,
+        53
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "PLS-04",
+      "pullRequestNumbers": [
+        60,
+        48
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "PLS-05",
+      "pullRequestNumbers": [
+        60,
+        53,
+        46,
+        32
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "PLS-06",
+      "pullRequestNumbers": [
+        60
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "SHL-09",
+      "pullRequestNumbers": [
+        60,
+        50,
+        21
       ],
       "source": "pr_body",
       "verified": false
@@ -1699,8 +1795,25 @@
     {
       "storyId": "SHL-11",
       "pullRequestNumbers": [
+        60,
         58,
         50
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "RES-06",
+      "pullRequestNumbers": [
+        59
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "AUT-01",
+      "pullRequestNumbers": [
+        58
       ],
       "source": "pr_body",
       "verified": false
@@ -1734,24 +1847,6 @@
       "storyId": "RES-04",
       "pullRequestNumbers": [
         54
-      ],
-      "source": "pr_body",
-      "verified": false
-    },
-    {
-      "storyId": "PLS-02",
-      "pullRequestNumbers": [
-        53
-      ],
-      "source": "pr_body",
-      "verified": false
-    },
-    {
-      "storyId": "PLS-05",
-      "pullRequestNumbers": [
-        53,
-        46,
-        32
       ],
       "source": "pr_body",
       "verified": false
@@ -1805,26 +1900,9 @@
       "verified": false
     },
     {
-      "storyId": "SHL-09",
-      "pullRequestNumbers": [
-        50,
-        21
-      ],
-      "source": "pr_body",
-      "verified": false
-    },
-    {
       "storyId": "CON-05",
       "pullRequestNumbers": [
         49
-      ],
-      "source": "pr_body",
-      "verified": false
-    },
-    {
-      "storyId": "PLS-04",
-      "pullRequestNumbers": [
-        48
       ],
       "source": "pr_body",
       "verified": false
@@ -2163,6 +2241,48 @@
   ],
   "ci": [
     {
+      "pullRequestNumber": 60,
+      "pullRequestTitle": "PLS-06: Improve Pulse mobile responsiveness and theme compatibility",
+      "headSha": "8256a8d01f5481e7efa44a01bcb400fe1ff09656",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53205022319/job/164760594872",
+      "startedAt": "2027-01-01T21:51:07Z",
+      "completedAt": "2027-01-01T21:51:07Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 60,
+      "pullRequestTitle": "PLS-06: Improve Pulse mobile responsiveness and theme compatibility",
+      "headSha": "8256a8d01f5481e7efa44a01bcb400fe1ff09656",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53179379835/job/164679342087",
+      "startedAt": "2027-01-01T18:18:11Z",
+      "completedAt": "2027-01-01T18:18:11Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 60,
+      "pullRequestTitle": "PLS-06: Improve Pulse mobile responsiveness and theme compatibility",
+      "headSha": "8256a8d01f5481e7efa44a01bcb400fe1ff09656",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53179379842/job/164679339540",
+      "startedAt": "2027-01-01T18:18:14Z",
+      "completedAt": "2027-01-01T18:21:08Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
       "pullRequestNumber": 58,
       "pullRequestTitle": "AUT-01 — Manage Departments and Organisational Structure",
       "headSha": "5d414e1e2f98d6a619f7abfba4c6196b21b4d0d7",
@@ -2186,6 +2306,34 @@
       "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53162204690/job/164625101846",
       "startedAt": "2027-01-01T15:57:08Z",
       "completedAt": "2027-01-01T15:59:39Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 59,
+      "pullRequestTitle": "RES-06 — Residence Mobile and Theme Pass ",
+      "headSha": "86cbda85f1ed689174c31ae93240bd9c1aa0834b",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53166001311/job/164637080892",
+      "startedAt": "2027-01-01T16:28:21Z",
+      "completedAt": "2027-01-01T16:28:21Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 59,
+      "pullRequestTitle": "RES-06 — Residence Mobile and Theme Pass ",
+      "headSha": "86cbda85f1ed689174c31ae93240bd9c1aa0834b",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53166001270/job/164637079543",
+      "startedAt": "2027-01-01T16:28:38Z",
+      "completedAt": "2027-01-01T16:31:11Z",
       "gates": {
         "overall": "success"
       }
