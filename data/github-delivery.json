@@ -1,22 +1,125 @@
 {
   "schemaVersion": 1,
   "repository": "senthilkumar979/campuz360",
-  "generatedAt": "2027-01-02T02:49:53.708Z",
-  "lastSuccessfulSyncAt": "2027-01-02T02:49:53.708Z",
+  "generatedAt": "2027-01-02T09:58:25.919Z",
+  "lastSuccessfulSyncAt": "2027-01-02T09:58:25.919Z",
   "pullRequests": [
+    {
+      "number": 66,
+      "title": "Responsive Mobile Hamburger Navigation and Dark Theme added",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/66",
+      "state": "open",
+      "draft": false,
+      "author": "VigneshThangarasu-dev",
+      "baseBranch": "main",
+      "headBranch": "global/hamburger-dark-theme",
+      "headSha": "2481eaac2f05643f50306d104b16deb44e1295a6",
+      "createdAt": "2027-01-02T09:50:28Z",
+      "updatedAt": "2027-01-02T09:50:38Z",
+      "mergedAt": null,
+      "storyIds": [],
+      "authorProfile": {
+        "login": "VigneshThangarasu-dev",
+        "name": "Vignesh T",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/166244710?v=4",
+        "profileUrl": "https://github.com/VigneshThangarasu-dev",
+        "prAuthorCount": 5,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 65,
+      "title": "SPH-07 — Require Moderator Approval for Community Leave Requests",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/65",
+      "state": "open",
+      "draft": false,
+      "author": "VigneshThangarasu-dev",
+      "baseBranch": "main",
+      "headBranch": "sphere/sph-07-moderated-community-leave",
+      "headSha": "c6f06518b3401e949d8ce540ab1df6e6b49b2a03",
+      "createdAt": "2027-01-02T08:53:56Z",
+      "updatedAt": "2027-01-02T09:47:57Z",
+      "mergedAt": null,
+      "storyIds": [
+        "SPH-07"
+      ],
+      "authorProfile": {
+        "login": "VigneshThangarasu-dev",
+        "name": "Vignesh T",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/166244710?v=4",
+        "profileUrl": "https://github.com/VigneshThangarasu-dev",
+        "prAuthorCount": 5,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 63,
+      "title": "AUT-02 - Manage classes within student-facing departments",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/63",
+      "state": "merged",
+      "draft": false,
+      "author": "Dhara-06",
+      "baseBranch": "main",
+      "headBranch": "nexus/aut-02-Manage-classes-within-student-facing-departments",
+      "headSha": "3b8a106524db2144b796aa7b0810c484aac50825",
+      "createdAt": "2027-01-02T08:11:10Z",
+      "updatedAt": "2027-01-02T08:55:32Z",
+      "mergedAt": "2027-01-02T08:55:31Z",
+      "storyIds": [
+        "AUT-02",
+        "SHL-11"
+      ],
+      "authorProfile": {
+        "login": "Dhara-06",
+        "name": "Dharani Kesavan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/199271487?v=4",
+        "profileUrl": "https://github.com/Dhara-06",
+        "prAuthorCount": 6,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 64,
+      "title": "( AUT-05 )Manage Campuz Admin privileges separately from academic roles",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/64",
+      "state": "open",
+      "draft": false,
+      "author": "anu05anusuya-jpg",
+      "baseBranch": "main",
+      "headBranch": "Authorisation/aut-05-admin-privileges",
+      "headSha": "b6436d235361117592d99016ba529a63b66175e5",
+      "createdAt": "2027-01-02T08:42:23Z",
+      "updatedAt": "2027-01-02T08:42:34Z",
+      "mergedAt": null,
+      "storyIds": [
+        "AUT-05"
+      ],
+      "authorProfile": {
+        "login": "anu05anusuya-jpg",
+        "name": "Anusuya I",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/264139043?v=4",
+        "profileUrl": "https://github.com/anu05anusuya-jpg",
+        "prAuthorCount": 3,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
     {
       "number": 61,
       "title": "SPH-05 — Moderator reports inbox",
       "url": "https://github.com/senthilkumar979/campuz360/pull/61",
-      "state": "open",
+      "state": "merged",
       "draft": false,
       "author": "SanthoshKumar021",
       "baseBranch": "main",
       "headBranch": "sphere/sph-05-moderator-reports-inbox",
       "headSha": "0caf71d10cd43ab23c43bece8d7e25fe2e94c626",
       "createdAt": "2027-01-02T02:06:28Z",
-      "updatedAt": "2027-01-02T02:06:39Z",
-      "mergedAt": null,
+      "updatedAt": "2027-01-02T06:43:14Z",
+      "mergedAt": "2027-01-02T06:43:14Z",
       "storyIds": [
         "SPH-05"
       ],
@@ -26,6 +129,83 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/201310446?v=4",
         "profileUrl": "https://github.com/SanthoshKumar021",
         "prAuthorCount": 5,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 62,
+      "title": "Sph 02 comment authors show display names",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/62",
+      "state": "open",
+      "draft": false,
+      "author": "ARUNKUMAR09999",
+      "baseBranch": "main",
+      "headBranch": "sph-02-comment-authors-show-display-names",
+      "headSha": "8b5cbd97dc2471a5b7145cf63c2a3a06e1ffb2f8",
+      "createdAt": "2027-01-02T06:38:32Z",
+      "updatedAt": "2027-01-02T06:39:53Z",
+      "mergedAt": null,
+      "storyIds": [],
+      "authorProfile": {
+        "login": "ARUNKUMAR09999",
+        "name": "T ARUNKUMAR",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/201310882?v=4",
+        "profileUrl": "https://github.com/ARUNKUMAR09999",
+        "prAuthorCount": 4,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 59,
+      "title": "RES-06 — Residence Mobile and Theme Pass ",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/59",
+      "state": "merged",
+      "draft": false,
+      "author": "KamaliGK123",
+      "baseBranch": "main",
+      "headBranch": "residence/res-06-mobile-theme-pass",
+      "headSha": "86cbda85f1ed689174c31ae93240bd9c1aa0834b",
+      "createdAt": "2027-01-01T16:28:16Z",
+      "updatedAt": "2027-01-02T06:38:31Z",
+      "mergedAt": "2027-01-02T06:38:30Z",
+      "storyIds": [
+        "RES-06"
+      ],
+      "authorProfile": {
+        "login": "KamaliGK123",
+        "name": "Kamali Ganesan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200575884?v=4",
+        "profileUrl": "https://github.com/KamaliGK123",
+        "prAuthorCount": 5,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
+    {
+      "number": 58,
+      "title": "AUT-01 — Manage Departments and Organisational Structure",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/58",
+      "state": "merged",
+      "draft": false,
+      "author": "Dhara-06",
+      "baseBranch": "main",
+      "headBranch": "nexus/aut-01-departments-org-builder",
+      "headSha": "1b8fee3bd4c030caeab364439c1e12aaf2b299ff",
+      "createdAt": "2027-01-01T15:57:00Z",
+      "updatedAt": "2027-01-02T05:26:55Z",
+      "mergedAt": "2027-01-02T05:26:55Z",
+      "storyIds": [
+        "AUT-01",
+        "SHL-11"
+      ],
+      "authorProfile": {
+        "login": "Dhara-06",
+        "name": "Dharani Kesavan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/199271487?v=4",
+        "profileUrl": "https://github.com/Dhara-06",
+        "prAuthorCount": 6,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -57,59 +237,6 @@
         "avatarUrl": "https://avatars.githubusercontent.com/u/205805076?v=4",
         "profileUrl": "https://github.com/PRAKRITI12918",
         "prAuthorCount": 6,
-        "commitCount": 0,
-        "reviewCount": 0
-      }
-    },
-    {
-      "number": 58,
-      "title": "AUT-01 — Manage Departments and Organisational Structure",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/58",
-      "state": "open",
-      "draft": false,
-      "author": "Dhara-06",
-      "baseBranch": "main",
-      "headBranch": "nexus/aut-01-departments-org-builder",
-      "headSha": "5d414e1e2f98d6a619f7abfba4c6196b21b4d0d7",
-      "createdAt": "2027-01-01T15:57:00Z",
-      "updatedAt": "2027-01-01T17:29:05Z",
-      "mergedAt": null,
-      "storyIds": [
-        "AUT-01",
-        "SHL-11"
-      ],
-      "authorProfile": {
-        "login": "Dhara-06",
-        "name": "Dharani Kesavan",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/199271487?v=4",
-        "profileUrl": "https://github.com/Dhara-06",
-        "prAuthorCount": 5,
-        "commitCount": 0,
-        "reviewCount": 0
-      }
-    },
-    {
-      "number": 59,
-      "title": "RES-06 — Residence Mobile and Theme Pass ",
-      "url": "https://github.com/senthilkumar979/campuz360/pull/59",
-      "state": "open",
-      "draft": false,
-      "author": "KamaliGK123",
-      "baseBranch": "main",
-      "headBranch": "residence/res-06-mobile-theme-pass",
-      "headSha": "86cbda85f1ed689174c31ae93240bd9c1aa0834b",
-      "createdAt": "2027-01-01T16:28:16Z",
-      "updatedAt": "2027-01-01T16:31:44Z",
-      "mergedAt": null,
-      "storyIds": [
-        "RES-06"
-      ],
-      "authorProfile": {
-        "login": "KamaliGK123",
-        "name": "Kamali Ganesan",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/200575884?v=4",
-        "profileUrl": "https://github.com/KamaliGK123",
-        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -268,7 +395,7 @@
         "name": "Vignesh T",
         "avatarUrl": "https://avatars.githubusercontent.com/u/166244710?v=4",
         "profileUrl": "https://github.com/VigneshThangarasu-dev",
-        "prAuthorCount": 3,
+        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -426,7 +553,7 @@
         "name": "T ARUNKUMAR",
         "avatarUrl": "https://avatars.githubusercontent.com/u/201310882?v=4",
         "profileUrl": "https://github.com/ARUNKUMAR09999",
-        "prAuthorCount": 3,
+        "prAuthorCount": 4,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -742,7 +869,7 @@
         "name": "Dharani Kesavan",
         "avatarUrl": "https://avatars.githubusercontent.com/u/199271487?v=4",
         "profileUrl": "https://github.com/Dhara-06",
-        "prAuthorCount": 5,
+        "prAuthorCount": 6,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -872,7 +999,7 @@
         "name": "Anusuya I",
         "avatarUrl": "https://avatars.githubusercontent.com/u/264139043?v=4",
         "profileUrl": "https://github.com/anu05anusuya-jpg",
-        "prAuthorCount": 2,
+        "prAuthorCount": 3,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -924,7 +1051,7 @@
         "name": "Dharani Kesavan",
         "avatarUrl": "https://avatars.githubusercontent.com/u/199271487?v=4",
         "profileUrl": "https://github.com/Dhara-06",
-        "prAuthorCount": 5,
+        "prAuthorCount": 6,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1029,7 +1156,7 @@
         "name": "Anusuya I",
         "avatarUrl": "https://avatars.githubusercontent.com/u/264139043?v=4",
         "profileUrl": "https://github.com/anu05anusuya-jpg",
-        "prAuthorCount": 2,
+        "prAuthorCount": 3,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1105,7 +1232,7 @@
         "name": "T ARUNKUMAR",
         "avatarUrl": "https://avatars.githubusercontent.com/u/201310882?v=4",
         "profileUrl": "https://github.com/ARUNKUMAR09999",
-        "prAuthorCount": 3,
+        "prAuthorCount": 4,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1183,7 +1310,7 @@
         "name": "Vignesh T",
         "avatarUrl": "https://avatars.githubusercontent.com/u/166244710?v=4",
         "profileUrl": "https://github.com/VigneshThangarasu-dev",
-        "prAuthorCount": 3,
+        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1368,7 +1495,7 @@
         "name": "Dharani Kesavan",
         "avatarUrl": "https://avatars.githubusercontent.com/u/199271487?v=4",
         "profileUrl": "https://github.com/Dhara-06",
-        "prAuthorCount": 5,
+        "prAuthorCount": 6,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1420,7 +1547,7 @@
         "name": "T ARUNKUMAR",
         "avatarUrl": "https://avatars.githubusercontent.com/u/201310882?v=4",
         "profileUrl": "https://github.com/ARUNKUMAR09999",
-        "prAuthorCount": 3,
+        "prAuthorCount": 4,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1550,7 +1677,7 @@
         "name": "Vignesh T",
         "avatarUrl": "https://avatars.githubusercontent.com/u/166244710?v=4",
         "profileUrl": "https://github.com/VigneshThangarasu-dev",
-        "prAuthorCount": 3,
+        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1576,7 +1703,7 @@
         "name": "Dharani Kesavan",
         "avatarUrl": "https://avatars.githubusercontent.com/u/199271487?v=4",
         "profileUrl": "https://github.com/Dhara-06",
-        "prAuthorCount": 5,
+        "prAuthorCount": 6,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1612,7 +1739,7 @@
       "name": "Anusuya I",
       "avatarUrl": "https://avatars.githubusercontent.com/u/264139043?v=4",
       "profileUrl": "https://github.com/anu05anusuya-jpg",
-      "prAuthorCount": 2,
+      "prAuthorCount": 3,
       "commitCount": 0,
       "reviewCount": 0
     },
@@ -1621,7 +1748,7 @@
       "name": "T ARUNKUMAR",
       "avatarUrl": "https://avatars.githubusercontent.com/u/201310882?v=4",
       "profileUrl": "https://github.com/ARUNKUMAR09999",
-      "prAuthorCount": 3,
+      "prAuthorCount": 4,
       "commitCount": 0,
       "reviewCount": 0
     },
@@ -1657,7 +1784,7 @@
       "name": "Dharani Kesavan",
       "avatarUrl": "https://avatars.githubusercontent.com/u/199271487?v=4",
       "profileUrl": "https://github.com/Dhara-06",
-      "prAuthorCount": 5,
+      "prAuthorCount": 6,
       "commitCount": 0,
       "reviewCount": 0
     },
@@ -1756,7 +1883,7 @@
       "name": "Vignesh T",
       "avatarUrl": "https://avatars.githubusercontent.com/u/166244710?v=4",
       "profileUrl": "https://github.com/VigneshThangarasu-dev",
-      "prAuthorCount": 3,
+      "prAuthorCount": 5,
       "commitCount": 0,
       "reviewCount": 0
     },
@@ -1771,6 +1898,42 @@
     }
   ],
   "storyLinks": [
+    {
+      "storyId": "SPH-07",
+      "pullRequestNumbers": [
+        65
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "AUT-05",
+      "pullRequestNumbers": [
+        64,
+        51
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "AUT-02",
+      "pullRequestNumbers": [
+        63
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
+    {
+      "storyId": "SHL-11",
+      "pullRequestNumbers": [
+        63,
+        60,
+        58,
+        50
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
     {
       "storyId": "SPH-05",
       "pullRequestNumbers": [
@@ -1822,16 +1985,6 @@
         60,
         50,
         21
-      ],
-      "source": "pr_body",
-      "verified": false
-    },
-    {
-      "storyId": "SHL-11",
-      "pullRequestNumbers": [
-        60,
-        58,
-        50
       ],
       "source": "pr_body",
       "verified": false
@@ -1895,14 +2048,6 @@
     },
     {
       "storyId": "AUT-04",
-      "pullRequestNumbers": [
-        51
-      ],
-      "source": "pr_body",
-      "verified": false
-    },
-    {
-      "storyId": "AUT-05",
       "pullRequestNumbers": [
         51
       ],
@@ -2275,6 +2420,90 @@
   ],
   "ci": [
     {
+      "pullRequestNumber": 66,
+      "pullRequestTitle": "Responsive Mobile Hamburger Navigation and Dark Theme added",
+      "headSha": "2481eaac2f05643f50306d104b16deb44e1295a6",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53280749733/job/165002679767",
+      "startedAt": "2027-01-02T09:50:34Z",
+      "completedAt": "2027-01-02T09:50:33Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 66,
+      "pullRequestTitle": "Responsive Mobile Hamburger Navigation and Dark Theme added",
+      "headSha": "2481eaac2f05643f50306d104b16deb44e1295a6",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53280749663/job/165002677563",
+      "startedAt": "2027-01-02T09:50:35Z",
+      "completedAt": "2027-01-02T09:53:31Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 65,
+      "pullRequestTitle": "SPH-07 — Require Moderator Approval for Community Leave Requests",
+      "headSha": "c6f06518b3401e949d8ce540ab1df6e6b49b2a03",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53279745958/job/164999476508",
+      "startedAt": "2027-01-02T09:40:47Z",
+      "completedAt": "2027-01-02T09:44:06Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 63,
+      "pullRequestTitle": "AUT-02 - Manage classes within student-facing departments",
+      "headSha": "3b8a106524db2144b796aa7b0810c484aac50825",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53275037510/job/164984416942",
+      "startedAt": "2027-01-02T08:55:41Z",
+      "completedAt": "2027-01-02T08:55:34Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 63,
+      "pullRequestTitle": "AUT-02 - Manage classes within student-facing departments",
+      "headSha": "3b8a106524db2144b796aa7b0810c484aac50825",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53274449402/job/164982493107",
+      "startedAt": "2027-01-02T08:49:42Z",
+      "completedAt": "2027-01-02T08:53:25Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 61,
+      "pullRequestTitle": "SPH-05 — Moderator reports inbox",
+      "headSha": "0caf71d10cd43ab23c43bece8d7e25fe2e94c626",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53261737786/job/164942109224",
+      "startedAt": "2027-01-02T06:43:17Z",
+      "completedAt": "2027-01-02T06:43:16Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
       "pullRequestNumber": 61,
       "pullRequestTitle": "SPH-05 — Moderator reports inbox",
       "headSha": "0caf71d10cd43ab23c43bece8d7e25fe2e94c626",
@@ -2317,6 +2546,104 @@
       }
     },
     {
+      "pullRequestNumber": 62,
+      "pullRequestTitle": "Sph 02 comment authors show display names",
+      "headSha": "8b5cbd97dc2471a5b7145cf63c2a3a06e1ffb2f8",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53261264766/job/164940613119",
+      "startedAt": "2027-01-02T06:38:39Z",
+      "completedAt": "2027-01-02T06:38:39Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 62,
+      "pullRequestTitle": "Sph 02 comment authors show display names",
+      "headSha": "8b5cbd97dc2471a5b7145cf63c2a3a06e1ffb2f8",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53261264620/job/164940611577",
+      "startedAt": "2027-01-02T06:38:52Z",
+      "completedAt": "2027-01-02T06:41:25Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 59,
+      "pullRequestTitle": "RES-06 — Residence Mobile and Theme Pass ",
+      "headSha": "86cbda85f1ed689174c31ae93240bd9c1aa0834b",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53261256275/job/164940585282",
+      "startedAt": "2027-01-02T06:38:34Z",
+      "completedAt": "2027-01-02T06:38:33Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 59,
+      "pullRequestTitle": "RES-06 — Residence Mobile and Theme Pass ",
+      "headSha": "86cbda85f1ed689174c31ae93240bd9c1aa0834b",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53166001311/job/164637080892",
+      "startedAt": "2027-01-01T16:28:21Z",
+      "completedAt": "2027-01-01T16:28:21Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 59,
+      "pullRequestTitle": "RES-06 — Residence Mobile and Theme Pass ",
+      "headSha": "86cbda85f1ed689174c31ae93240bd9c1aa0834b",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53166001270/job/164637079543",
+      "startedAt": "2027-01-01T16:28:38Z",
+      "completedAt": "2027-01-01T16:31:11Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 58,
+      "pullRequestTitle": "AUT-01 — Manage Departments and Organisational Structure",
+      "headSha": "1b8fee3bd4c030caeab364439c1e12aaf2b299ff",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53254107844/job/164917889676",
+      "startedAt": "2027-01-02T05:26:59Z",
+      "completedAt": "2027-01-02T05:26:59Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 58,
+      "pullRequestTitle": "AUT-01 — Manage Departments and Organisational Structure",
+      "headSha": "1b8fee3bd4c030caeab364439c1e12aaf2b299ff",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53252806978/job/164913759679",
+      "startedAt": "2027-01-02T05:14:28Z",
+      "completedAt": "2027-01-02T05:16:59Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
       "pullRequestNumber": 60,
       "pullRequestTitle": "PLS-06: Improve Pulse mobile responsiveness and theme compatibility",
       "headSha": "8256a8d01f5481e7efa44a01bcb400fe1ff09656",
@@ -2354,62 +2681,6 @@
       "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53179379842/job/164679339540",
       "startedAt": "2027-01-01T18:18:14Z",
       "completedAt": "2027-01-01T18:21:08Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 58,
-      "pullRequestTitle": "AUT-01 — Manage Departments and Organisational Structure",
-      "headSha": "5d414e1e2f98d6a619f7abfba4c6196b21b4d0d7",
-      "name": "notify",
-      "status": "completed",
-      "conclusion": "skipped",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53162204710/job/164625152021",
-      "startedAt": "2027-01-01T15:57:14Z",
-      "completedAt": "2027-01-01T15:57:05Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 58,
-      "pullRequestTitle": "AUT-01 — Manage Departments and Organisational Structure",
-      "headSha": "5d414e1e2f98d6a619f7abfba4c6196b21b4d0d7",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53162204690/job/164625101846",
-      "startedAt": "2027-01-01T15:57:08Z",
-      "completedAt": "2027-01-01T15:59:39Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 59,
-      "pullRequestTitle": "RES-06 — Residence Mobile and Theme Pass ",
-      "headSha": "86cbda85f1ed689174c31ae93240bd9c1aa0834b",
-      "name": "notify",
-      "status": "completed",
-      "conclusion": "skipped",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53166001311/job/164637080892",
-      "startedAt": "2027-01-01T16:28:21Z",
-      "completedAt": "2027-01-01T16:28:21Z",
-      "gates": {
-        "overall": "success"
-      }
-    },
-    {
-      "pullRequestNumber": 59,
-      "pullRequestTitle": "RES-06 — Residence Mobile and Theme Pass ",
-      "headSha": "86cbda85f1ed689174c31ae93240bd9c1aa0834b",
-      "name": "check",
-      "status": "completed",
-      "conclusion": "success",
-      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53166001270/job/164637079543",
-      "startedAt": "2027-01-01T16:28:38Z",
-      "completedAt": "2027-01-01T16:31:11Z",
       "gates": {
         "overall": "success"
       }
