@@ -1,9 +1,35 @@
 {
   "schemaVersion": 1,
   "repository": "senthilkumar979/campuz360",
-  "generatedAt": "2027-01-01T22:16:32.625Z",
-  "lastSuccessfulSyncAt": "2027-01-01T22:16:32.625Z",
+  "generatedAt": "2027-01-02T02:49:53.708Z",
+  "lastSuccessfulSyncAt": "2027-01-02T02:49:53.708Z",
   "pullRequests": [
+    {
+      "number": 61,
+      "title": "SPH-05 — Moderator reports inbox",
+      "url": "https://github.com/senthilkumar979/campuz360/pull/61",
+      "state": "open",
+      "draft": false,
+      "author": "SanthoshKumar021",
+      "baseBranch": "main",
+      "headBranch": "sphere/sph-05-moderator-reports-inbox",
+      "headSha": "0caf71d10cd43ab23c43bece8d7e25fe2e94c626",
+      "createdAt": "2027-01-02T02:06:28Z",
+      "updatedAt": "2027-01-02T02:06:39Z",
+      "mergedAt": null,
+      "storyIds": [
+        "SPH-05"
+      ],
+      "authorProfile": {
+        "login": "SanthoshKumar021",
+        "name": "SANTHOSH KUMAR M",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/201310446?v=4",
+        "profileUrl": "https://github.com/SanthoshKumar021",
+        "prAuthorCount": 5,
+        "commitCount": 0,
+        "reviewCount": 0
+      }
+    },
     {
       "number": 60,
       "title": "PLS-06: Improve Pulse mobile responsiveness and theme compatibility",
@@ -136,7 +162,7 @@
         "name": "SANTHOSH KUMAR M",
         "avatarUrl": "https://avatars.githubusercontent.com/u/201310446?v=4",
         "profileUrl": "https://github.com/SanthoshKumar021",
-        "prAuthorCount": 4,
+        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -294,7 +320,7 @@
         "name": "SANTHOSH KUMAR M",
         "avatarUrl": "https://avatars.githubusercontent.com/u/201310446?v=4",
         "profileUrl": "https://github.com/SanthoshKumar021",
-        "prAuthorCount": 4,
+        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -977,7 +1003,7 @@
         "name": "SANTHOSH KUMAR M",
         "avatarUrl": "https://avatars.githubusercontent.com/u/201310446?v=4",
         "profileUrl": "https://github.com/SanthoshKumar021",
-        "prAuthorCount": 4,
+        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1498,7 +1524,7 @@
         "name": "SANTHOSH KUMAR M",
         "avatarUrl": "https://avatars.githubusercontent.com/u/201310446?v=4",
         "profileUrl": "https://github.com/SanthoshKumar021",
-        "prAuthorCount": 4,
+        "prAuthorCount": 5,
         "commitCount": 0,
         "reviewCount": 0
       }
@@ -1694,7 +1720,7 @@
       "name": "SANTHOSH KUMAR M",
       "avatarUrl": "https://avatars.githubusercontent.com/u/201310446?v=4",
       "profileUrl": "https://github.com/SanthoshKumar021",
-      "prAuthorCount": 4,
+      "prAuthorCount": 5,
       "commitCount": 0,
       "reviewCount": 0
     },
@@ -1745,6 +1771,14 @@
     }
   ],
   "storyLinks": [
+    {
+      "storyId": "SPH-05",
+      "pullRequestNumbers": [
+        61
+      ],
+      "source": "pr_body",
+      "verified": false
+    },
     {
       "storyId": "PLS-02",
       "pullRequestNumbers": [
@@ -2240,6 +2274,48 @@
     }
   ],
   "ci": [
+    {
+      "pullRequestNumber": 61,
+      "pullRequestTitle": "SPH-05 — Moderator reports inbox",
+      "headSha": "0caf71d10cd43ab23c43bece8d7e25fe2e94c626",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53233587963/job/164852195569",
+      "startedAt": "2027-01-02T02:06:41Z",
+      "completedAt": "2027-01-02T02:06:33Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 61,
+      "pullRequestTitle": "SPH-05 — Moderator reports inbox",
+      "headSha": "0caf71d10cd43ab23c43bece8d7e25fe2e94c626",
+      "name": "notify",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53233587985/job/164852149670",
+      "startedAt": "2027-01-02T02:06:33Z",
+      "completedAt": "2027-01-02T02:06:33Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
+    {
+      "pullRequestNumber": 61,
+      "pullRequestTitle": "SPH-05 — Moderator reports inbox",
+      "headSha": "0caf71d10cd43ab23c43bece8d7e25fe2e94c626",
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/senthilkumar979/campuz360/actions/runs/53233587987/job/164852148286",
+      "startedAt": "2027-01-02T02:06:36Z",
+      "completedAt": "2027-01-02T02:09:13Z",
+      "gates": {
+        "overall": "success"
+      }
+    },
     {
       "pullRequestNumber": 60,
       "pullRequestTitle": "PLS-06: Improve Pulse mobile responsiveness and theme compatibility",
